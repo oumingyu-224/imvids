@@ -273,8 +273,8 @@ export function ShowcasesFlowDynamic({
                   muted
                   loop
                   playsInline
-                  preload="none"
-                  className="absolute inset-0 h-full w-full object-cover opacity-0 transition-opacity duration-300 group-hover:opacity-100"
+                  preload="metadata"
+                  className="absolute inset-0 h-full w-full object-cover"
                 />
               ) : null}
               <div className="absolute inset-0 bg-gradient-to-t from-black/78 via-black/28 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100" />

@@ -229,7 +229,8 @@
         "image": {
           "src": "/imgs/showcases/1.jpeg",
           "alt": "Fisheye street selfie series (Video · Kling 2.5)"
-        }
+        },
+        "video": "https://r2.oddbeam.com/uploads/kie/assets/1760434788210cjt1t1sz.mp4"
       },
       {
         "title": "Neon city night flythrough",
@@ -237,7 +238,8 @@
         "image": {
           "src": "/imgs/showcases/2.jpeg",
           "alt": "Neon city night flythrough (Video · Veo 3.1)"
-        }
+        },
+        "video": "https://r2.oddbeam.com/uploads/kie/assets/17622493381934oqt0mus.mp4"
       },
       {
         "title": "Product hero shot in motion",
@@ -245,7 +247,8 @@
         "image": {
           "src": "/imgs/showcases/3.jpeg",
           "alt": "Product hero shot in motion (Video · Seedance 2.5)"
-        }
+        },
+        "video": "https://r2.oddbeam.com/uploads/kie/assets/1785487301522_oGe4Az8V.mp4"
       },
       {
         "title": "Miniature diorama world",
@@ -253,7 +256,8 @@
         "image": {
           "src": "/imgs/showcases/4.jpeg",
           "alt": "Miniature diorama world (Video · Wan 3.0)"
-        }
+        },
+        "video": "https://r2.oddbeam.com/uploads/kie/assets/1796040414575-50gqk216e2x.mp4"
       },
       {
         "title": "Coastal sunrise timelapse",

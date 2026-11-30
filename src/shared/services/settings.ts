@@ -107,180 +107,169 @@ export async function getSettingGroups() {
     {
       name: 'appinfo',
       title: t('groups.appinfo'),
-      description: 'custom your app info',
+      description: t('descriptions.appinfo'),
       tab: 'general',
     },
     {
       name: 'user_role',
       title: t('groups.user_role'),
-      description: 'custom user role settings',
+      description: t('descriptions.user_role'),
       tab: 'general',
     },
     {
       name: 'credit',
       title: t('groups.credit'),
-      description: 'custom credit settings',
+      description: t('descriptions.credit'),
       tab: 'general',
     },
     {
       name: 'email_auth',
       title: t('groups.email_auth'),
-      description: 'custom your email auth settings',
+      description: t('descriptions.email_auth'),
       tab: 'auth',
     },
     {
       name: 'google_auth',
       title: t('groups.google_auth'),
-      description: 'custom your google auth settings',
+      description: t('descriptions.google_auth'),
       tab: 'auth',
     },
     {
       name: 'github_auth',
       title: t('groups.github_auth'),
-      description: 'custom your github auth settings',
+      description: t('descriptions.github_auth'),
       tab: 'auth',
     },
     {
       name: 'basic_payment',
       title: t('groups.basic_payment'),
-      description: 'custom your basic payment settings',
+      description: t('descriptions.basic_payment'),
       tab: 'payment',
     },
     {
       name: 'stripe',
       title: t('groups.stripe'),
-      description:
-        'custom your <a href="https://stripe.com" class="text-primary" target="_blank">Stripe</a> settings',
+      description: t('descriptions.stripe'),
       tab: 'payment',
     },
     {
       name: 'creem',
       title: t('groups.creem'),
-      description:
-        'custom your <a href="https://www.creem.io" class="text-primary" target="_blank">Creem</a> settings',
+      description: t('descriptions.creem'),
       tab: 'payment',
     },
     {
       name: 'paypal',
       title: t('groups.paypal'),
-      description: 'custom your paypal settings',
+      description: t('descriptions.paypal'),
       tab: 'payment',
     },
     {
       name: 'google_analytics',
       title: t('groups.google_analytics'),
-      description:
-        'custom your <a href="https://analytics.google.com/" class="text-primary" target="_blank">Google Analytics</a> settings',
+      description: t('descriptions.google_analytics'),
       tab: 'analytics',
     },
     {
       name: 'clarity',
       title: t('groups.clarity'),
-      description:
-        'custom your <a href="https://clarity.microsoft.com/" class="text-primary" target="_blank">Clarity</a> settings',
+      description: t('descriptions.clarity'),
       tab: 'analytics',
     },
     {
       name: 'plausible',
       title: t('groups.plausible'),
-      description:
-        'custom your <a href="https://plausible.io/" class="text-primary" target="_blank">Plausible</a> settings',
+      description: t('descriptions.plausible'),
       tab: 'analytics',
     },
     {
       name: 'openpanel',
       title: t('groups.openpanel'),
-      description:
-        'custom your <a href="https://openpanel.dev/" class="text-primary" target="_blank">OpenPanel</a> settings',
+      description: t('descriptions.openpanel'),
       tab: 'analytics',
     },
     {
       name: 'vercel_analytics',
       title: t('groups.vercel_analytics'),
-      description:
-        'custom your <a href="https://vercel.com/docs/analytics/" class="text-primary" target="_blank">Vercel Analytics</a> settings',
+      description: t('descriptions.vercel_analytics'),
       tab: 'analytics',
     },
     {
       name: 'resend',
       title: t('groups.resend'),
-      description: 'custom your resend settings',
+      description: t('descriptions.resend'),
       tab: 'email',
     },
     {
       name: 'r2',
       title: t('groups.r2'),
-      description: 'custom your cloudflare r2 settings',
+      description: t('descriptions.r2'),
       tab: 'storage',
     },
     {
       name: 'openrouter',
       title: t('groups.openrouter'),
-      description: `Custom <a href="https://openrouter.ai" class="text-primary" target="_blank">OpenRouter</a> settings`,
+      description: t('descriptions.openrouter'),
       tab: 'ai',
     },
     {
       name: 'replicate',
       title: t('groups.replicate'),
-      description: `Custom <a href="https://replicate.com" class="text-primary" target="_blank">Replicate</a> settings`,
+      description: t('descriptions.replicate'),
       tab: 'ai',
     },
     {
       name: 'fal',
       title: 'Fal',
-      description: `Custom <a href="https://fal.ai" class="text-primary" target="_blank">Fal</a> settings`,
+      description: t('descriptions.fal'),
       tab: 'ai',
     },
     {
       name: 'gemini',
       title: 'Gemini',
-      description: `Custom <a href="https://aistudio.google.com/api-keys" class="text-primary" target="_blank">Gemini</a> settings`,
+      description: t('descriptions.gemini'),
       tab: 'ai',
     },
     {
       name: 'kie',
       title: 'Kie',
-      description: `Custom <a href="https://kie.ai" class="text-primary" target="_blank">Kie</a> settings`,
+      description: t('descriptions.kie'),
       tab: 'ai',
     },
     {
       name: 'prompt_moderation',
       title: t('groups.prompt_moderation'),
-      description: 'Configure prompt moderation before image generation',
+      description: t('descriptions.prompt_moderation'),
       tab: 'safety',
     },
     {
       name: 'adsense',
       title: t('groups.adsense'),
-      description: 'custom your adsense settings',
+      description: t('descriptions.adsense'),
       tab: 'ads',
     },
     {
       name: 'affonso',
       title: t('groups.affonso'),
-      description:
-        'custom your <a href="https://affonso.io?atp=shipany" class="text-primary" target="_blank">Affonso</a> settings',
+      description: t('descriptions.affonso'),
       tab: 'affiliate',
     },
     {
       name: 'promotekit',
       title: t('groups.promotekit'),
-      description:
-        'custom your <a href="https://www.promotekit.com?via=shipany" class="text-primary" target="_blank">PromoteKit</a> settings',
+      description: t('descriptions.promotekit'),
       tab: 'affiliate',
     },
     {
       name: 'crisp',
       title: t('groups.crisp'),
-      description:
-        'custom your <a href="https://crisp.chat" class="text-primary" target="_blank">Crisp</a> settings',
+      description: t('descriptions.crisp'),
       tab: 'customer_service',
     },
     {
       name: 'tawk',
       title: t('groups.tawk'),
-      description:
-        'custom your <a href="https://www.tawk.to" class="text-primary" target="_blank">Tawk</a> settings',
+      description: t('descriptions.tawk'),
       tab: 'customer_service',
     },
   ];
@@ -1016,6 +1005,19 @@ export async function getSettings() {
   ];
 
   return settings;
+}
+
+// 设置页专用：返回翻译后的字段标题与提示。
+// getSettings 保持纯数据，供 getAllConfigs 等无请求翻译上下文的调用方使用。
+export async function getSettingsLocalized() {
+  const t = await getTranslations('admin.settings');
+  const settings = await getSettings();
+
+  return settings.map((setting) => ({
+    ...setting,
+    title: t(`fields.${setting.name}`),
+    tip: setting.tip ? t(`tips.${setting.name}`) : undefined,
+  }));
 }
 
 export const publicSettingNames = [

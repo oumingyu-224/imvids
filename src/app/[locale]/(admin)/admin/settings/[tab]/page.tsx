@@ -7,8 +7,8 @@ import { getConfigs, saveConfigs } from '@/shared/models/config';
 import { getUserInfo } from '@/shared/models/user';
 import {
   getSettingGroups,
-  getSettings,
   getSettingTabs,
+  getSettingsLocalized,
 } from '@/shared/services/settings';
 import { Crumb } from '@/shared/types/blocks/common';
 import { Form as FormType } from '@/shared/types/blocks/form';
@@ -31,7 +31,7 @@ export default async function SettingsPage({
   const configs = await getConfigs();
 
   const settingGroups = await getSettingGroups();
-  const settings = await getSettings();
+  const settings = await getSettingsLocalized();
 
   const t = await getTranslations('admin.settings');
 

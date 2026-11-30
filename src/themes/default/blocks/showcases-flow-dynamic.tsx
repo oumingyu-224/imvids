@@ -257,26 +257,26 @@ export function ShowcasesFlowDynamic({
                 }
               }}
             >
-              <LazyImage
-                src={item.image}
-                alt={item.title}
-                className="h-auto w-full transition-transform duration-300 group-hover:scale-105"
-                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 25vw"
-              />
               {item.video ? (
                 <video
                   ref={(el) => {
                     videoRefs.current[index] = el;
                   }}
                   src={item.video}
-                  poster={item.image}
                   muted
                   loop
                   playsInline
                   preload="metadata"
-                  className="absolute inset-0 h-full w-full object-cover"
+                  className="h-auto w-full transition-transform duration-300 group-hover:scale-105"
                 />
-              ) : null}
+              ) : (
+                <LazyImage
+                  src={item.image}
+                  alt={item.title}
+                  className="h-auto w-full transition-transform duration-300 group-hover:scale-105"
+                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 25vw"
+                />
+              )}
               <div className="absolute inset-0 bg-gradient-to-t from-black/78 via-black/28 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
               <div className="pointer-events-none absolute inset-x-0 bottom-0 px-3 pb-3 opacity-0 transition-all duration-300 group-hover:pointer-events-auto group-hover:opacity-100">
                 <div className="translate-y-4 transition-transform duration-300 group-hover:translate-y-0">
@@ -402,22 +402,37 @@ export function ShowcasesFlowDynamic({
             >
               <div className="grid h-[min(88vh,860px)] w-full max-w-[1440px] overflow-hidden rounded-[28px] bg-white shadow-[0_28px_80px_rgba(15,23,42,0.26)] md:grid-cols-[minmax(0,1.5fr)_minmax(360px,0.78fr)] dark:bg-[#0f172a]">
                 <div className="relative h-full min-h-[320px] overflow-hidden bg-white dark:bg-white">
-                  <div className="absolute inset-0 overflow-hidden">
-                    <img
-                      src={items[selectedIndex].image}
-                      alt=""
-                      aria-hidden="true"
-                      className="h-full w-full scale-110 object-cover opacity-55 blur-2xl saturate-115"
-                    />
-                    <div className="absolute inset-0 bg-white/18 dark:bg-white/6" />
-                  </div>
-                  <div className="absolute inset-0 flex items-center justify-center overflow-hidden">
-                    <img
-                      src={items[selectedIndex].image}
-                      alt={items[selectedIndex].title}
-                      className="block h-full max-h-full w-full max-w-full object-contain"
-                    />
-                  </div>
+                  {items[selectedIndex].video ? (
+                    <div className="absolute inset-0 flex items-center justify-center overflow-hidden bg-black">
+                      <video
+                        src={items[selectedIndex].video}
+                        muted
+                        loop
+                        autoPlay
+                        playsInline
+                        className="block h-full max-h-full w-full max-w-full object-contain"
+                      />
+                    </div>
+                  ) : (
+                    <>
+                      <div className="absolute inset-0 overflow-hidden">
+                        <img
+                          src={items[selectedIndex].image}
+                          alt=""
+                          aria-hidden="true"
+                          className="h-full w-full scale-110 object-cover opacity-55 blur-2xl saturate-115"
+                        />
+                        <div className="absolute inset-0 bg-white/18 dark:bg-white/6" />
+                      </div>
+                      <div className="absolute inset-0 flex items-center justify-center overflow-hidden">
+                        <img
+                          src={items[selectedIndex].image}
+                          alt={items[selectedIndex].title}
+                          className="block h-full max-h-full w-full max-w-full object-contain"
+                        />
+                      </div>
+                    </>
+                  )}
                 </div>
 
                 <div className="flex min-h-0 flex-col border-t border-slate-200 bg-white md:border-t-0 md:border-l dark:border-white/10 dark:bg-[#0f172a]">

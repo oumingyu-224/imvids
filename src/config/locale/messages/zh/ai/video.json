@@ -118,37 +118,21 @@
       {
         "title": "Seedance 2.5 案例 1",
         "description": "电影级运镜与多镜头切换",
-        "image": {
-          "src": "/imgs/showcases/1.jpeg",
-          "alt": "Seedance 2.5 案例 1"
-        },
         "video": "https://r2.oddbeam.com/uploads/kie/assets/1760434788210cjt1t1sz.mp4"
       },
       {
         "title": "Seedance 2.5 案例 2",
         "description": "复杂动作与物理表现",
-        "image": {
-          "src": "/imgs/showcases/2.jpeg",
-          "alt": "Seedance 2.5 案例 2"
-        },
         "video": "https://r2.oddbeam.com/uploads/kie/assets/17622493381934oqt0mus.mp4"
       },
       {
         "title": "MiniMax H3 案例 1",
         "description": "自然流畅的人物表演",
-        "image": {
-          "src": "/imgs/showcases/3.jpeg",
-          "alt": "MiniMax H3 案例 1"
-        },
         "video": "https://r2.oddbeam.com/uploads/kie/assets/1785487301522_oGe4Az8V.mp4"
       },
       {
         "title": "MiniMax H3 案例 2",
         "description": "高一致性场景还原",
-        "image": {
-          "src": "/imgs/showcases/4.jpeg",
-          "alt": "MiniMax H3 案例 2"
-        },
         "video": "https://r2.oddbeam.com/uploads/kie/assets/1796040414575-50gqk216e2x.mp4"
       },
       {

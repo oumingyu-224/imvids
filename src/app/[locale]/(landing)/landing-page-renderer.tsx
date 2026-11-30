@@ -81,7 +81,7 @@ export async function LandingPageRenderer({
             initialShowcases.length >= 8
               ? initialShowcases
               : staticItems
-                  .filter((item) => item.image?.src)
+                  .filter((item) => item.image?.src || item.video)
                   .map((item, index) => ({
                     id: `static-showcase-${index}`,
                     title: item.title ?? '',

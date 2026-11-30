@@ -290,7 +290,7 @@ export function ImageGenerator({
   const [previewImage, setPreviewImage] = useState<string>(
     promptKey
       ? ''
-      : 'https://kie.ai/cdn-cgi/image/width=1920,quality=85,fit=scale-down,format=webp/https://static.aiquickdraw.com/tools/example/1764234173157_0nmhDbXC.png'
+      : 'https://r2.oddbeam.com/uploads/kie/assets/1783568241288_V2g3IUro.webp'
   );
   const [referenceImageUrls, setReferenceImageUrls] = useState<string[]>([]);
   const [generatedImages, setGeneratedImages] = useState<GeneratedImage[]>([]);
@@ -434,7 +434,7 @@ export function ImageGenerator({
       }
       setPrompt('');
       setPreviewImage(
-        'https://kie.ai/cdn-cgi/image/width=1920,quality=85,fit=scale-down,format=webp/https://static.aiquickdraw.com/tools/example/1767778245494_Yf0asfLH.png'
+        'https://r2.oddbeam.com/uploads/kie/assets/1783568241288_V2g3IUro.webp'
       );
       setMediaMode('image');
       setWorkTab('text');

@@ -1397,19 +1397,27 @@ export function VideoGenerator({
                             </div>
                           ))}
                         </div>
-                      ) : (
+                      ) : isGenerating ? (
                         <div className="flex h-full w-full items-center justify-center">
                           <div className="flex h-full w-full flex-col items-center justify-center text-center">
                             <div className="mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-[hsl(var(--highlight))]/10">
                               <Video className="h-10 w-10 text-[hsl(var(--highlight))]" />
                             </div>
                             <p className="text-sm text-muted-foreground">
-                              {isGenerating
-                                ? t('workbench.generating_video_hint')
-                                : t('workbench.empty_video_hint')}
+                              {t('workbench.generating_video_hint')}
                             </p>
                           </div>
                         </div>
+                      ) : (
+                        <video
+                          src="https://r2.oddbeam.com/uploads/kie/assets/1785487301522_oGe4Az8V.mp4"
+                          className="h-full w-full object-cover"
+                          autoPlay
+                          muted
+                          loop
+                          playsInline
+                          preload="metadata"
+                        />
                       )}
                     </div>
                   </div>

@@ -185,7 +185,7 @@
     "avatars_tip": "999+ 创作者正在用 Oddbeam 生成 AI 图片",
     "show_award": false,
     "background_image": {
-      "src": "",
+      "src": "https://r2.oddbeam.com/uploads/kie/assets/seedream-cover-islands-v1.webp",
       "alt": "hero"
     }
   },

@@ -11,6 +11,36 @@ import { Section } from '@/shared/types/blocks/landing';
 
 import { SocialAvatars } from './social-avatars';
 
+// 素材为 mp4/webm 时渲染自动播放的静音循环视频，否则渲染图片
+const isVideoSrc = (src?: string | null) =>
+  !!src && /\.(mp4|webm)(\?.*)?$/.test(src);
+
+function HeroMedia({
+  src,
+  alt,
+  className,
+}: {
+  src: string;
+  alt: string;
+  className?: string;
+}) {
+  if (isVideoSrc(src)) {
+    return (
+      <video
+        src={src}
+        className={className}
+        autoPlay
+        muted
+        loop
+        playsInline
+        preload="metadata"
+        aria-label={alt}
+      />
+    );
+  }
+  return <LazyImage src={src} alt={alt} className={className} />;
+}
+
 const createFadeInVariant = (delay: number) => ({
   initial: {
     opacity: 0,
@@ -258,12 +288,12 @@ export function Hero({
                 aria-hidden
                 className="h-3 w-full bg-[repeating-linear-gradient(-45deg,var(--color-foreground),var(--color-foreground)_1px,transparent_1px,transparent_4px)] opacity-5"
               />
-              <LazyImage
+              <HeroMedia
                 className="border-border/25 relative z-2 hidden border dark:block"
                 src={section.image_invert?.src || section.image?.src || ''}
                 alt={section.image_invert?.alt || section.image?.alt || ''}
               />
-              <LazyImage
+              <HeroMedia
                 className="border-border/25 relative z-2 border dark:hidden"
                 src={section.image?.src || section.image_invert?.src || ''}
                 alt={section.image?.alt || section.image_invert?.alt || ''}
@@ -276,7 +306,7 @@ export function Hero({
       {section.background_image?.src ? (
         <div className="absolute inset-0 -z-10 h-full w-full overflow-hidden">
           <div className="from-background/80 via-background/80 to-background absolute inset-0 z-10 bg-gradient-to-b" />
-          <LazyImage
+          <HeroMedia
             src={section.background_image?.src || ''}
             alt={section.background_image?.alt || ''}
             className="h-full w-full object-cover opacity-20 blur-[0px]"

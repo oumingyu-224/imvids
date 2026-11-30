@@ -106,7 +106,7 @@
     "avatars_tip": "999+ creators are making AI videos with Oddbeam",
     "show_award": false,
     "background_image": {
-      "src": "",
+      "src": "https://r2.oddbeam.com/uploads/kie/assets/1794719545517_rnmITmES.mp4",
       "alt": "hero"
     }
   },
@@ -121,7 +121,8 @@
         "image": {
           "src": "/imgs/showcases/1.jpeg",
           "alt": "Seedance 2.5 showcase 1"
-        }
+        },
+        "video": "https://r2.oddbeam.com/uploads/kie/assets/1760434788210cjt1t1sz.mp4"
       },
       {
         "title": "Seedance 2.5 Showcase 2",
@@ -129,7 +130,8 @@
         "image": {
           "src": "/imgs/showcases/2.jpeg",
           "alt": "Seedance 2.5 showcase 2"
-        }
+        },
+        "video": "https://r2.oddbeam.com/uploads/kie/assets/17622493381934oqt0mus.mp4"
       },
       {
         "title": "MiniMax H3 Showcase 1",
@@ -137,7 +139,8 @@
         "image": {
           "src": "/imgs/showcases/3.jpeg",
           "alt": "MiniMax H3 showcase 1"
-        }
+        },
+        "video": "https://r2.oddbeam.com/uploads/kie/assets/1785487301522_oGe4Az8V.mp4"
       },
       {
         "title": "MiniMax H3 Showcase 2",
@@ -145,7 +148,8 @@
         "image": {
           "src": "/imgs/showcases/4.jpeg",
           "alt": "MiniMax H3 showcase 2"
-        }
+        },
+        "video": "https://r2.oddbeam.com/uploads/kie/assets/1796040414575-50gqk216e2x.mp4"
       },
       {
         "title": "Image-to-Video Showcase 1",

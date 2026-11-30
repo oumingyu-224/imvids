@@ -55,11 +55,16 @@ export default async function SettingsPage({
       throw new Error('no auth');
     }
 
+    // 只写当前表单提交的字段，避免全库快照整包写回：
+    // 全量串行 upsert 约 60 条远程往返，在 Vercel serverless 时长上限边缘
+    // 易超时（"An unexpected response was received from the server"），
+    // 且旧快照写回会覆盖其他页签新保存的值。
+    const formValues: Record<string, string> = {};
     data.forEach((value, name) => {
-      configs[name] = value as string;
+      formValues[name] = value as string;
     });
 
-    await saveConfigs(configs);
+    await saveConfigs(formValues);
 
     return {
       status: 'success',

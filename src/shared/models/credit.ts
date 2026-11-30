@@ -321,7 +321,10 @@ export async function getRemainingCredits(userId: string): Promise<number> {
 }
 
 // grant credits for new user
-export async function grantCreditsForNewUser(user: User) {
+// providerId: 登录方式（better-auth account.providerId）。
+// google → google_initial_credits_amount，credential（邮箱）→ email_initial_credits_amount，
+// 其他登录方式不送积分。
+export async function grantCreditsForNewUser(user: User, providerId?: string) {
   // get configs from db
   const configs = await getAllConfigs();
 
@@ -330,8 +333,13 @@ export async function grantCreditsForNewUser(user: User) {
     return;
   }
 
-  // get initial credits amount and valid days
-  const credits = parseInt(configs.initial_credits_amount as string) || 0;
+  // 按登录方式选择初始积分额度
+  let credits = 0;
+  if (providerId === 'google') {
+    credits = parseInt(configs.google_initial_credits_amount as string) || 0;
+  } else if (providerId === 'credential') {
+    credits = parseInt(configs.email_initial_credits_amount as string) || 0;
+  }
   if (credits <= 0) {
     return;
   }

@@ -2,6 +2,7 @@ import 'server-only';
 
 import { drizzleAdapter } from 'better-auth/adapters/drizzle';
 import { oneTap } from 'better-auth/plugins';
+import { eq } from 'drizzle-orm';
 import { getLocale } from 'next-intl/server';
 
 import { db } from '@/core/db';
@@ -159,22 +160,53 @@ export async function getAuthOptions(configs: Record<string, string>) {
           },
           after: async (user: any) => {
             try {
-              // 新用户注册后授予角色；同 IP 前 N 个账号才授予初始积分
+              // 新用户注册后授予角色
+              await grantRoleForNewUser(user.id);
+            } catch (error) {
+              console.error('新用户角色分配失败:', error);
+            }
+            return user;
+          },
+        },
+      },
+      account: {
+        create: {
+          after: async (account: any) => {
+            try {
+              // 初始积分按登录方式发放（谷歌/邮箱额度不同，见后台 credit 配置组）。
+              // 注册流程先建 user 后建 account（linkAccount），只有这里能拿到
+              // providerId；仅在该用户第一个 account（即注册）时发放，
+              // 用户后续绑定其他社交账号不会重复发放。
+              const userAccounts = await db()
+                .select({ id: schema.account.id })
+                .from(schema.account)
+                .where(eq(schema.account.userId, account.userId));
+              if (userAccounts.length > 1) {
+                return account;
+              }
+
+              // 同 IP 前 N 个账号才授予初始积分
               // SEC-15：阈值后台可配置（initial_credits_max_accounts_per_ip），默认 1
               const maxAccountsPerIp =
                 parseInt(
                   configs.initial_credits_max_accounts_per_ip as string,
                   10
                 ) || 1;
-              const ipRegisteredCount = await getUsersCountByIp(user.ip || '');
+              const [userRow] = await db()
+                .select()
+                .from(schema.user)
+                .where(eq(schema.user.id, account.userId))
+                .limit(1);
+              const ipRegisteredCount = await getUsersCountByIp(
+                userRow?.ip || ''
+              );
               if (ipRegisteredCount <= maxAccountsPerIp) {
-                await grantCreditsForNewUser(user);
+                await grantCreditsForNewUser(userRow, account.providerId);
               }
-              await grantRoleForNewUser(user.id);
             } catch (error) {
-              console.error('新用户权益分配失败:', error);
+              console.error('新用户积分发放失败:', error);
             }
-            return user;
+            return account;
           },
         },
       },

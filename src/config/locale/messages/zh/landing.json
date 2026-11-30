@@ -216,7 +216,19 @@
       "src": "",
       "alt": "hero"
     },
-    "kicker": "AI 视频 + 图片工作室"
+    "kicker": "AI 视频 + 图片工作室",
+    "image": {
+      "src": "https://r2.oddbeam.com/uploads/kie/assets/1796040734267-fdeom98tny.mp4",
+      "alt": "oddbeam AI generator demo",
+      "width": 1200,
+      "height": 800
+    },
+    "image_invert": {
+      "src": "https://r2.oddbeam.com/uploads/kie/assets/1796040734267-fdeom98tny.mp4",
+      "alt": "oddbeam AI generator demo",
+      "width": 1200,
+      "height": 800
+    }
   },
   "showcases-flow": {
     "id": "showcases",

@@ -648,7 +648,7 @@
     ],
     "models": {
       "section_title": "Model Credits",
-      "section_description": "Credits per generation for each model, synced with the selected plan",
+      "section_description": "Credits per generation for each model, synced with the selected plan Billed per second. Up to 40% off for yearly users. Credits required on all plans.",
       "video_title": "Video Models",
       "image_title": "Image Models",
       "free_label": "Unlimited",
@@ -664,7 +664,7 @@
           "name": "Seedance 2.5",
           "category": "video",
           "badge": "NEW",
-          "description": "Shows 480p 4s price. Billed per second, up to 40% off for yearly users. Credits required on all plans.",
+          "description": "Shows 480p 4s price.",
           "credits": {
             "starter-monthly": 160,
             "standard-monthly": {
@@ -695,7 +695,7 @@
           "name": "Seedance 2.0",
           "category": "video",
           "badge": "ULTRA",
-          "description": "Shows 480p 5s price. Billed per second, up to 40% off for yearly users. Credits required on all plans.",
+          "description": "Shows 480p 5s price.",
           "credits": {
             "starter-monthly": 80,
             "standard-monthly": {
@@ -725,7 +725,7 @@
         {
           "name": "Seedance 2.0 Fast",
           "category": "video",
-          "description": "Shows 480p 5s price. Billed per second, up to 40% off for yearly users. Credits required on all plans.",
+          "description": "Shows 480p 5s price.",
           "credits": {
             "starter-monthly": 65,
             "standard-monthly": {
@@ -755,7 +755,7 @@
         {
           "name": "Seedance 2.0 Mini",
           "category": "video",
-          "description": "Shows 480p 5s price. Billed per second, up to 40% off for yearly users. Credits required on all plans.",
+          "description": "Shows 480p 5s price.",
           "credits": {
             "starter-monthly": 55,
             "standard-monthly": {
@@ -876,7 +876,7 @@
           "name": "Wan 3.0",
           "category": "video",
           "badge": "SOTA",
-          "description": "Shows 480p 5s price. Base rate: 480p 8 credits/s, 720p 14 credits/s, 1080p 27 credits/s. Reference-video mode bills input + output duration. Credits required on all plans.",
+          "description": "Shows 480p 5s price. Base rate: 480p 8 credits/s, 720p 14 credits/s, 1080p 27 credits/s. Reference-video mode bills input + output duration.",
           "credits": {
             "starter-monthly": 40,
             "standard-monthly": {
@@ -907,7 +907,7 @@
           "name": "Wan 3.0 Prime",
           "category": "video",
           "badge": "SOTA",
-          "description": "Shows 480p 5s price. Base rate: 480p 10 credits/s, 720p 20 credits/s, 1080p 40 credits/s. Reference-video mode bills input + output duration. Credits required on all plans.",
+          "description": "Shows 480p 5s price. Base rate: 480p 10 credits/s, 720p 20 credits/s, 1080p 40 credits/s. Reference-video mode bills input + output duration.",
           "credits": {
             "starter-monthly": 50,
             "standard-monthly": {
@@ -1019,7 +1019,7 @@
         {
           "name": "Seedance 1.5 Pro",
           "category": "video",
-          "description": "Flash sale: 40 → 4 credits. Billed per second, up to 40% off for yearly users. Credits required on all plans.",
+          "description": "Flash sale: 40 → 4 credits.",
           "credits": {
             "starter-monthly": 40,
             "standard-monthly": 40,

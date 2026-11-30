@@ -1,7 +1,7 @@
 'use client';
 import { useTranslations } from 'next-intl';
 
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { ChevronLeft, ChevronRight, Wand, X } from 'lucide-react';
 
@@ -11,6 +11,20 @@ import { SmartIcon } from '@/shared/blocks/common/smart-icon';
 import { Button } from '@/shared/components/ui/button';
 import { cn } from '@/shared/lib/utils';
 import { Section } from '@/shared/types/blocks/landing';
+
+export type ShowcaseFlowItem = {
+  title?: string;
+  description?: string | null;
+  image?: { src?: string; alt?: string };
+  video?: string | null;
+  prompt?: string | null;
+  group?: string;
+  button?: { title?: string; url?: string; target?: string; icon?: string; variant?: string; size?: string };
+};
+
+// 素材为 mp4/webm 时支持 hover 播放视频预览
+const isVideoSrc = (src?: string | null) =>
+  !!src && /\.(mp4|webm)(\?.*)?$/.test(src);
 
 export function ShowcasesFlow({
   section,
@@ -25,6 +39,8 @@ export function ShowcasesFlow({
     groups.length > 0 ? groups[0].name : ''
   );
   const [selectedIndex, setSelectedIndex] = useState<number | null>(null);
+  // hover 播放视频预览用
+  const videoRefs = useRef<(HTMLVideoElement | null)[]>([]);
 
   const filteredItems = useMemo(() => {
     if (!section.items) return [];
@@ -178,6 +194,18 @@ export function ShowcasesFlow({
                 ease: [0.22, 1, 0.36, 1] as const,
               }}
               whileHover={{ scale: 1.02 }}
+              onMouseEnter={() => {
+                const video = videoRefs.current[index];
+                if (video) {
+                  video.play().catch(() => {});
+                }
+              }}
+              onMouseLeave={() => {
+                const video = videoRefs.current[index];
+                if (video) {
+                  video.pause();
+                }
+              }}
             >
               <LazyImage
                 src={item.image?.src ?? ''}
@@ -185,6 +213,20 @@ export function ShowcasesFlow({
                 className="h-auto w-full transition-transform duration-300 group-hover:scale-105"
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 25vw"
               />
+              {isVideoSrc(item.video) ? (
+                <video
+                  ref={(el) => {
+                    videoRefs.current[index] = el;
+                  }}
+                  src={item.video ?? undefined}
+                  poster={item.image?.src}
+                  muted
+                  loop
+                  playsInline
+                  preload="none"
+                  className="absolute inset-0 h-full w-full object-cover opacity-0 transition-opacity duration-300 group-hover:opacity-100"
+                />
+              ) : null}
               <div className="absolute inset-0 flex flex-col justify-end bg-gradient-to-t from-black/80 via-black/40 to-transparent p-4 opacity-0 transition-opacity duration-300 group-hover:opacity-100">
                 <h3 className="mb-3 translate-y-4 text-base font-semibold text-white transition-transform duration-300 group-hover:translate-y-0">
                   {item.title}

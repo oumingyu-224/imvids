@@ -305,11 +305,11 @@ export function Hero({
 
       {section.background_image?.src ? (
         <div className="absolute inset-0 -z-10 h-full w-full overflow-hidden">
-          <div className="from-background/80 via-background/80 to-background absolute inset-0 z-10 bg-gradient-to-b" />
+          <div className="absolute inset-0 z-10 bg-gradient-to-b from-background/25 via-transparent to-background/80" />
           <HeroMedia
             src={section.background_image?.src || ''}
             alt={section.background_image?.alt || ''}
-            className="h-full w-full object-cover opacity-20 blur-[0px]"
+            className="h-full w-full object-cover opacity-90 blur-[0px]"
           />
         </div>
       ) : null}

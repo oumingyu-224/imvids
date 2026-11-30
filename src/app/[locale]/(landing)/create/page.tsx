@@ -18,10 +18,10 @@ export default async function CreatePage({
   searchParams,
 }: {
   params: Promise<{ locale: string }>;
-  searchParams: Promise<{ prompt?: string }>;
+  searchParams: Promise<{ prompt?: string; mode?: string }>;
 }) {
   const { locale } = await params;
-  const { prompt: promptKey } = await searchParams;
+  const { prompt: promptKey, mode: modeKey } = await searchParams;
   setRequestLocale(locale);
 
   // get ai image data
@@ -40,7 +40,7 @@ export default async function CreatePage({
       },
       generator: {
         // 全页唯一可见 H1
-        component: <ImageGenerator srOnlyTitle={t.raw('page.title')} promptKey={promptKey} />,
+        component: <ImageGenerator srOnlyTitle={t.raw('page.title')} promptKey={promptKey} modeKey={modeKey} />,
       },
       faq: {
         // BUG-12：FAQ 随生成器模式（图片/视频）切换

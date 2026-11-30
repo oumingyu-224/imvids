@@ -156,9 +156,16 @@ export function ShowcasesFlowDynamic({
   const selectedItem =
     selectedIndex !== null && items[selectedIndex] ? items[selectedIndex] : null;
 
-  const getTryPromptHref = useCallback((prompt?: string | null) => {
-    return prompt ? `/?prompt=${encodeURIComponent(prompt)}#generator` : '/#generator';
-  }, []);
+  const getTryPromptHref = useCallback(
+    (item?: { prompt?: string | null; video?: string | null } | null) => {
+      const promptText = item?.prompt || '';
+      const q = promptText ? `?prompt=${encodeURIComponent(promptText)}` : '';
+      // 有视频的条目跳视频生成模式，图片条目跳图片生成模式
+      const modeParam = item?.video && q ? '&mode=video' : '';
+      return `/create${q}${modeParam}`;
+    },
+    []
+  );
 
   const copyPrompt = useCallback(
     async (prompt?: string | null, itemId?: string) => {
@@ -187,7 +194,7 @@ export function ShowcasesFlowDynamic({
   }, [copyPrompt, selectedItem]);
 
   const handleTryPrompt = useCallback(() => {
-    const href = getTryPromptHref(selectedItem?.prompt);
+    const href = getTryPromptHref(selectedItem);
     setSelectedIndex(null);
     window.location.href = href;
   }, [getTryPromptHref, selectedItem?.prompt]);
@@ -308,7 +315,7 @@ export function ShowcasesFlowDynamic({
                         size="sm"
                         className="h-9 flex-1 rounded-xl bg-[#1773ea] px-3 text-[13px] font-semibold text-white shadow-[0_8px_20px_rgba(23,115,234,0.35)] hover:bg-[#1569d5] dark:bg-[#1773ea] dark:text-white dark:hover:bg-[#1569d5]"
                       >
-                        <Link href={getTryPromptHref(item.prompt)} target="_self">
+                        <Link href={getTryPromptHref(item)} target="_self">
                           <Wand className="size-4" />
                           {t('try_now')}
                         </Link>

@@ -53,6 +53,7 @@ interface ImageGeneratorProps {
   srOnlyTitle?: string;
   className?: string;
   promptKey?: string;
+  modeKey?: string;
   defaultModel?: string;
   initialConfig?: PromptShowcaseConfig | null;
   /** 锁定模式（内页直接嵌入时）：模式区渲染为纯文字标识，不提供切换 */
@@ -253,6 +254,7 @@ export function ImageGenerator({
   srOnlyTitle,
   className,
   promptKey,
+  modeKey,
   defaultModel,
   initialConfig,
   modeLocked = false,
@@ -409,7 +411,10 @@ export function ImageGenerator({
   }, [initialConfig]);
 
   useEffect(() => {
-    if (promptKey) {
+    if (promptKey && modeKey === 'video') {
+      // 视频模式预填：prompt 由 VideoGenerator 的 initialPrompt 消费
+      setMediaMode('video');
+    } else if (promptKey) {
       setPrompt(promptKey);
       setMediaMode('image');
       setWorkTab('text');
@@ -1168,6 +1173,7 @@ export function ImageGenerator({
         maxSizeMB={50}
         srOnlyTitle={srOnlyTitle}
         onSwitchToImage={() => handleMediaModeChange('image')}
+        initialPrompt={modeKey === 'video' ? promptKey : undefined}
       />
     );
   }

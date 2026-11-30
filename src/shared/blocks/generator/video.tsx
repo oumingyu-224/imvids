@@ -46,6 +46,8 @@ interface VideoGeneratorProps {
   currentSubscription?: Subscription;
   /** BUG-24：指定默认选中模型（模型不存在或锁定时回退默认逻辑） */
   defaultModel?: string;
+  /** Try It 跳转携带的提示词，挂载时预填 */
+  initialPrompt?: string;
 }
 
 interface GeneratedVideo {
@@ -241,6 +243,7 @@ export function VideoGenerator({
   modeLocked = false,
   currentSubscription: serverSubscription,
   defaultModel,
+  initialPrompt,
 }: VideoGeneratorProps) {
   const t = useTranslations('ai.video.generator');
 
@@ -257,7 +260,7 @@ export function VideoGenerator({
         getModelsByMode('video').find((m) => !m.locked)?.id) ??
       ''
   );
-  const [prompt, setPrompt] = useState('');
+  const [prompt, setPrompt] = useState(initialPrompt ?? '');
   const [aspectRatio, setAspectRatio] = useState('16:9');
   const [aspectRatioOpen, setAspectRatioOpen] = useState(false);
   const [videoDuration, setVideoDuration] = useState(VIDEO_DURATION.default);

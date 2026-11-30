@@ -213,22 +213,10 @@
     "avatars_tip": "999+ users are creating with Oddbeam",
     "show_award": false,
     "background_image": {
-      "src": "",
+      "src": "https://r2.oddbeam.com/uploads/kie/assets/1796040734267-fdeom98tny.mp4",
       "alt": "hero"
     },
-    "kicker": "AI Video + Image Studio",
-    "image": {
-      "src": "https://r2.oddbeam.com/uploads/kie/assets/1796040734267-fdeom98tny.mp4",
-      "alt": "oddbeam AI generator demo",
-      "width": 1200,
-      "height": 800
-    },
-    "image_invert": {
-      "src": "https://r2.oddbeam.com/uploads/kie/assets/1796040734267-fdeom98tny.mp4",
-      "alt": "oddbeam AI generator demo",
-      "width": 1200,
-      "height": 800
-    }
+    "kicker": "AI Video + Image Studio"
   },
   "showcases-flow": {
     "id": "showcases",

@@ -74,6 +74,7 @@ export async function LandingPageRenderer({
                 title?: string;
                 description?: string;
                 image?: { src?: string; alt?: string };
+                video?: string;
               }>)
             : [];
           const displayItems =
@@ -87,6 +88,7 @@ export async function LandingPageRenderer({
                     description: item.description ?? '',
                     prompt: '',
                     image: item.image?.src ?? '',
+                    video: item.video ?? null,
                     createdAt: new Date(0).toISOString(),
                   }));
 

@@ -16,19 +16,13 @@ export function CTA({
   section: Section;
   className?: string;
 }) {
-  const focusPromptInput = () => {
-    const promptInput = document.getElementById('image-prompt');
-    promptInput?.scrollIntoView({ behavior: 'smooth', block: 'center' });
-    window.setTimeout(() => promptInput?.focus(), 320);
-  };
-
   const handleButtonClick = (
     event: MouseEvent<HTMLAnchorElement>,
     url?: string
   ) => {
     if (url?.includes('#generator') || url === '/create') {
       event.preventDefault();
-      focusPromptInput();
+      window.dispatchEvent(new CustomEvent('prompt-showcase:generate'));
     }
   };
 
@@ -64,7 +58,7 @@ export function CTA({
                     href={button.url || ''}
                     target={button.target || '_self'}
                     onClick={(event) => handleButtonClick(event, button.url)}
-                    className="inline-flex h-10 items-center justify-center gap-2 rounded-md bg-[#1890ff] px-6 text-sm font-medium text-white transition-colors hover:bg-[#1677ff] dark:bg-[#1890ff] dark:text-white dark:hover:bg-[#1677ff]"
+                    className="inline-flex h-10 items-center justify-center gap-2 rounded-md bg-[linear-gradient(135deg,#f0c46a_0%,#ddb04f_100%)] px-6 text-sm font-medium text-[#2b2410] transition-opacity hover:opacity-90"
                   >
                     {button.icon && <SmartIcon name={button.icon as string} />}
                     <span>{button.title}</span>

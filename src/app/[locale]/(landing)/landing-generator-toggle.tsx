@@ -48,16 +48,20 @@ export function LandingGeneratorToggle({
   useEffect(() => {
     const handler = (event: Event) => {
       const config = (event as CustomEvent<PromptShowcaseConfig>).detail;
-      if (!config) return;
-      setInitialConfig(config);
-      setGeneratorMode(config.mode === 'video' ? 'video' : 'image');
+      if (config) {
+        setInitialConfig(config);
+        setGeneratorMode(config.mode === 'video' ? 'video' : 'image');
+      } else {
+        // CTA / hero 等入口只发信号不带配置：用当前页面自身的工作台配置
+        setGeneratorMode(generator);
+      }
       setShowGenerator(true);
       window.scrollTo({ top: 0 });
     };
 
     window.addEventListener(GENERATE_EVENT, handler);
     return () => window.removeEventListener(GENERATE_EVENT, handler);
-  }, []);
+  }, [generator]);
 
   return (
     <AnimatePresence mode="wait" initial={false}>

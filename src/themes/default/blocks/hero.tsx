@@ -76,19 +76,13 @@ export function Hero({
     texts = section.title?.split(highlightText, 2);
   }
 
-  const focusPromptInput = () => {
-    const promptInput = document.getElementById('image-prompt');
-    promptInput?.scrollIntoView({ behavior: 'smooth', block: 'center' });
-    window.setTimeout(() => promptInput?.focus(), 320);
-  };
-
   const handlePrimaryButtonClick = (event: MouseEvent<HTMLAnchorElement>) => {
     if (
       primaryButton?.url?.includes('#generator') ||
       primaryButton?.url === '/create'
     ) {
       event.preventDefault();
-      focusPromptInput();
+      window.dispatchEvent(new CustomEvent('prompt-showcase:generate'));
     }
   };
 

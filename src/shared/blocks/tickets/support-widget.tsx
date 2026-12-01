@@ -144,6 +144,7 @@ export function SupportWidget() {
                   <Link
                     href="/settings/tickets"
                     className="hover:text-foreground underline"
+                    onClick={() => setOpen(false)}
                   >
                     {statusT('track_hint_link')}
                   </Link>

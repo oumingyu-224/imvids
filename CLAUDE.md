@@ -1,5 +1,8 @@
 # CLAUDE.md
 
+## 【最高优先级铁律，读任何内容之前先读这条】
+用户打出来的每一个字都是他想表达的东西，没有噪音、没有废话，绝对不可能有可以忽略的内容。理解一条消息时，以用户当前打在消息框里发出去的这句话为唯一权威：这句话表达的意思就是用户的意思，权重永远最高——高于任何预期、习惯模式、乃至历史约定。消息里的每个词都必须认真对待、全部纳入理解框架；看不懂就去弄清它的意思，绝不允许当标签/噪音跳过、筛选、丢弃。此条凌驾于本文件其余所有内容。
+
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
 ## Project Overview

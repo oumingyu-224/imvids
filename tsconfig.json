@@ -2,7 +2,11 @@
   "compilerOptions": {
     "baseUrl": ".",
     "target": "ES2017",
-    "lib": ["dom", "dom.iterable", "esnext"],
+    "lib": [
+      "dom",
+      "dom.iterable",
+      "esnext"
+    ],
     "allowJs": true,
     "skipLibCheck": true,
     "strict": true,
@@ -12,7 +16,7 @@
     "moduleResolution": "bundler",
     "resolveJsonModule": true,
     "isolatedModules": true,
-    "jsx": "react-jsx",
+    "jsx": "preserve",
     "incremental": true,
     "tsBuildInfoFile": ".next/cache/tsconfig.tsbuildinfo",
     "plugins": [
@@ -21,8 +25,12 @@
       }
     ],
     "paths": {
-      "@/*": ["./src/*"],
-      "@/.source": ["./.source/index.ts"]
+      "@/*": [
+        "./src/*"
+      ],
+      "@/.source": [
+        "./.source/index.ts"
+      ]
     }
   },
   "include": [

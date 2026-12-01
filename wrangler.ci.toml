@@ -1,0 +1,36 @@
+name = "oddbeam"
+main = ".open-next/worker.js"
+compatibility_date = "2025-03-01"
+compatibility_flags = ["nodejs_compat"]
+workers_dev = true
+keep_vars = true
+
+[assets]
+binding = "ASSETS"
+directory = ".open-next/assets"
+
+# Hyperdrive 部署稳定后按 docs/cloudflare-manual-steps.md 第 4 步启用
+# [[hyperdrive]]
+# binding = "HYPERDRIVE"
+# id = ""
+# localConnectionString = ""
+
+[observability]
+enabled = true
+
+[vars]
+# app（敏感值 DATABASE_URL / AUTH_SECRET 不放此文件，走控制台 Secrets）
+NEXT_PUBLIC_APP_URL = "https://www.oddbeam.com"
+NEXT_PUBLIC_APP_NAME = "oddbeam"
+
+# theme
+NEXT_PUBLIC_THEME = "default"
+
+# appearance
+NEXT_PUBLIC_APPEARANCE = "system"
+
+# database
+DATABASE_PROVIDER = "postgresql"
+DB_SINGLETON_ENABLED = "false"
+DB_MAX_CONNECTIONS = "1"
+DB_SCHEMA = "chatgptimage2"

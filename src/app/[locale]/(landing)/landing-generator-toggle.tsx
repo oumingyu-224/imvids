@@ -76,6 +76,7 @@ export function LandingGeneratorToggle({
                 modeLocked={modeLocked}
                 defaultModel={defaultModel}
                 currentSubscription={currentSubscription}
+                initialPrompt={initialConfig?.prompt}
               />
             ) : (
               <ImageGenerator

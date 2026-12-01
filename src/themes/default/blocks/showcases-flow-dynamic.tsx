@@ -6,8 +6,8 @@ import { Check, ChevronLeft, ChevronRight, Copy, Wand, X } from 'lucide-react';
 import { useTranslations } from 'next-intl';
 import { toast } from 'sonner';
 
-import { Link } from '@/core/i18n/navigation';
 import { LazyImage } from '@/shared/blocks/common';
+import { PromptShowcaseConfig } from '@/shared/blocks/common/prompt-showcase';
 import { Button } from '@/shared/components/ui/button';
 import { cn } from '@/shared/lib/utils';
 
@@ -156,16 +156,23 @@ export function ShowcasesFlowDynamic({
   const selectedItem =
     selectedIndex !== null && items[selectedIndex] ? items[selectedIndex] : null;
 
-  const getTryPromptHref = useCallback(
-    (item?: { prompt?: string | null; video?: string | null } | null) => {
-      const promptText = item?.prompt || '';
-      const q = promptText ? `?prompt=${encodeURIComponent(promptText)}` : '';
-      // 有视频的条目跳视频生成模式，图片条目跳图片生成模式
-      const modeParam = item?.video && q ? '&mode=video' : '';
-      return `/create${q}${modeParam}`;
-    },
-    []
-  );
+  // Try It：在当前页面打开对应生成组件（视频条目→视频生成器，图片条目→图片生成器），并带上提示词
+  const tryGenerator = useCallback((item?: { prompt?: string | null; video?: string | null } | null) => {
+    const config: PromptShowcaseConfig = {
+      prompt: item?.prompt || '',
+      mode: item?.video ? 'video' : 'image',
+      model: '',
+      ratio: '',
+      duration: 5,
+      resolution: '1080p',
+      quality: 'standard',
+      imageCount: 1,
+      referenceImage: null,
+    };
+    window.dispatchEvent(
+      new CustomEvent('prompt-showcase:generate', { detail: config })
+    );
+  }, []);
 
   const copyPrompt = useCallback(
     async (prompt?: string | null, itemId?: string) => {
@@ -194,10 +201,9 @@ export function ShowcasesFlowDynamic({
   }, [copyPrompt, selectedItem]);
 
   const handleTryPrompt = useCallback(() => {
-    const href = getTryPromptHref(selectedItem);
     setSelectedIndex(null);
-    window.location.href = href;
-  }, [getTryPromptHref, selectedItem?.prompt]);
+    tryGenerator(selectedItem);
+  }, [tryGenerator, selectedItem]);
 
   return (
     <section id={id} className={cn('pb-24 md:pb-36', className)}>
@@ -311,14 +317,15 @@ export function ShowcasesFlowDynamic({
                         {t('copy_prompt')}
                       </Button>
                       <Button
-                        asChild
                         size="sm"
                         className="h-9 flex-1 rounded-xl bg-[#1773ea] px-3 text-[13px] font-semibold text-white shadow-[0_8px_20px_rgba(23,115,234,0.35)] hover:bg-[#1569d5] dark:bg-[#1773ea] dark:text-white dark:hover:bg-[#1569d5]"
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          tryGenerator(item);
+                        }}
                       >
-                        <Link href={getTryPromptHref(item)} target="_self">
-                          <Wand className="size-4" />
-                          {t('try_now')}
-                        </Link>
+                        <Wand className="size-4" />
+                        {t('try_now')}
                       </Button>
                     </div>
                   )}

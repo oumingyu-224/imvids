@@ -405,7 +405,7 @@ export function ImageGenerator({
       if (initialConfig.ratio) {
         setAspectRatio(initialConfig.ratio);
       }
-      setMediaMode('image');
+      setMediaMode(initialConfig.mode === 'video' ? 'video' : 'image');
       setWorkTab('text');
     }
   }, [initialConfig]);
@@ -1173,7 +1173,13 @@ export function ImageGenerator({
         maxSizeMB={50}
         srOnlyTitle={srOnlyTitle}
         onSwitchToImage={() => handleMediaModeChange('image')}
-        initialPrompt={modeKey === 'video' ? promptKey : undefined}
+        initialPrompt={
+          modeKey === 'video'
+            ? promptKey
+            : initialConfig && initialConfig.mode === 'video'
+              ? initialConfig.prompt
+              : undefined
+        }
       />
     );
   }

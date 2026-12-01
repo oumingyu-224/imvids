@@ -68,3 +68,5 @@ git checkout cf && git add -A && git commit -m "..." && git push
 ```
 
 push 后 CF 自动构建部署，无需本地跑任何构建命令。
+
+> 更新（15:20）：控制台生产分支已设为 cf，本提交用于触发 cf 分支的自动构建。

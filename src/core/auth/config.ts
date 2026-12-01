@@ -1,6 +1,7 @@
 import 'server-only';
 
 import { drizzleAdapter } from 'better-auth/adapters/drizzle';
+import { APIError, createAuthMiddleware } from 'better-auth/api';
 import { oneTap } from 'better-auth/plugins';
 import { eq } from 'drizzle-orm';
 import { getLocale } from 'next-intl/server';
@@ -19,7 +20,7 @@ import { getClientIp } from '@/shared/lib/ip';
 import { grantCreditsForNewUser } from '@/shared/models/credit';
 import { getUsersCountByIp } from '@/shared/models/user';
 import { getEmailService } from '@/shared/services/email';
-import { grantRoleForNewUser } from '@/shared/services/rbac';
+import { grantRoleForNewUser, hasAnyRole } from '@/shared/services/rbac';
 
 // Best-effort dedupe to prevent sending verification emails too frequently.
 // This is especially helpful in dev/hot reload, transient network conditions,
@@ -67,13 +68,38 @@ async function sendVerificationEmailMessage({
   }
 }
 
+// 同时信任 www 与裸域两种形式，避免用户从 www/裸域之一访问时
+// 登录请求因来源不在信任列表被 better-auth 返回 403，
+// 而登录页会把任何 403 误判为「邮箱未验证」跳到验证页。
+function getTrustedOrigins(): string[] {
+  const origins: string[] = [];
+  const appUrl = envConfigs.app_url;
+  if (!appUrl) {
+    return origins;
+  }
+  origins.push(appUrl);
+  try {
+    const url = new URL(appUrl);
+    const host = url.hostname;
+    const altHost = host.startsWith('www.')
+      ? host.slice(4)
+      : `www.${host}`;
+    if (altHost) {
+      origins.push(`${url.protocol}//${altHost}`);
+    }
+  } catch {
+    // app_url 非法时保持只信任原值
+  }
+  return origins;
+}
+
 // Static auth options - NO database connection
 // This ensures zero database calls during build time
 const authOptions = {
   appName: envConfigs.app_name,
   baseURL: envConfigs.auth_url,
   secret: envConfigs.auth_secret,
-  trustedOrigins: envConfigs.app_url ? [envConfigs.app_url] : [],
+  trustedOrigins: getTrustedOrigins(),
   user: {
     // Allow persisting custom columns on user table.
     // Without this, better-auth may ignore extra properties during create/update.
@@ -128,6 +154,54 @@ export async function getAuthOptions(configs: Record<string, string>) {
           schema: schema,
         })
       : null,
+    hooks: {
+      before: createAuthMiddleware(async (ctx: any) => {
+        // 邮箱验证拦截（由后台 email_verification_enabled 开关控制，默认关闭）：
+        // 开关关闭时任何人登录都不拦截；开关开启时仅拦截未验证邮箱的普通用户，
+        // 管理员（admin / super_admin）无论如何都不拦截。
+        if (ctx?.path !== '/sign-in/email') {
+          return;
+        }
+        if (!emailVerificationEnabled) {
+          return;
+        }
+        const email = String(ctx.body?.email || '').toLowerCase();
+        if (!email) {
+          return;
+        }
+        try {
+          const [userRow] = await db()
+            .select({
+              id: schema.user.id,
+              emailVerified: schema.user.emailVerified,
+            })
+            .from(schema.user)
+            .where(eq(schema.user.email, email))
+            .limit(1);
+          // 用户不存在或已验证，交给后续密码校验流程
+          if (!userRow || userRow.emailVerified) {
+            return;
+          }
+          const isAdmin = await hasAnyRole(userRow.id, [
+            'admin',
+            'super_admin',
+          ]);
+          if (isAdmin) {
+            return;
+          }
+          throw new APIError('FORBIDDEN', {
+            message: 'EMAIL_NOT_VERIFIED',
+          });
+        } catch (e) {
+          if (e instanceof APIError) {
+            throw e;
+          }
+          // 查询异常时放行，避免故障阻断登录
+          console.log('email verification pre-check failed:', e);
+          return;
+        }
+      }),
+    },
     databaseHooks: {
       user: {
         create: {

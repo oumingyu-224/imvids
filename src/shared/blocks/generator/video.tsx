@@ -252,11 +252,10 @@ export function VideoGenerator({
 
   const [model, setModel] = useState(
     () =>
-      // BUG-24：支持落地页指定默认模型
+      // BUG-24：支持落地页指定默认模型（匹配即用，不因 locked 跳到第一个；
+      // 锁定模型由 ModelSelect 的锁定交互与生成时订阅校验兜底）
       ((defaultModel &&
-        getModelsByMode('video').find(
-          (m) => m.id === defaultModel && !m.locked
-        )?.id) ||
+        getModelsByMode('video').find((m) => m.id === defaultModel)?.id) ||
         getModelsByMode('video').find((m) => !m.locked)?.id) ??
       ''
   );

@@ -281,7 +281,10 @@ export function ImageGenerator({
       );
       if (matched) return matched.id;
     }
-    return MODEL_OPTIONS[0]?.value ?? '';
+    // 初始模型必须取统一模型表的合法 id（MODEL_OPTIONS 是旧 API 名表，
+    // 旧值会导致 currentModelParams/定价查不到 → 参数面板缺失、积分回退）
+    const firstAvailable = getModelsByMode('image').find((m) => !m.locked);
+    return firstAvailable?.id ?? '';
   });
   const [aspectRatio, setAspectRatio] = useState<string>('16:9'); // 默认宽高比
   const [resolution, setResolution] = useState<string>('2K'); // 默认分辨率（大写 K）
@@ -338,16 +341,8 @@ export function ImageGenerator({
             const firstProvider = providers[0];
             setProvider(firstProvider);
 
-            // Find first available model for this provider
-            const availableModel = MODEL_OPTIONS.find(
-              (option) =>
-                option.scenes.includes('text-to-image') &&
-                option.provider === firstProvider
-            );
-
-            if (availableModel) {
-              setModel(availableModel.value);
-            }
+            // 模型不由初始化 effect 设置：选什么就是什么（defaultModel / 用户选择）
+            // 已有合法模型（如模型页 defaultModel）不覆盖
           } else {
             // No providers configured, clear provider and model
             console.log(
@@ -423,15 +418,7 @@ export function ImageGenerator({
         const firstProvider = availableProviders[0];
         setProvider(firstProvider);
 
-        const availableModel = MODEL_OPTIONS.find(
-          (option) =>
-            option.scenes.includes('text-to-image') &&
-            option.provider === firstProvider
-        );
-
-        if (availableModel) {
-          setModel(availableModel.value);
-        }
+        // 模型不由初始化 effect 设置：选什么就是什么（defaultModel / 用户选择）
       }
     } else {
       if (appliedInitialConfigRef.current) {
@@ -449,15 +436,7 @@ export function ImageGenerator({
         const firstProvider = availableProviders[0];
         setProvider(firstProvider);
 
-        const availableModel = MODEL_OPTIONS.find(
-          (option) =>
-            option.scenes.includes('text-to-image') &&
-            option.provider === firstProvider
-        );
-
-        if (availableModel) {
-          setModel(availableModel.value);
-        }
+        // 模型不由初始化 effect 设置：选什么就是什么（defaultModel / 用户选择）
       }
     }
   }, [promptKey, availableProviders]);

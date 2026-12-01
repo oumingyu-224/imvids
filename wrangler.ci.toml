@@ -9,11 +9,9 @@ keep_vars = true
 binding = "ASSETS"
 directory = ".open-next/assets"
 
-# Hyperdrive 部署稳定后按 docs/cloudflare-manual-steps.md 第 4 步启用
-# [[hyperdrive]]
-# binding = "HYPERDRIVE"
-# id = ""
-# localConnectionString = ""
+[[hyperdrive]]
+binding = "HYPERDRIVE"
+id = "020587fe211b4d9184b9c87db83867e9"
 
 [observability]
 enabled = true
@@ -33,4 +31,4 @@ NEXT_PUBLIC_APPEARANCE = "system"
 DATABASE_PROVIDER = "postgresql"
 DB_SINGLETON_ENABLED = "false"
 DB_MAX_CONNECTIONS = "1"
-DB_SCHEMA = "chatgptimage2"
+DB_SCHEMA = "oddbeam"

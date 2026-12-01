@@ -91,7 +91,7 @@ export function Hero({
       <section
         id={section.id}
         className={cn(
-          `pt-26 pb-6 md:pt-34 md:pb-4`,
+          `relative pt-26 pb-6 md:pt-34 md:pb-4`,
           section.className,
           className
         )}

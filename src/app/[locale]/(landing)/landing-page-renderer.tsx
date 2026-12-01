@@ -86,8 +86,13 @@ export async function LandingPageRenderer({
   const page: DynamicPage = {
     sections: config.showSections.reduce<Record<string, Section>>(
       (acc, section) => {
-        // 面包屑：放在 hero 之后第一个内容区块上方，不进工作台（随 landing 分支切换隐藏）
-        if (section !== 'hero' && !acc.breadcrumbs && breadcrumbItems) {
+        // 面包屑：放在 hero 与提示词输入条之后第一个内容区块上方，不进工作台（随 landing 分支切换隐藏）
+        if (
+          section !== 'hero' &&
+          section !== 'prompt-showcase' &&
+          !acc.breadcrumbs &&
+          breadcrumbItems
+        ) {
           acc.breadcrumbs = {
             id: 'breadcrumbs',
             component: (

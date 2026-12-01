@@ -1317,12 +1317,14 @@ export function VideoGenerator({
                                 : handleGenerate
                             }
                             disabled={
+                              // 积分不足时保持可点（弹定价弹窗），不受内容校验禁用
                               isGenerating ||
-                              (isTextToVideoMode && !prompt.trim()) ||
-                              isPromptTooLong ||
-                              isReferenceUploading ||
-                              referenceUploadError ||
-                              (isImageToVideoMode && !singleVideoImage)
+                              (remainingCredits >= costCredits &&
+                                ((isTextToVideoMode && !prompt.trim()) ||
+                                  isPromptTooLong ||
+                                  isReferenceUploading ||
+                                  referenceUploadError ||
+                                  (isImageToVideoMode && !singleVideoImage)))
                             }
                             className="gradient-button inline-flex h-11 md:h-9 w-full items-center justify-center gap-2 whitespace-nowrap rounded-md bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground shadow transition-opacity hover:opacity-90 disabled:pointer-events-none disabled:opacity-50"
                           >

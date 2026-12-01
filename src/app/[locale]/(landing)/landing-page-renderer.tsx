@@ -7,8 +7,8 @@ import {
 } from '@/config/landing-pages';
 import { PromptShowcase } from '@/shared/blocks/common/prompt-showcase';
 import { RelatedModels } from '@/shared/blocks/common/related-models';
+import { Breadcrumbs } from '@/shared/blocks/common/breadcrumbs';
 import { JsonLd } from '@/shared/blocks/common/json-ld';
-// import { Breadcrumbs } from '@/shared/blocks/common/breadcrumbs';
 import { envConfigs } from '@/config';
 import { GeneratorErrorBoundary } from '@/shared/blocks/common/generator-error-boundary';
 import {
@@ -59,10 +59,44 @@ export async function LandingPageRenderer({
     createdAt: item.createdAt.toISOString(),
   }));
 
+  // 模型页标记 + 面包屑 items（hero 之后第一个内容区块上方可见，JSON-LD 同源）
+  const isModelPage = config.namespace.startsWith('models.');
+  const breadcrumbItems = (() => {
+    const brand = String(landingT.raw('breadcrumb.brand') || 'Oddbeam');
+    if (isModelPage) {
+      const currentSlug = config.namespace.replace('models.', '');
+      const modelName = String(t.raw('generator.title') || currentSlug);
+      return [
+        { name: brand, href: '/' },
+        { name: String(landingT.raw('breadcrumb.models') || 'Models'), href: '/models' },
+        { name: modelName },
+      ];
+    }
+    const canonicalUrl = config.metadata?.canonicalUrl;
+    const pageName = canonicalUrl
+      ? landingT.raw(`breadcrumb.pages.${canonicalUrl.replace(/^\//, '').replace(/\//g, '.')}`)
+      : null;
+    if (canonicalUrl && typeof pageName === 'string' && pageName) {
+      return [{ name: brand, href: '/' }, { name: pageName }];
+    }
+    return null;
+  })();
+
   // build page sections
   const page: DynamicPage = {
     sections: config.showSections.reduce<Record<string, Section>>(
       (acc, section) => {
+        // 面包屑：放在 hero 之后第一个内容区块上方，不进工作台（随 landing 分支切换隐藏）
+        if (section !== 'hero' && !acc.breadcrumbs && breadcrumbItems) {
+          acc.breadcrumbs = {
+            id: 'breadcrumbs',
+            component: (
+              <div className="mx-auto w-full max-w-7xl px-4 pt-6 md:px-8">
+                <Breadcrumbs items={breadcrumbItems} />
+              </div>
+            ),
+          };
+        }
         if (section === 'showcases-flow') {
           const sectionData = (t.raw(section) || landingT.raw(section)) as Section;
           // 展示区防空壳：DB 不足 8 条时回退静态 JSON 条目（内置 10 条）；
@@ -172,7 +206,6 @@ export async function LandingPageRenderer({
   const Page = await getThemePage('dynamic-page');
 
   // 模型页 JSON-LD：SoftwareApplication（三档真实价格）+ FAQPage（与页面可见 FAQ 逐字一致）
-  const isModelPage = config.namespace.startsWith('models.');
   let modelJsonLd: React.ReactNode = null;
   if (isModelPage) {
     const currentSlug = config.namespace.replace('models.', '');
@@ -217,37 +250,9 @@ export async function LandingPageRenderer({
     );
   }
 
-  // 面包屑已注释：面包屑内容不显示、只剩容器占位产生顶部空白（内页有、首页没有）
-  // const breadcrumbItems = (() => {
-  //   const brand = String(landingT.raw('breadcrumb.brand') || 'Oddbeam');
-  //   if (isModelPage) {
-  //     const currentSlug = config.namespace.replace('models.', '');
-  //     const modelName = String(t.raw('generator.title') || currentSlug);
-  //     return [
-  //       { name: brand, href: '/' },
-  //       { name: String(landingT.raw('breadcrumb.models') || 'Models'), href: '/models' },
-  //       { name: modelName },
-  //     ];
-  //   }
-  //   const canonicalUrl = config.metadata?.canonicalUrl;
-  //   const pageName = canonicalUrl
-  //     ? landingT.raw(`breadcrumb.pages.${canonicalUrl.replace(/^\//, '').replace(/\//g, '.')}`)
-  //     : null;
-  //   if (canonicalUrl && typeof pageName === 'string' && pageName) {
-  //     return [{ name: brand, href: '/' }, { name: pageName }];
-  //   }
-  //   return null;
-  // })();
-
   return (
     <>
       {modelJsonLd}
-      {/* 面包屑已注释：空容器占位导致内页顶部空白，首页无此项 */}
-      {/* {breadcrumbItems ? (
-        <div className="mx-auto w-full max-w-7xl px-4 pt-6 md:px-8">
-          <Breadcrumbs items={breadcrumbItems} />
-        </div>
-      ) : null} */}
       <GeneratorErrorBoundary>
         <LandingGeneratorToggle
           generator={config.workbenchGenerator}

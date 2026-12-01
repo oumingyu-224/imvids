@@ -184,6 +184,10 @@
     "show_theme": true,
     "show_locale": true
   },
+  "generator": {
+    "title": "AI 图片与视频生成器",
+    "description": "用 AI 生成图片和视频——把图片动成视频，两者都能在同一个工作台里编辑。"
+  },
   "hero": {
     "id": "hero",
     "title": "AI 视频与图片生成器",

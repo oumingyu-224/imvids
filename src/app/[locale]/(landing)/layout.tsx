@@ -3,6 +3,7 @@ import { getTranslations } from 'next-intl/server';
 
 import { getThemeLayout } from '@/core/theme';
 import { LocaleDetector } from '@/shared/blocks/common';
+import { SupportWidget } from '@/shared/blocks/tickets/support-widget';
 import {
   Footer as FooterType,
   Header as HeaderType,
@@ -27,6 +28,7 @@ export default async function LandingLayout({
     <Layout header={header} footer={footer}>
       <LocaleDetector />
       {children}
+      <SupportWidget />
     </Layout>
   );
 }

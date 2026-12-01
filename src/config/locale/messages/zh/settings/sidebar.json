@@ -26,6 +26,11 @@
         "title": "我的作品",
         "url": "/settings/my-works",
         "icon": "ImageIcon"
+      },
+      {
+        "title": "工单",
+        "url": "/settings/tickets",
+        "icon": "LifeBuoy"
       }
     ]
   },

@@ -681,7 +681,7 @@
         {
           "title": "邮箱",
           "icon": "Mail",
-          "url": "mailto:support@oddbeam.com",
+          "url": "mailto:noreply@oddbeam.com",
           "target": "_self"
         }
       ]

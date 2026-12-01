@@ -15,6 +15,13 @@
       "when": 1793091291808,
       "tag": "0001_cooing_silver_samurai",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796125974189,
+      "tag": "0002_quick_genesis",
+      "breakpoints": true
     }
   ]
 }

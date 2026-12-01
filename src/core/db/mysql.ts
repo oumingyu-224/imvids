@@ -1,5 +1,6 @@
 import 'server-only';
 
+import { getCloudflareContext } from '@opennextjs/cloudflare';
 import { drizzle } from 'drizzle-orm/mysql2';
 import mysql from 'mysql2';
 
@@ -16,14 +17,18 @@ export function getMysqlDb() {
   let isHyperdrive = false;
 
   if (isCloudflareWorker) {
-    const { env }: { env: any } = { env: {} };
-    // Detect if set Hyperdrive
-    isHyperdrive = 'HYPERDRIVE' in env;
-
-    if (isHyperdrive) {
-      const hyperdrive = env.HYPERDRIVE;
-      databaseUrl = hyperdrive.connectionString;
-      console.log('using Hyperdrive connection');
+    try {
+      // Use OpenNext to access the real Workers env bindings
+      const { env } = getCloudflareContext();
+      // Detect if set Hyperdrive
+      if (env && 'HYPERDRIVE' in env) {
+        isHyperdrive = true;
+        const hyperdrive = (env as unknown as Record<string, { connectionString: string }>)['HYPERDRIVE'];
+        databaseUrl = hyperdrive.connectionString;
+        console.log('using Hyperdrive connection');
+      }
+    } catch {
+      // getCloudflareContext throws outside request context (e.g. build time) — fall back to envConfigs
     }
   }
 

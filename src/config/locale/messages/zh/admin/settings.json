@@ -26,7 +26,8 @@
     "credit": "积分",
     "appinfo": "应用信息",
     "user_role": "用户角色",
-    "prompt_moderation": "提示词审核"
+    "prompt_moderation": "提示词审核",
+    "cloudflare_email": "Cloudflare 邮件发送"
   },
   "edit": {
     "title": "设置",
@@ -197,6 +198,7 @@
     "affonso": "自定义 <a href=\"https://affonso.io?atp=shipany\" class=\"text-primary\" target=\"_blank\">Affonso</a> 设置",
     "promotekit": "自定义 <a href=\"https://www.promotekit.com?via=shipany\" class=\"text-primary\" target=\"_blank\">PromoteKit</a> 设置",
     "crisp": "自定义 <a href=\"https://crisp.chat\" class=\"text-primary\" target=\"_blank\">Crisp</a> 设置",
-    "tawk": "自定义 <a href=\"https://www.tawk.to\" class=\"text-primary\" target=\"_blank\">Tawk</a> 设置"
+    "tawk": "自定义 <a href=\"https://www.tawk.to\" class=\"text-primary\" target=\"_blank\">Tawk</a> 设置",
+    "cloudflare_email": "通过 Cloudflare Email Service（send_email 绑定）发信，需先在 CF 控制台完成域名接入。"
   }
 }

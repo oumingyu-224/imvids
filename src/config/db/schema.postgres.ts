@@ -648,3 +648,46 @@ export const showcase = table(
     index('idx_showcase_tags').on(table.tags),
   ]
 );
+
+// ─── Tickets (工单/支持) ─────────────────────────────────────────────────────
+
+export const ticket = table(
+  'ticket',
+  {
+    id: text('id').primaryKey(),
+    userId: text('user_id')
+      .notNull()
+      .references(() => user.id),
+    title: text('title').notNull(),
+    status: text('status').notNull().default('open'), // open | replied | closed
+    createdAt: timestamp('created_at').defaultNow().notNull(),
+    updatedAt: timestamp('updated_at').defaultNow().notNull(),
+  },
+  (t) => [
+    index('idx_ticket_user').on(t.userId),
+    index('idx_ticket_status').on(t.status),
+  ]
+);
+
+export const ticketMessage = table(
+  'ticket_message',
+  {
+    id: text('id').primaryKey(),
+    ticketId: text('ticket_id')
+      .notNull()
+      .references(() => ticket.id),
+    userId: text('user_id')
+      .notNull()
+      .references(() => user.id),
+    role: text('role').notNull().default('user'), // user | admin
+    content: text('content').notNull(),
+    attachments: text('attachments').notNull().default('[]'), // JSON array of image URLs
+    createdAt: timestamp('created_at').defaultNow().notNull(),
+  },
+  (t) => [index('idx_ticket_message_ticket').on(t.ticketId)]
+);
+
+export type Ticket = typeof ticket.$inferSelect;
+export type NewTicket = typeof ticket.$inferInsert;
+export type TicketMessage = typeof ticketMessage.$inferSelect;
+export type NewTicketMessage = typeof ticketMessage.$inferInsert;

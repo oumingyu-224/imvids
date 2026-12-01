@@ -26,7 +26,8 @@
     "credit": "Credit",
     "appinfo": "App Info",
     "user_role": "User Role",
-    "prompt_moderation": "Prompt Moderation"
+    "prompt_moderation": "Prompt Moderation",
+    "cloudflare_email": "Cloudflare Email Service"
   },
   "edit": {
     "title": "Settings",
@@ -197,6 +198,7 @@
     "affonso": "custom your <a href=\"https://affonso.io?atp=shipany\" class=\"text-primary\" target=\"_blank\">Affonso</a> settings",
     "promotekit": "custom your <a href=\"https://www.promotekit.com?via=shipany\" class=\"text-primary\" target=\"_blank\">PromoteKit</a> settings",
     "crisp": "custom your <a href=\"https://crisp.chat\" class=\"text-primary\" target=\"_blank\">Crisp</a> settings",
-    "tawk": "custom your <a href=\"https://www.tawk.to\" class=\"text-primary\" target=\"_blank\">Tawk</a> settings"
+    "tawk": "custom your <a href=\"https://www.tawk.to\" class=\"text-primary\" target=\"_blank\">Tawk</a> settings",
+    "cloudflare_email": "Send emails via Cloudflare Email Service (send_email binding). Domain must be onboarded first."
   }
 }

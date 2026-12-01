@@ -1,13 +1,13 @@
 {
-    "header": {
-      "brand": {
-        "title": "ChatGPT Image 2",
-        "logo": {
-          "src": "/logo.png",
-          "alt": "ChatGPT Image 2"
-        },
-        "url": "/admin"
+  "header": {
+    "brand": {
+      "title": "ChatGPT Image 2",
+      "logo": {
+        "src": "/logo.png",
+        "alt": "ChatGPT Image 2"
       },
+      "url": "/admin"
+    },
     "show_trigger": false
   },
   "main_navs": [
@@ -59,6 +59,11 @@
               "title": "Showcases",
               "icon": "Image",
               "url": "/admin/showcases"
+            },
+            {
+              "title": "Tickets",
+              "url": "/admin/tickets",
+              "icon": "LifeBuoy"
             }
           ]
         },
@@ -159,7 +164,7 @@
         },
         {
           "title": "Email",
-          "url": "mailto:support@oddbeam.com",
+          "url": "mailto:noreply@oddbeam.com",
           "icon": "Mail",
           "target": "_blank"
         }

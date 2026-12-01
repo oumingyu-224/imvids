@@ -42,7 +42,7 @@ export function Footer({ footer }: { footer: FooterType }) {
               ) : null}
 
               <a
-                href={emailItem?.url || 'mailto:support@oddbeam.com'}
+                href={emailItem?.url || 'mailto:noreply@oddbeam.com'}
                 target={emailItem?.target || '_self'}
                 aria-label={emailItem?.title || 'Subscribe'}
                 className="inline-flex size-11 items-center justify-center rounded-xl bg-[#1773ea] text-white shadow-[0_12px_24px_rgba(23,115,234,0.22)] transition-transform hover:-translate-y-0.5"

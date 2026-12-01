@@ -13,6 +13,10 @@ directory = ".open-next/assets"
 binding = "HYPERDRIVE"
 id = "020587fe211b4d9184b9c87db83867e9"
 
+# Cloudflare Email Service 发信绑定（需先在控制台完成域名接入）
+[[send_email]]
+name = "EMAIL"
+
 [observability]
 enabled = true
 

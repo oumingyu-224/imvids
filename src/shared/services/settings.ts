@@ -201,6 +201,12 @@ export async function getSettingGroups() {
       tab: 'email',
     },
     {
+      name: 'cloudflare_email',
+      title: t('groups.cloudflare_email'),
+      description: t('descriptions.cloudflare_email'),
+      tab: 'email',
+    },
+    {
       name: 'r2',
       title: t('groups.r2'),
       description: t('descriptions.r2'),
@@ -734,6 +740,22 @@ export async function getSettings() {
       type: 'text',
       placeholder: 'Flux Klein Two <no-reply@mail.shipany.site>',
       group: 'resend',
+      tab: 'email',
+    },
+    {
+      name: 'cf_email_enabled',
+      title: 'Enabled (Cloudflare Email Service)',
+      type: 'switch',
+      value: 'false',
+      group: 'cloudflare_email',
+      tab: 'email',
+    },
+    {
+      name: 'cf_sender_email',
+      title: 'CF Sender Email',
+      type: 'text',
+      placeholder: 'OddBeam <noreply@oddbeam.com>',
+      group: 'cloudflare_email',
       tab: 'email',
     },
     {

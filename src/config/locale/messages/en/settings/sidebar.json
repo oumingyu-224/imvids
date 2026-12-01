@@ -26,6 +26,11 @@
         "title": "My Works",
         "url": "/settings/my-works",
         "icon": "ImageIcon"
+      },
+      {
+        "title": "Tickets",
+        "url": "/settings/tickets",
+        "icon": "LifeBuoy"
       }
     ]
   },

@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "title": "Veo 3.1 — Deliverable-Grade AI Video with Native Audio | Oddbeam",
-    "description": "Google Veo 3.1 Premium on Oddbeam renders 8-second clips at up to 4K with dialogue and ambience generated in the same pass, first/last frame control, and up to 3 reference images. 200 credits, available from the Pro plan up."
+    "title": "Veo 3.1 — Cinematic AI Video with Native Audio | Oddbeam",
+    "description": "Generate 8-second Veo 3.1 clips at up to 4K with native dialogue and ambience, first/last frame control, and 3 reference images. From 200 credits."
   },
   "generator": {
     "title": "Veo 3.1 Video Generator"
@@ -35,7 +35,7 @@
     "block": "features-step",
     "id": "usage",
     "title": "From Keyframe to Deliverable",
-    "description": "Veo 3.1 is built for finishing work, not drafts — the workflow:",
+    "description": "This generator is built for finishing work, not drafts — the workflow:",
     "image": {
       "src": "/imgs/features/1.png",
       "alt": "usage"
@@ -53,7 +53,7 @@
       },
       {
         "title": "Write Dialogue Into the Prompt",
-        "description": "Put spoken lines in quotes and describe the ambience. Veo 3.1 generates the picture and its native audio — lip-synced dialogue, room tone, effects — in one synchronized pass, no dubbing session after.",
+        "description": "Put spoken lines in quotes and describe the ambience. The model generates the picture and its native audio — lip-synced dialogue, room tone, effects — in one synchronized pass, no dubbing session after.",
         "image": {
           "src": "/imgs/features/6.png",
           "alt": "usage"
@@ -61,7 +61,7 @@
       },
       {
         "title": "Bridge Shots with First & Last Frames",
-        "description": "Define where a shot starts and where it must end, and Veo 3.1 renders the transition with matching audio — the connective tissue that turns 8-second clips into a continuous narrative.",
+        "description": "Define where a shot starts and where it must end, and it renders the transition with matching audio — the connective tissue that turns 8-second clips into a continuous narrative.",
         "image": {
           "src": "/imgs/features/7.png",
           "alt": "usage"
@@ -104,7 +104,7 @@
       },
       {
         "title": "Google's cinematic benchmark",
-        "description": "Veo 3.1 is Google DeepMind's flagship video line, strong across cinematic styles and camera language — when the brief says film-quality, this is the model that definition points to.",
+        "description": "Behind it is Google DeepMind's flagship video line, strong across cinematic styles and camera language — when the brief says film-quality, this is the model that definition points to.",
         "icon": "RiMovie2Line"
       }
     ]
@@ -112,12 +112,12 @@
   "testimonials": {
     "id": "testimonials",
     "title": "Where the Final Cut Comes From",
-    "description": "Teams that render their keepers on Veo 3.1.",
+    "description": "Teams that render their keepers here.",
     "items": [
       {
         "name": "Brand Film Producer",
         "role": "Agency Production",
-        "quote": "The client sees 4K with dialogue already in the clip — no scratch track, no 'sound comes later' conversation. Veo 3.1 outputs walk straight into the review deck.",
+        "quote": "The client sees 4K with dialogue already in the clip — no scratch track, no 'sound comes later' conversation. My renders walk straight into the review deck.",
         "image": {
           "src": "/imgs/avatars/1.png",
           "alt": "Brand Film Producer"
@@ -152,24 +152,24 @@
         "answer": "Veo 3.1 Premium costs 200 credits per generation on Oddbeam. Unlimited plan subscribers pay 100 credits per clip, and yearly Unlimited brings it to 80. It is not available on the Starter plan — the Pro plan at $89.99 per month with 10,000 credits covers about 50 generations."
       },
       {
-        "question": "How long can a Veo 3.1 clip be?",
+        "question": "How long can a clip be?",
         "answer": "Each generation renders up to 8 seconds. Longer narratives are assembled by chaining clips with first/last frame control and consistent reference images, keeping characters and style continuous across every shot in the sequence."
       },
       {
-        "question": "Does Veo 3.1 generate audio with the video?",
+        "question": "Does the model generate audio with the video?",
         "answer": "Yes — native audio is the model's signature. Dialogue with lip-sync, ambience, and sound effects are generated in the same pass as the picture, so the clip that renders is a complete audiovisual deliverable with no dubbing step."
       },
       {
-        "question": "What resolutions and formats does Veo 3.1 support?",
+        "question": "What resolutions and formats are supported?",
         "answer": "720p, 1080p, and up to 4K output, in both 16:9 landscape and 9:16 vertical. Draft in 1080p and re-render the keeper at 4K, or generate vertical directly for Shorts and Reels placement."
       },
       {
-        "question": "How many reference images can Veo 3.1 take?",
+        "question": "How many reference images can I use?",
         "answer": "Up to 3 reference images per generation. Use them to pin a character's identity, a product's appearance, or a scene's style — Google's ingredient-based system keeps those elements consistent across every clip generated from the same set."
       },
       {
         "question": "Veo 3.1 or Kling 2.5 — which should I pick?",
-        "answer": "Pick Veo 3.1 for finishing: 4K, native audio, and reference-locked characters at 200 credits. Pick Kling 2.5 for high-action motion at 100 credits with sound added in post. One renders the deliverable, the other fills the action reel."
+        "answer": "Pick this model for finishing: 4K, native audio, and reference-locked characters at 200 credits. Pick Kling 2.5 for high-action motion at 100 credits with sound added in post. One renders the deliverable, the other fills the action reel."
       }
     ]
   },

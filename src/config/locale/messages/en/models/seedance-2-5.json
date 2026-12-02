@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "title": "Seedance 2.5 — 30-Second One-Take AI Video with Sound | Oddbeam",
-    "description": "Seedance 2.5 on Oddbeam renders a full 30-second single take with native audio: Shot 1/Shot 2 multi-shot scripting, up to 50 multimodal references, timestamp direction, and region editing. 160 credits per generation."
+    "title": "Seedance 2.5 — 30s One-Take AI Video with Sound | Oddbeam",
+    "description": "Render a full 30-second single take with native audio: multi-shot scripting, 50 multimodal references, timestamp direction, and region editing. 160 credits."
   },
   "generator": {
     "title": "Seedance 2.5 Video Generator"

@@ -1,6 +1,7 @@
 'use client';
 
 import { Star } from 'lucide-react';
+import { useEffect, useState } from 'react';
 
 import { LazyImage } from '@/shared/blocks/common';
 import { ScrollAnimation } from '@/shared/components/ui/scroll-animation';
@@ -15,6 +16,13 @@ export function Testimonials({
   className?: string;
 }) {
   const items = section.items ?? [];
+
+  // 无缝滚动的第二份拷贝只在客户端挂载后渲染：
+  // SSR/爬虫 HTML 里每个客户只出现一次，避免重复内容
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => {
+    setMounted(true);
+  }, []);
 
   const TestimonialCard = ({ item }: { item: SectionItem }) => {
     return (
@@ -87,13 +95,19 @@ export function Testimonials({
               className="flex w-max gap-6 will-change-transform"
               style={{ animation: 'testimonials-marquee 48s linear infinite' }}
             >
-              {/* 双份拼接：配合 translate3d(calc(-100% - 1.5rem)) 实现无缝循环滚动 */}
-              {[...items, ...items].map((item, index) => (
-                <TestimonialCard
-                  key={`testimonial-${index}`}
-                  item={item}
-                />
+              {/* 第一份：服务端渲染，爬虫可见 */}
+              {items.map((item, index) => (
+                <TestimonialCard key={`testimonial-${index}`} item={item} />
               ))}
+              {/* 第二份：客户端挂载后渲染，配合 translate3d(calc(-100% - 1.5rem)) 无缝循环 */}
+              {mounted
+                ? items.map((item, index) => (
+                    <TestimonialCard
+                      key={`testimonial-clone-${index}`}
+                      item={item}
+                    />
+                  ))
+                : null}
             </div>
           </div>
         </ScrollAnimation>

@@ -2,6 +2,10 @@ import { MetadataRoute } from 'next';
 
 import { envConfigs } from '@/config';
 import { defaultLocale, locales } from '@/config/locale';
+import { getPosts, PostStatus, PostType } from '@/shared/models/post';
+
+// sitemap 依赖数据库查询，不参与构建期静态生成
+export const dynamic = 'force-dynamic';
 
 // 只收本域真实存在且可索引的静态页面：
 // - 不带 query / 参数 / 双斜杠
@@ -51,23 +55,42 @@ const pathLastModified: Record<string, string> = {
 const modelsLastModified = '2026-10-27';
 const fallbackLastModified = '2026-10-28';
 
-export default function sitemap(): MetadataRoute.Sitemap {
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const appUrl = envConfigs.app_url; // 已统一去尾斜杠，不会产生 //
 
-  return locales.flatMap((locale) =>
-    staticPaths.map((path) => ({
+  // 已发布的博客文章：每篇文章按 locale 生成 /blog/<slug> 与 /zh/blog/<slug>
+  const posts = await getPosts({
+    type: PostType.ARTICLE,
+    status: PostStatus.PUBLISHED,
+    limit: 500,
+  });
+  const blogEntries = locales.flatMap((locale) =>
+    posts.map((post) => ({
       url:
         locale === defaultLocale
-          ? `${appUrl}${path || '/'}`
-          : `${appUrl}/${locale}${path}`,
-      lastModified: new Date(
-        pathLastModified[path] ??
-          (path.startsWith('/') && path !== '/' && isModelPage(path)
-            ? modelsLastModified
-            : fallbackLastModified)
-      ),
+          ? `${appUrl}/blog/${post.slug}`
+          : `${appUrl}/${locale}/blog/${post.slug}`,
+      lastModified: post.updatedAt,
     }))
   );
+
+  return [
+    ...locales.flatMap((locale) =>
+      staticPaths.map((path) => ({
+        url:
+          locale === defaultLocale
+            ? `${appUrl}${path || '/'}`
+            : `${appUrl}/${locale}${path}`,
+        lastModified: new Date(
+          pathLastModified[path] ??
+            (path.startsWith('/') && path !== '/' && isModelPage(path)
+              ? modelsLastModified
+              : fallbackLastModified)
+        ),
+      }))
+    ),
+    ...blogEntries,
+  ];
 }
 
 const MODEL_PAGE_PATHS = new Set([

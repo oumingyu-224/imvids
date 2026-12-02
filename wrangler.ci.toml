@@ -22,7 +22,7 @@ enabled = true
 
 [vars]
 # app（敏感值 DATABASE_URL / AUTH_SECRET 不放此文件，走控制台 Secrets）
-NEXT_PUBLIC_APP_URL = "https://www.oddbeam.com"
+NEXT_PUBLIC_APP_URL = "https://oddbeam.com"
 NEXT_PUBLIC_APP_NAME = "oddbeam"
 
 # theme

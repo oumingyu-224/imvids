@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "MiniMax H3 — Direct Every Modality in One Prompt | Oddbeam",
-    "description": "MiniMax H3 on Oddbeam unifies text, images, video, and audio in one creative context: reference a Hitchcock camera move, a character photo, and a vocal take in the same generation. 4-15s clips at 768P or 2K with native stereo, 100 credits."
+    "description": "Direct text, images, video, and audio in one prompt: camera moves, characters, and vocals in a single generation. 4-15s at up to 2K, 100 credits."
   },
   "generator": {
     "title": "MiniMax H3 Video Generator"

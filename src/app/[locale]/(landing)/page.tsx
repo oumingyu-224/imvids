@@ -11,9 +11,11 @@ export const dynamic = 'force-dynamic';
 export const revalidate = 0;
 
 // 首页 JSON-LD：Organization + WebSite + SoftwareApplication（全部真实档位）
-function buildHomeJsonLd() {
+function buildHomeJsonLd(locale: string) {
   const appName = envConfigs.app_name || 'Oddbeam';
   const appUrl = envConfigs.app_url;
+  const pageUrl = locale === 'zh' ? `${appUrl}/zh` : appUrl;
+  const inLanguage = locale === 'zh' ? 'zh-CN' : 'en';
   return (
     <>
       <JsonLd
@@ -21,7 +23,7 @@ function buildHomeJsonLd() {
           '@context': 'https://schema.org',
           '@type': 'Organization',
           name: appName,
-          url: appUrl,
+          url: pageUrl,
           logo: `${appUrl}/logo.png`,
         }}
       />
@@ -30,7 +32,8 @@ function buildHomeJsonLd() {
           '@context': 'https://schema.org',
           '@type': 'WebSite',
           name: appName,
-          url: appUrl,
+          url: pageUrl,
+          inLanguage,
         }}
       />
       <JsonLd
@@ -40,7 +43,8 @@ function buildHomeJsonLd() {
           name: appName,
           applicationCategory: 'MultimediaApplication',
           operatingSystem: 'Web',
-          url: appUrl,
+          url: pageUrl,
+          inLanguage,
           offers: buildPricingAggregateOffer(),
         }}
       />
@@ -61,7 +65,7 @@ export default async function LandingPage({
 
   return (
     <>
-      {buildHomeJsonLd()}
+      {buildHomeJsonLd(locale)}
       <LandingPageRenderer
         locale={locale}
         config={homeLandingPageConfig}

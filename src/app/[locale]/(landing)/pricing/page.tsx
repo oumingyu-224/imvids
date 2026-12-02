@@ -65,6 +65,9 @@ export default async function PricingPage({
             { name: tl.raw('breadcrumb.pages.pricing') },
           ]}
         />
+        <h1 className="text-foreground mt-6 text-3xl font-semibold tracking-tight md:text-4xl">
+          {t.raw('h1')}
+        </h1>
       </div>
       <Page locale={locale} page={page} />
     </>

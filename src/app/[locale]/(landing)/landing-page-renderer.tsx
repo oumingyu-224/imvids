@@ -15,7 +15,6 @@ import {
   getCurrentSubscription,
   type Subscription,
 } from '@/shared/models/subscription';
-import { getLatestShowcases } from '@/shared/models/showcase';
 import { getUserInfo } from '@/shared/models/user';
 import { DynamicPage, Section } from '@/shared/types/blocks/landing';
 import { ShowcasesFlowDynamic } from '@/themes/default/blocks/showcases-flow-dynamic';
@@ -44,20 +43,6 @@ export async function LandingPageRenderer({
       currentSubscription = await getCurrentSubscription(user.id);
     }
   } catch {}
-
-  // Fetch showcases data server-side for faster initial render
-  const rawShowcases = config.showSections.includes('showcases-flow')
-    ? await getLatestShowcases({
-        excludeTags: 'hairstyles',
-        sortOrder: 'desc',
-        limit: 20,
-      })
-    : [];
-
-  const initialShowcases = rawShowcases.map((item) => ({
-    ...item,
-    createdAt: item.createdAt.toISOString(),
-  }));
 
   // 模型页标记 + 面包屑 items（hero 之后第一个内容区块上方可见，JSON-LD 同源）
   const isModelPage = config.namespace.startsWith('models.');
@@ -104,38 +89,8 @@ export async function LandingPageRenderer({
         }
         if (section === 'showcases-flow') {
           const sectionData = (t.raw(section) || landingT.raw(section)) as Section;
-          // 展示区防空壳：DB 不足 8 条时回退静态 JSON 条目（内置 10 条）；
-          // 静态也不足 8 条则整节不渲染，绝不留 "No items found" 空态
-          const staticItems = Array.isArray(
-            (sectionData as Record<string, unknown>).items
-          )
-            ? ((sectionData as Record<string, unknown>).items as Array<{
-                title?: string;
-                description?: string;
-                image?: { src?: string; alt?: string };
-                video?: string;
-                prompt?: string;
-              }>)
-            : [];
-          const displayItems =
-            initialShowcases.length >= 8
-              ? initialShowcases
-              : staticItems
-                  .filter((item) => item.image?.src || item.video)
-                  .map((item, index) => ({
-                    id: `static-showcase-${index}`,
-                    title: item.title ?? '',
-                    description: item.description ?? '',
-                    prompt: item.prompt ?? '',
-                    image: item.image?.src ?? '',
-                    video: item.video ?? null,
-                    createdAt: new Date(0).toISOString(),
-                  }));
-
-          if (displayItems.length < 8) {
-            return acc;
-          }
-
+          // 按需加载：服务端不再查库预取，组件挂载后自行 fetch /api/showcases/latest，
+          // 避免 20 条 showcase 全量序列化进 RSC payload
           acc[section] = {
             ...sectionData,
             component: (
@@ -146,7 +101,6 @@ export async function LandingPageRenderer({
                 description={sectionData.description}
                 excludeTags="hairstyles"
                 sortOrder="desc"
-                initialItems={displayItems}
               />
             ),
           };
@@ -237,7 +191,10 @@ export async function LandingPageRenderer({
             name: modelName,
             applicationCategory: 'MultimediaApplication',
             operatingSystem: 'Web',
-            url: `${envConfigs.app_url}/${currentSlug}`,
+            url: `${envConfigs.app_url}${
+              locale === 'zh' ? '/zh' : ''
+            }/${currentSlug}`,
+            inLanguage: locale === 'zh' ? 'zh-CN' : 'en',
             description,
             offers: buildPricingAggregateOffer(),
           }}

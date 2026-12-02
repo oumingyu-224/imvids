@@ -179,6 +179,7 @@ export async function getPost({
             created_at: postData.createdAt.toISOString(),
             locale,
           }) || '',
+        date: postData.createdAt.toISOString(),
         author_name: postData.authorName || '',
         author_image: postData.authorImage || '',
         author_role: '',
@@ -237,6 +238,8 @@ export async function getLocalPost({
           locale,
         })
       : '',
+    date: frontmatter.created_at || '',
+    image: frontmatter.image || '',
     author_name: frontmatter.author_name || '',
     author_image: frontmatter.author_image || '',
     author_role: '',

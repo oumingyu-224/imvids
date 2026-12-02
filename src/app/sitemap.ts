@@ -1,5 +1,6 @@
 import { MetadataRoute } from 'next';
 
+import { postsSource } from '@/core/docs/source';
 import { envConfigs } from '@/config';
 import { defaultLocale, locales } from '@/config/locale';
 import { getPosts, PostStatus, PostType } from '@/shared/models/post';
@@ -58,21 +59,38 @@ const fallbackLastModified = '2026-10-28';
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const appUrl = envConfigs.app_url; // 已统一去尾斜杠，不会产生 //
 
-  // 已发布的博客文章：每篇文章按 locale 生成 /blog/<slug> 与 /zh/blog/<slug>
-  const posts = await getPosts({
+  // 博客文章：本地 mdx（postsSource）+ 数据库（getPosts）合并，去重后按 locale 生成
+  // lastmod 用文章真实日期，不写死
+  const blogUrlSet = new Map<string, MetadataRoute.Sitemap[number]>();
+
+  // 本地文章（content/posts/*.mdx，线上文章的实际存储位置）
+  for (const locale of locales) {
+    const localePrefix = locale === defaultLocale ? '' : `/${locale}`;
+    for (const page of postsSource.getPages(locale)) {
+      const slug = page.slugs[0];
+      const date = (page.data as { created_at?: string }).created_at;
+      blogUrlSet.set(`${localePrefix}/blog/${slug}`, {
+        url: `${appUrl}${localePrefix}/blog/${slug}`,
+        lastModified: date ? new Date(date) : new Date(),
+      });
+    }
+  }
+
+  // 数据库文章（status=published）
+  const dbPosts = await getPosts({
     type: PostType.ARTICLE,
     status: PostStatus.PUBLISHED,
     limit: 500,
   });
-  const blogEntries = locales.flatMap((locale) =>
-    posts.map((post) => ({
-      url:
-        locale === defaultLocale
-          ? `${appUrl}/blog/${post.slug}`
-          : `${appUrl}/${locale}/blog/${post.slug}`,
-      lastModified: post.updatedAt,
-    }))
-  );
+  for (const post of dbPosts) {
+    for (const locale of locales) {
+      const localePrefix = locale === defaultLocale ? '' : `/${locale}`;
+      blogUrlSet.set(`${localePrefix}/blog/${post.slug}`, {
+        url: `${appUrl}${localePrefix}/blog/${post.slug}`,
+        lastModified: post.updatedAt,
+      });
+    }
+  }
 
   return [
     ...locales.flatMap((locale) =>
@@ -89,7 +107,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         ),
       }))
     ),
-    ...blogEntries,
+    ...blogUrlSet.values(),
   ];
 }
 

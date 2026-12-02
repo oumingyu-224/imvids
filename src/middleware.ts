@@ -6,11 +6,14 @@ import { routing } from '@/core/i18n/config';
 
 const intlMiddleware = createIntlMiddleware(routing);
 
+// 集中维护的博客旧 slug → 新路径映射（301）。以后文章换 slug 都往里加。
+// 目标路径不带 locale 前缀；中文侧自动映射到 /zh + 目标。
+const LEGACY_BLOG_SLUG_REDIRECTS: Record<string, string> = {
+  'what-is-chatgpt-image-2': '/blog',
+};
+
 export async function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl;
-
-  // Handle internationalization first
-  const intlResponse = intlMiddleware(request);
 
   // Extract locale from pathname
   const locale = pathname.split('/')[1];
@@ -18,6 +21,19 @@ export async function middleware(request: NextRequest) {
   const pathWithoutLocale = isValidLocale
     ? pathname.slice(locale.length + 1)
     : pathname;
+
+  // 博客旧 slug 301 重定向（/blog/<旧slug> 与 /zh/blog/<旧slug>）
+  const blogSlugMatch = pathWithoutLocale.match(/^\/blog\/([^/]+)$/);
+  if (blogSlugMatch && LEGACY_BLOG_SLUG_REDIRECTS[blogSlugMatch[1]]) {
+    const destination = LEGACY_BLOG_SLUG_REDIRECTS[blogSlugMatch[1]];
+    return NextResponse.redirect(
+      new URL(isValidLocale ? `/${locale}${destination}` : destination, request.url),
+      301
+    );
+  }
+
+  // Handle internationalization first
+  const intlResponse = intlMiddleware(request);
 
   // Only check authentication for admin routes
   if (

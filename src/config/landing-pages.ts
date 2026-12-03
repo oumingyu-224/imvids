@@ -13,13 +13,6 @@ export interface LandingPageConfig {
   workbenchGenerator: LandingGeneratorType;
   /** 默认选中的工作台模型（generator models.ts 的 id），模型页绑定本页主模型 */
   defaultModel?: string;
-  /** 视频工作台默认 tab（'text-to-video' | 'image-to-video' | 'video-to-video'），不传走原默认 */
-  defaultTab?: string;
-  /**
-   * 玩法页开关：输出 SoftwareApplication + FAQPage 结构化数据，但不走模型页分支
-   * （面包屑不挂 Models、不进 MODEL_PAGES 注册表）
-   */
-  structuredData?: boolean;
   /** Metadata config for getMetadata */
   metadata?: {
     metadataKey: string;
@@ -179,20 +172,3 @@ export const fluxKontextMaxModelPageConfig = modelPageConfig('flux-kontext-max',
 export const nanoBanana2ModelPageConfig = modelPageConfig('nano-banana-2', 'image', 'nano-banana-2');
 export const seedream5LiteModelPageConfig = modelPageConfig('seedream-5-lite', 'image', 'seedream-5-lite');
 export const grokImagineImageModelPageConfig = modelPageConfig('grok-imagine-image', 'image', 'grok-imagine-image');
-
-// —— 玩法页：结构同模型页，但不进 MODEL_PAGES、面包屑不挂 Models ——
-// presets 与 related_links 由页面 namespace 的 i18n 提供（presets / related_links 字段），不写死在这里
-export const santaVideoPageConfig: LandingPageConfig = {
-  namespace: 'ai.santa-video',
-  showSections: MODEL_PAGE_SECTIONS,
-  lockedMode: true,
-  defaultMode: 'video',
-  workbenchGenerator: 'video',
-  defaultModel: 'minimax-h3',
-  defaultTab: 'image-to-video',
-  structuredData: true,
-  metadata: {
-    metadataKey: 'ai.santa-video.metadata',
-    canonicalUrl: '/ai-santa-video',
-  },
-};

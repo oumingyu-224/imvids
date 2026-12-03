@@ -5,10 +5,7 @@ import { buildPricingAggregateOffer } from '@/config/constants/pricing';
 import {
   type LandingPageConfig,
 } from '@/config/landing-pages';
-import {
-  PromptShowcase,
-  type PromptPreset,
-} from '@/shared/blocks/common/prompt-showcase';
+import { PromptShowcase } from '@/shared/blocks/common/prompt-showcase';
 import { RelatedModels } from '@/shared/blocks/common/related-models';
 import { Breadcrumbs } from '@/shared/blocks/common/breadcrumbs';
 import { JsonLd } from '@/shared/blocks/common/json-ld';
@@ -47,8 +44,7 @@ export async function LandingPageRenderer({
     }
   } catch {}
 
-  // 模型页/玩法页标记 + 面包屑 items（hero 之后第一个内容区块上方可见，JSON-LD 同源）
-  // 玩法页（structuredData: true）：有 JSON-LD，但面包屑走通用 pages 分支，不挂 Models
+  // 模型页标记 + 面包屑 items（hero 之后第一个内容区块上方可见，JSON-LD 同源）
   const isModelPage = config.namespace.startsWith('models.');
   const breadcrumbItems = (() => {
     const brand = String(landingT.raw('breadcrumb.brand') || 'Oddbeam');
@@ -116,18 +112,12 @@ export async function LandingPageRenderer({
                   className="mt-12"
                   lockedMode={config.lockedMode}
                   defaultMode={config.defaultMode}
-                  presets={(t.raw('presets') || []) as PromptPreset[]}
                 />
               </div>
             ),
           };
         } else if (section === 'related-models') {
-          // 模型页底部「相关系链接区」：模型页数据来自 MODEL_PAGES 注册表；
-          // 玩法页（namespace i18n 提供 related_links）用自定义内链清单
-          const customLinks = (t.raw('related_links') || []) as Array<{
-            label?: string;
-            href?: string;
-          }>;
+          // 模型页底部「相关系链接区」：同系列模型页 + 功能页，数据来自 MODEL_PAGES 注册表
           const currentSlug = config.namespace.replace('models.', '');
           acc[section] = {
             component: (
@@ -137,15 +127,6 @@ export async function LandingPageRenderer({
                 title={landingT.raw('related_models_title') || undefined}
                 videoLabel={landingT.raw('related_func_video') || undefined}
                 imageLabel={landingT.raw('related_func_image') || undefined}
-                links={customLinks
-                  .filter(
-                    (link): link is { label: string; href: string } =>
-                      typeof link.label === 'string' &&
-                      typeof link.href === 'string' &&
-                      !!link.label &&
-                      !!link.href
-                  )
-                  .map((link) => ({ key: link.href, href: link.href, label: link.label }))}
               />
             ),
           };
@@ -183,10 +164,10 @@ export async function LandingPageRenderer({
   // load page component
   const Page = await getThemePage('dynamic-page');
 
-  // 模型页/玩法页 JSON-LD：SoftwareApplication（三档真实价格）+ FAQPage（与页面可见 FAQ 逐字一致）
+  // 模型页 JSON-LD：SoftwareApplication（三档真实价格）+ FAQPage（与页面可见 FAQ 逐字一致）
   let modelJsonLd: React.ReactNode = null;
-  if (isModelPage || config.structuredData) {
-    const currentSlug = (config.metadata?.canonicalUrl || '').replace(/^\//, '');
+  if (isModelPage) {
+    const currentSlug = config.namespace.replace('models.', '');
     const modelName = String(t.raw('generator.title') || currentSlug);
     const description = String(t.raw('metadata.description') || '');
     const faqItems = (t.raw('faq.items') || []) as Array<{
@@ -242,7 +223,6 @@ export async function LandingPageRenderer({
           promptKey={promptKey}
           modeLocked={config.lockedMode}
           defaultModel={config.defaultModel}
-          defaultTab={config.defaultTab}
           currentSubscription={currentSubscription}
         />
       </GeneratorErrorBoundary>

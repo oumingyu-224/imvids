@@ -45,7 +45,6 @@ export const localeMessagesPaths = [
   'ai/chat',
   'ai/image',
   'ai/video',
-  'ai/santa-video',
   'activity/sidebar',
   'activity/ai-tasks',
   'activity/chats',

@@ -53,12 +53,6 @@ const DEFAULT_PROMPT =
 
 type Mode = 'image' | 'video';
 
-/** 预设提示词按钮（玩法页专用）：label + 点击后填入输入框的完整提示词 */
-export interface PromptPreset {
-  label: string;
-  prompt: string;
-}
-
 export interface PromptShowcaseConfig {
   prompt: string;
   mode: Mode;
@@ -234,7 +228,6 @@ export function PromptShowcase({
   variant = 'page',
   lockedMode = false,
   defaultMode = 'image',
-  presets = [],
   onGenerate,
 }: {
   className?: string;
@@ -242,8 +235,6 @@ export function PromptShowcase({
   /** 锁定模式（内页）：隐藏 image/video 切换胶囊，固定为 defaultMode */
   lockedMode?: boolean;
   defaultMode?: Mode;
-  /** 预设提示词按钮（玩法页专用，由页面 i18n 提供；为空时不渲染，不影响其他页面） */
-  presets?: PromptPreset[];
   onGenerate?: (config: PromptShowcaseConfig) => void;
 }) {
   const isPanel = variant === 'panel';
@@ -612,27 +603,6 @@ export function PromptShowcase({
       className={cn('mx-auto w-full max-w-6xl', className)}
     >
       {renderPromptBox(false)}
-
-      {presets.length ? (
-        <div className="mt-3 flex flex-wrap justify-center gap-2">
-          {presets.map((preset) => (
-            <button
-              key={preset.label}
-              type="button"
-              onClick={() => {
-                setValue(preset.prompt);
-                setMode(defaultMode);
-              }}
-              className={cn(
-                'prompt-glow-border rounded-full px-4 py-1.5 text-[13px] font-medium text-white/85 transition-transform hover:-translate-y-0.5',
-                'relative z-10 bg-[#0d0f14]/90'
-              )}
-            >
-              {preset.label}
-            </button>
-          ))}
-        </div>
-      ) : null}
 
       <div className="mt-6 flex justify-center">
         <div className="prompt-model-bar mx-auto flex w-full max-w-4xl flex-wrap items-center justify-center gap-x-6 gap-y-3 rounded-full px-8 py-4">

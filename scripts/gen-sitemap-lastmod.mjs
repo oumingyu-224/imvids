@@ -47,12 +47,6 @@ const PAGE_FILES = {
     'src/config/locale/messages/zh/ai/music.json',
     'src/app/[locale]/(landing)/(ai)/ai-music-generator/page.tsx',
   ],
-  '/ai-santa-video': [
-    'src/config/locale/messages/en/ai/santa-video.json',
-    'src/config/locale/messages/zh/ai/santa-video.json',
-    'src/app/[locale]/(landing)/ai-santa-video/page.tsx',
-    'src/config/landing-pages.ts',
-  ],
   '/seedance-2-free': [
     'src/config/locale/messages/en/pages/seedance2free.json',
     'src/config/locale/messages/zh/pages/seedance2free.json',

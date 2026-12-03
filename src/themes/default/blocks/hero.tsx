@@ -6,12 +6,13 @@ import type { MouseEvent } from 'react';
 
 import { Link } from '@/core/i18n/navigation';
 import { LazyImage } from '@/shared/blocks/common';
+import { VideoWithSound } from '@/shared/blocks/common/video-with-sound';
 import { cn } from '@/shared/lib/utils';
 import { Section } from '@/shared/types/blocks/landing';
 
 import { SocialAvatars } from './social-avatars';
 
-// 素材为 mp4/webm 时渲染自动播放的静音循环视频，否则渲染图片
+// 素材为 mp4/webm 时渲染自动播放的循环视频（默认有声，右下角可关），否则渲染图片
 const isVideoSrc = (src?: string | null) =>
   !!src && /\.(mp4|webm)(\?.*)?$/.test(src);
 
@@ -26,15 +27,13 @@ function HeroMedia({
 }) {
   if (isVideoSrc(src)) {
     return (
-      <video
+      <VideoWithSound
         src={src}
         className={className}
-        autoPlay
-        muted
         loop
-        playsInline
+        autoPlay
         preload="metadata"
-        aria-label={alt}
+        ariaLabel={alt}
       />
     );
   }
@@ -343,19 +342,18 @@ export function Hero({
               />
             </div>
           </div>
+        {section.background_image?.src ? (
+          <div className="absolute inset-0 -z-10 h-full w-full overflow-hidden">
+            <div className="absolute inset-0 z-10 bg-gradient-to-b from-background/25 via-transparent to-background/80" />
+            <HeroMedia
+              src={section.background_image?.src || ''}
+              alt={section.background_image?.alt || ''}
+              className="h-full w-full object-cover opacity-90 blur-[0px]"
+            />
+          </div>
+        ) : null}
         </motion.section>
       )}
-
-      {section.background_image?.src ? (
-        <div className="absolute inset-0 -z-10 h-full w-full overflow-hidden">
-          <div className="absolute inset-0 z-10 bg-gradient-to-b from-background/25 via-transparent to-background/80" />
-          <HeroMedia
-            src={section.background_image?.src || ''}
-            alt={section.background_image?.alt || ''}
-            className="h-full w-full object-cover opacity-90 blur-[0px]"
-          />
-        </div>
-      ) : null}
     </>
   );
 }

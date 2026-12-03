@@ -7,6 +7,10 @@ import { ChevronLeft, ChevronRight, Wand, X } from 'lucide-react';
 
 import { Link } from '@/core/i18n/navigation';
 import { LazyImage } from '@/shared/blocks/common';
+import {
+  VideoWithSound,
+  type VideoWithSoundHandle,
+} from '@/shared/blocks/common/video-with-sound';
 import { SmartIcon } from '@/shared/blocks/common/smart-icon';
 import { Button } from '@/shared/components/ui/button';
 import { cn } from '@/shared/lib/utils';
@@ -40,7 +44,7 @@ export function ShowcasesFlow({
   );
   const [selectedIndex, setSelectedIndex] = useState<number | null>(null);
   // hover 播放视频预览用
-  const videoRefs = useRef<(HTMLVideoElement | null)[]>([]);
+  const videoRefs = useRef<(VideoWithSoundHandle | null)[]>([]);
 
   const filteredItems = useMemo(() => {
     if (!section.items) return [];
@@ -197,7 +201,7 @@ export function ShowcasesFlow({
               onMouseEnter={() => {
                 const video = videoRefs.current[index];
                 if (video) {
-                  video.play().catch(() => {});
+                  video.play();
                 }
               }}
               onMouseLeave={() => {
@@ -214,15 +218,13 @@ export function ShowcasesFlow({
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 25vw"
               />
               {isVideoSrc(item.video) ? (
-                <video
+                <VideoWithSound
                   ref={(el) => {
                     videoRefs.current[index] = el;
                   }}
                   src={item.video ?? undefined}
                   poster={item.image?.src}
-                  muted
                   loop
-                  playsInline
                   preload="none"
                   className="absolute inset-0 h-full w-full object-cover opacity-0 transition-opacity duration-300 group-hover:opacity-100"
                 />

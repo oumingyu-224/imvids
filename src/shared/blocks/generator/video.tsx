@@ -24,6 +24,7 @@ import {
 } from '@/shared/blocks/generator/models';
 import { ModelSelect } from '@/shared/blocks/generator/model-select';
 import { PricingDialog } from '@/shared/blocks/generator/pricing-dialog';
+import { VideoWithSound } from '@/shared/blocks/common/video-with-sound';
 import { Switch } from '@/shared/components/ui/switch';
 import { Textarea } from '@/shared/components/ui/textarea';
 import { useAppContext } from '@/shared/contexts/app';
@@ -1449,15 +1450,15 @@ export function VideoGenerator({
                           </div>
                         </div>
                       ) : (
-                        <video
-                          src="https://r2.oddbeam.com/uploads/kie/assets/1785487301522_oGe4Az8V.mp4"
-                          className="h-full w-full object-cover"
-                          autoPlay
-                          muted
-                          loop
-                          playsInline
-                          preload="metadata"
-                        />
+                        <div className="relative h-full w-full">
+                          <VideoWithSound
+                            src="https://r2.oddbeam.com/uploads/kie/assets/1785487301522_oGe4Az8V.mp4"
+                            className="h-full w-full object-cover"
+                            autoPlay
+                            loop
+                            preload="metadata"
+                          />
+                        </div>
                       )}
                     </div>
                   </div>

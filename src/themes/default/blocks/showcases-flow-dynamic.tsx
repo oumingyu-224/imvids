@@ -7,6 +7,10 @@ import { useTranslations } from 'next-intl';
 import { toast } from 'sonner';
 
 import { LazyImage } from '@/shared/blocks/common';
+import {
+  VideoWithSound,
+  type VideoWithSoundHandle,
+} from '@/shared/blocks/common/video-with-sound';
 import { PromptShowcaseConfig } from '@/shared/blocks/common/prompt-showcase';
 import { Button } from '@/shared/components/ui/button';
 import { cn } from '@/shared/lib/utils';
@@ -64,7 +68,7 @@ export function ShowcasesFlowDynamic({
   const [selectedIndex, setSelectedIndex] = useState<number | null>(null);
   const [copiedId, setCopiedId] = useState<string | null>(null);
   // BUG-07：hover 播放视频用
-  const videoRefs = useRef<(HTMLVideoElement | null)[]>([]);
+  const videoRefs = useRef<(VideoWithSoundHandle | null)[]>([]);
 
   // Track if this is the initial mount to possibly skip fetching
   const isInitialMount = useState(true);
@@ -260,7 +264,7 @@ export function ShowcasesFlowDynamic({
                 // BUG-07：hover 时播放视频预览
                 const video = videoRefs.current[index];
                 if (video) {
-                  video.play().catch(() => {});
+                  video.play();
                 }
               }}
               onMouseLeave={() => {
@@ -271,14 +275,12 @@ export function ShowcasesFlowDynamic({
               }}
             >
               {item.video ? (
-                <video
+                <VideoWithSound
                   ref={(el) => {
                     videoRefs.current[index] = el;
                   }}
                   src={item.video}
-                  muted
                   loop
-                  playsInline
                   preload="metadata"
                   className="h-auto max-h-[420px] w-full object-cover transition-transform duration-300 group-hover:scale-105"
                 />
@@ -418,12 +420,11 @@ export function ShowcasesFlowDynamic({
                 <div className="relative h-full min-h-[320px] overflow-hidden bg-white dark:bg-white">
                   {items[selectedIndex].video ? (
                     <div className="absolute inset-0 flex items-center justify-center overflow-hidden bg-black">
-                      <video
+                      <VideoWithSound
                         src={items[selectedIndex].video}
-                        muted
                         loop
                         autoPlay
-                        playsInline
+                        preload="metadata"
                         className="block h-full max-h-full w-full max-w-full object-contain"
                       />
                     </div>

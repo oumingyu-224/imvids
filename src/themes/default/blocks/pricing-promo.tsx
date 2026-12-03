@@ -5,7 +5,7 @@ import { useLocale, useTranslations } from 'next-intl';
 
 import { applyPromo } from '@/config/constants/promo';
 
-// promo-bubble 模块：原样复制自 价格修改/sv-onetime.html
+// promo-bubble 模块：原样复制自 Agent必读/assets/seevideo/sv-onetime.html
 export function PricingPromo() {
   const t = useLocale();
   const tp = useTranslations('pages.pricing.pricing.promo');

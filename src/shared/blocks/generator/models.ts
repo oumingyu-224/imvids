@@ -32,7 +32,7 @@ export interface GeneratorModel {
 }
 
 /**
- * 模型参数差异配置（事实来源：价格修改/模型清单.md）
+ * 模型参数差异配置（事实来源：Agent必读/27. 清单：模型清单 kie 调用.md）
  * 图片/视频模型共用；未配置的控件表示该模型不支持，渲染时隐藏、提交时跳过
  */
 export interface GeneratorModelParams {

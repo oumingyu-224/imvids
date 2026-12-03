@@ -125,7 +125,7 @@ const COMPARE_ROWS: Array<{ name: string; cells: Array<CompareCell> }> = [
   { name: 'Flux Kontext Max', cells: [{ p: '40' }, { s: '40', p: '4' }, { p: '40' }, { s: '40', p: '4' }, { s: '40', p: '免费' }, { s: '40', p: '免费' }, { p: '40' }, { p: '40' }] },
 ];
 
-// 按「价格修改/模型分类.md」划分：视频模型在上、图像模型在下（组内保持现有顺序）
+// 按「Agent必读/26. 清单：模型分类.md」划分：视频模型在上、图像模型在下（组内保持现有顺序）
 const VIDEO_MODEL_NAMES = new Set([
   'Seedance 2.5',
   'Seedance 2.0',

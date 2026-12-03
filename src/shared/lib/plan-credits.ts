@@ -1,4 +1,4 @@
-// 套餐积分计算模块 —— 规则唯一来源：价格修改/积分计算规则.md
+// 套餐积分计算模块 —— 规则唯一来源：价格修改/积分计算规则.md（已迁至 Agent必读/21. 规则：积分计算规则.md）
 // 基准积分唯一数据源：src/config/locale/messages/{zh,en}/pages/pricing.json 的 pricing.models.items[]
 
 import zhPricing from '@/config/locale/messages/zh/pages/pricing.json';

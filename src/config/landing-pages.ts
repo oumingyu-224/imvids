@@ -172,3 +172,19 @@ export const fluxKontextMaxModelPageConfig = modelPageConfig('flux-kontext-max',
 export const nanoBanana2ModelPageConfig = modelPageConfig('nano-banana-2', 'image', 'nano-banana-2');
 export const seedream5LiteModelPageConfig = modelPageConfig('seedream-5-lite', 'image', 'seedream-5-lite');
 export const grokImagineImageModelPageConfig = modelPageConfig('grok-imagine-image', 'image', 'grok-imagine-image');
+
+// —— 玩法页（08 规范：同一 renderer 同一 json 结构，共享组件零改动）——
+// 不进 MODEL_PAGES 注册表、面包屑走 pages 分支（breadcrumb.pages 条目在 landing.json）；
+// 结构化数据由页面自己的 page.tsx 渲染，不依赖 renderer 的模型页分支
+export const santaVideoPageConfig: LandingPageConfig = {
+  namespace: 'ai.santa-video',
+  showSections: MODEL_PAGE_SECTIONS,
+  lockedMode: true,
+  defaultMode: 'video',
+  workbenchGenerator: 'video',
+  defaultModel: 'minimax-h3',
+  metadata: {
+    metadataKey: 'ai.santa-video.metadata',
+    canonicalUrl: '/ai-santa-video',
+  },
+};

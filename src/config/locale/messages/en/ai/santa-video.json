@@ -4,7 +4,9 @@
     "description": "Turn a photo into a talking or dancing Santa video with AI. Upload a portrait, copy a ready-made prompt, and export a shareable clip."
   },
   "generator": {
-    "title": "AI Santa Video Generator"
+    "title": "AI Santa Video Generator",
+    "credits_note": "Standard price per second: 768P = 20 credits/sec, 2K = 30 credits/sec (a 5-second 768P clip runs 100 credits).",
+    "placeholder": "Upload a portrait, or describe the Santa video you want..."
   },
   "hero": {
     "id": "hero",
@@ -53,7 +55,7 @@
       },
       {
         "title": "Copy One of These Three Prompts",
-        "description": "Three ready-made prompts are in the cards below — click Try Now to load one straight into the generator, or Copy Prompt to put it on your clipboard. Swap the greeting line for your own words and the model speaks your version.",
+        "description": "Three ready-made prompts are in the cards below — click Try It to load one straight into the generator, or Copy Prompt to put it on your clipboard. Swap the greeting line for your own words and the model speaks your version.",
         "image": {
           "src": "/imgs/features/6.png",
           "alt": "usage"
@@ -208,5 +210,22 @@
       }
     ],
     "className": "landing-cta-band"
+  },
+  "santa-related-links": {
+    "id": "santa-related-links",
+    "title": "Explore More",
+    "description": "Learn about the model behind this page, or browse every video model in one place.",
+    "items": [
+      {
+        "title": "MiniMax H3",
+        "description": "Native-audio video generation with text, first/last frames and multimodal references up to 2K — the model powering this page.",
+        "url": "/minimax-h3"
+      },
+      {
+        "title": "AI Video Generator",
+        "description": "One workbench for every video model on OddBeam — compare, switch and generate in a single place.",
+        "url": "/ai-video-generator"
+      }
+    ]
   }
 }

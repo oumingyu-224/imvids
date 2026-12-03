@@ -18,6 +18,10 @@ export function LandingGeneratorToggle({
   promptKey,
   modeLocked = false,
   defaultModel,
+  defaultTab,
+  defaultRatio,
+  defaultResolution,
+  creditsNote,
   currentSubscription,
 }: {
   landing: React.ReactNode;
@@ -26,6 +30,10 @@ export function LandingGeneratorToggle({
   promptKey?: string;
   modeLocked?: boolean;
   defaultModel?: string;
+  defaultTab?: 'text-to-video' | 'image-to-video';
+  defaultRatio?: string;
+  defaultResolution?: string;
+  creditsNote?: string;
   currentSubscription?: Subscription;
 }) {
   const [showGenerator, setShowGenerator] = useState(false);
@@ -79,6 +87,10 @@ export function LandingGeneratorToggle({
                 srOnlyTitle={generatorSrOnlyTitle}
                 modeLocked={modeLocked}
                 defaultModel={defaultModel}
+                defaultTab={defaultTab}
+                defaultRatio={defaultRatio}
+                defaultResolution={defaultResolution}
+                creditsNote={creditsNote}
                 currentSubscription={currentSubscription}
                 initialPrompt={initialConfig?.prompt}
               />

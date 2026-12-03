@@ -48,9 +48,6 @@ const RESOLUTIONS = ['480p', '720p', '1080p'];
 const QUALITIES = ['Basic', 'High'];
 const IMAGE_COUNTS = [1, 2, 3, 4];
 
-const DEFAULT_PROMPT =
-  'A young desert survivor, wearing a hooded desert cloak, runs across golden sand dunes under the intense sunlight.';
-
 type Mode = 'image' | 'video';
 
 export interface PromptShowcaseConfig {
@@ -228,6 +225,14 @@ export function PromptShowcase({
   variant = 'page',
   lockedMode = false,
   defaultMode = 'image',
+  /** 玩法页默认参数：默认模型（模型 id，按 VIDEO/IMAGE_MODELS 的 id 匹配其显示名） */
+  defaultModel,
+  /** 玩法页默认参数：默认宽高比（仅 defaultMode 对应侧生效） */
+  defaultRatio,
+  /** 玩法页默认参数：默认分辨率 */
+  defaultResolution,
+  /** 玩法页默认参数：输入框 placeholder 文案（不传用全站默认） */
+  placeholder = 'Describe your idea...',
   onGenerate,
 }: {
   className?: string;
@@ -235,21 +240,39 @@ export function PromptShowcase({
   /** 锁定模式（内页）：隐藏 image/video 切换胶囊，固定为 defaultMode */
   lockedMode?: boolean;
   defaultMode?: Mode;
+  defaultModel?: string;
+  defaultRatio?: string;
+  defaultResolution?: string;
+  placeholder?: string;
   onGenerate?: (config: PromptShowcaseConfig) => void;
 }) {
   const isPanel = variant === 'panel';
-  const [value, setValue] = useState(DEFAULT_PROMPT);
-  const [activeModel, setActiveModel] = useState('Seedance');
+  const [value, setValue] = useState('');
+  const [activeModel, setActiveModel] = useState(() => {
+    if (defaultModel) {
+      const table = defaultMode === 'video' ? GEN_VIDEO_MODELS : GEN_IMAGE_MODELS;
+      const matched = table.find((m) => m.id === defaultModel)?.name;
+      if (matched) return matched;
+    }
+    return 'Seedance';
+  });
   const [mode, setMode] = useState<Mode>(defaultMode);
-  const [model, setModel] = useState(
-    defaultMode === 'video'
+  const [model, setModel] = useState(() => {
+    if (defaultModel) {
+      const table = defaultMode === 'video' ? GEN_VIDEO_MODELS : GEN_IMAGE_MODELS;
+      const matched = table.find((m) => m.id === defaultModel)?.name;
+      if (matched) return matched;
+    }
+    return defaultMode === 'video'
       ? GEN_VIDEO_MODELS[0].name
-      : GEN_IMAGE_MODELS[0].name
-  );
-  const [videoRatio, setVideoRatio] = useState('16:9');
+      : GEN_IMAGE_MODELS[0].name;
+  });
+  const [videoRatio, setVideoRatio] = useState(defaultRatio ?? '16:9');
   const [imageRatio, setImageRatio] = useState('1:1');
   const [duration, setDuration] = useState(5);
-  const [resolution, setResolution] = useState('480p');
+  const [resolution, setResolution] = useState(
+    defaultResolution ?? '480p'
+  );
   const [quality, setQuality] = useState('Basic');
   const [imageCount, setImageCount] = useState(1);
   const [hovered, setHovered] = useState(false);
@@ -381,15 +404,12 @@ export function PromptShowcase({
               onChange={(event) => setValue(event.target.value)}
               onFocus={() => {
                 setFocused(true);
-                if (value === DEFAULT_PROMPT) {
-                  setValue('');
-                }
                 if (!isFloating) {
                   collapseFloating();
                 }
               }}
               onBlur={() => setFocused(false)}
-              placeholder="Describe your idea..."
+              placeholder={placeholder}
               className="min-w-0 flex-1 bg-transparent text-[15px] text-white/85 outline-none placeholder:text-white/40"
             />
             {!boxExpanded ? (

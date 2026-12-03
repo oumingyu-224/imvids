@@ -55,7 +55,6 @@ export const localeMessagesPaths = [
   'pages/blog',
   'pages/updates',
   'pages/create',
-  'pages/hairstyles',
   'pages/seedream45',
   'pages/seedance2free',
   'pages/nanobananapro',

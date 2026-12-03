@@ -4,7 +4,9 @@
     "description": "用 AI 把一张照片变成会说话、会跳舞的圣诞老人视频。上传人像、复制现成提示词，导出即可分享的圣诞短片。"
   },
   "generator": {
-    "title": "AI 圣诞视频生成器"
+    "title": "AI 圣诞视频生成器",
+    "credits_note": "标准价按秒计：768P 每秒 20 积分、2K 每秒 30 积分（5 秒 768P 共 100 积分）。",
+    "placeholder": "上传一张人像，或描述你想要的圣诞视频…"
   },
   "hero": {
     "id": "hero",
@@ -53,7 +55,7 @@
       },
       {
         "title": "复制下面三条现成提示词之一",
-        "description": "三条现成提示词就在下方卡片里——点「立即生成」直接带进工作台，或点「复制提示词」自行粘贴。把祝福那句换成你自己的话，模型就会说你的版本。",
+        "description": "三条现成提示词就在下方卡片里——点「尝试一下」直接带进工作台，或点「复制提示词」自行粘贴。把祝福那句换成你自己的话，模型就会说你的版本。",
         "image": {
           "src": "/imgs/features/6.png",
           "alt": "usage"
@@ -208,5 +210,22 @@
       }
     ],
     "className": "landing-cta-band"
+  },
+  "santa-related-links": {
+    "id": "santa-related-links",
+    "title": "继续探索",
+    "description": "了解驱动本页的模型，或在一处浏览站内全部视频模型。",
+    "items": [
+      {
+        "title": "MiniMax H3",
+        "description": "原生音频视频生成，支持文本、首尾帧与多模态参考，最高 2K——正是驱动本页的模型。",
+        "url": "/zh/minimax-h3"
+      },
+      {
+        "title": "AI 视频生成器",
+        "description": "一个工作台汇集 OddBeam 全部视频模型——对比、切换、生成一站式完成。",
+        "url": "/zh/ai-video-generator"
+      }
+    ]
   }
 }

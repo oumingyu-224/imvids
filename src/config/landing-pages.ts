@@ -13,6 +13,12 @@ export interface LandingPageConfig {
   workbenchGenerator: LandingGeneratorType;
   /** 默认选中的工作台模型（generator models.ts 的 id），模型页绑定本页主模型 */
   defaultModel?: string;
+  /** 玩法页默认参数：工作台默认选中 tab（仅 video 工作台） */
+  defaultTab?: 'text-to-video' | 'image-to-video';
+  /** 玩法页默认参数：默认宽高比（prompt-showcase 与工作台共用） */
+  defaultRatio?: string;
+  /** 玩法页默认参数：默认分辨率（prompt-showcase 与工作台共用） */
+  defaultResolution?: string;
   /** Metadata config for getMetadata */
   metadata?: {
     metadataKey: string;
@@ -183,11 +189,17 @@ export const santaVideoPageConfig: LandingPageConfig = {
     ...MODEL_PAGE_SECTIONS.slice(0, MODEL_PAGE_SECTIONS.indexOf('usage') + 1),
     'santa-prompt-cards',
     ...MODEL_PAGE_SECTIONS.slice(MODEL_PAGE_SECTIONS.indexOf('usage') + 1),
+    'santa-related-links',
   ],
   lockedMode: true,
   defaultMode: 'video',
   workbenchGenerator: 'video',
   defaultModel: 'minimax-h3',
+  // 玩法页默认参数：与正文「本页由 MiniMax H3 驱动」一致——默认 tab 图片转视频、
+  // 9:16、768P（须在该模型 ratioOptions/resolutionOptions 档位内，否则会被自动校正覆盖）
+  defaultTab: 'image-to-video',
+  defaultRatio: '9:16',
+  defaultResolution: '768P',
   metadata: {
     metadataKey: 'ai.santa-video.metadata',
     canonicalUrl: '/ai-santa-video',

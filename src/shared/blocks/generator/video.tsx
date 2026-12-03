@@ -46,6 +46,14 @@ interface VideoGeneratorProps {
   currentSubscription?: Subscription;
   /** BUG-24：指定默认选中模型（模型不存在或锁定时回退默认逻辑） */
   defaultModel?: string;
+  /** 玩法页默认参数：默认选中 tab（如 santa 页停「图片转视频」） */
+  defaultTab?: 'text-to-video' | 'image-to-video';
+  /** 玩法页默认参数：默认宽高比（须在该模型 ratioOptions 内） */
+  defaultRatio?: string;
+  /** 玩法页默认参数：默认分辨率（须在该模型 resolutionOptions 内） */
+  defaultResolution?: string;
+  /** 玩法页默认参数：积分说明小字（如 santa 页单价说明），仅文案展示 */
+  creditsNote?: string;
   /** Try It 跳转携带的提示词，挂载时预填 */
   initialPrompt?: string;
 }
@@ -243,12 +251,16 @@ export function VideoGenerator({
   modeLocked = false,
   currentSubscription: serverSubscription,
   defaultModel,
+  defaultTab,
+  defaultRatio,
+  defaultResolution,
+  creditsNote,
   initialPrompt,
 }: VideoGeneratorProps) {
   const t = useTranslations('ai.video.generator');
 
   const [activeTab, setActiveTab] =
-    useState<VideoGeneratorTab>('text-to-video');
+    useState<VideoGeneratorTab>(defaultTab ?? 'text-to-video');
 
   const [model, setModel] = useState(
     () =>
@@ -260,10 +272,12 @@ export function VideoGenerator({
       ''
   );
   const [prompt, setPrompt] = useState(initialPrompt ?? '');
-  const [aspectRatio, setAspectRatio] = useState('16:9');
+  const [aspectRatio, setAspectRatio] = useState(defaultRatio ?? '16:9');
   const [aspectRatioOpen, setAspectRatioOpen] = useState(false);
   const [videoDuration, setVideoDuration] = useState(VIDEO_DURATION.default);
-  const [videoResolution, setVideoResolution] = useState('720p');
+  const [videoResolution, setVideoResolution] = useState(
+    defaultResolution ?? '720p'
+  );
   const [generateAudio, setGenerateAudio] = useState(false);
   const [publicVisible, setPublicVisible] = useState(false);
   const [endFrameEnabled, setEndFrameEnabled] = useState(false);
@@ -321,6 +335,23 @@ export function VideoGenerator({
       currentModelParams?.resolutionOptions ?? VIDEO_RESOLUTION_OPTIONS,
     [currentModelParams]
   );
+  // 分辨率默认值跟随当前模型：选中档不在该模型档位内时，自动落到第一档。
+  // 修复：默认硬编码 '720p' 对 MiniMax H3（768P/2K）、Veo 3.1 Lite / Wan 3.0（大写 480P 起）
+  // 均不命中，导致分辨率无选中态、价格按 720p 硬算出错（如 MiniMax H3 显示 50 而非 100）
+  useEffect(() => {
+    if (!availableResolutionOptions.includes(videoResolution)) {
+      setVideoResolution(availableResolutionOptions[0]);
+    }
+  }, [availableResolutionOptions, videoResolution]);
+  // 时长默认值跟随当前模型：仅离散档位模型需要校正（无 durationOptions 的模型
+  // 走滑块，5s 恒合法）。修复：默认 5s 对 Gemini 系 / Flux Kontext Max 的
+  // [4,6,8,10] 落空——无选中态且提交非法值
+  useEffect(() => {
+    const durationOptions = currentModelParams?.durationOptions;
+    if (durationOptions && !durationOptions.includes(videoDuration)) {
+      setVideoDuration(durationOptions[0]);
+    }
+  }, [currentModelParams, videoDuration]);
   // 控件显隐：有差异配置时按配置，未配置的模型走现有通用行为
   const showAspectRatio = currentModelParams
     ? !!currentModelParams.ratioField
@@ -1298,6 +1329,11 @@ export function VideoGenerator({
                               {creditsFree ? '免费' : costCredits}
                             </span>
                           </div>
+                          {creditsNote ? (
+                            <p className="text-muted-foreground border-t border-[hsl(var(--highlight))]/10 px-3 pb-2 pt-1.5 text-xs">
+                              {creditsNote}
+                            </p>
+                          ) : null}
                         </div>
                         {!isMounted || isCheckSign ? (
                           <button

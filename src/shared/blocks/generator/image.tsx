@@ -487,6 +487,17 @@ export function ImageGenerator({
       ),
     [currentModelParams]
   );
+  // 宽高比默认值跟随当前模型：选中值不在该模型档位内时，自动落到第一档。
+  // 修复：默认硬编码 '16:9' 对 GPT-4o Image（1:1/3:2/2:3）不命中——
+  // 下拉无选中态且提交非法比例
+  useEffect(() => {
+    if (
+      availableRatioOptions.length > 0 &&
+      !availableRatioOptions.some((option) => option.value === aspectRatio)
+    ) {
+      setAspectRatio(availableRatioOptions[0].value);
+    }
+  }, [availableRatioOptions, aspectRatio]);
   const displayCredits = creditsFree ? '免费' : costCredits;
   const promptMaxLength = workTab === 'image' ? 2996 : 2995;
   const promptPlaceholder =

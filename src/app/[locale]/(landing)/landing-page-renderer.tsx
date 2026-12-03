@@ -140,6 +140,14 @@ export async function LandingPageRenderer({
                   className="mt-12"
                   lockedMode={config.lockedMode}
                   defaultMode={config.defaultMode}
+                  defaultModel={config.defaultModel}
+                  defaultRatio={config.defaultRatio}
+                  defaultResolution={config.defaultResolution}
+                  placeholder={
+                    typeof t.raw('generator.placeholder') === 'string'
+                      ? (t.raw('generator.placeholder') as string)
+                      : undefined
+                  }
                 />
               </div>
             ),
@@ -251,6 +259,14 @@ export async function LandingPageRenderer({
           promptKey={promptKey}
           modeLocked={config.lockedMode}
           defaultModel={config.defaultModel}
+          defaultTab={config.defaultTab}
+          defaultRatio={config.defaultRatio}
+          defaultResolution={config.defaultResolution}
+          creditsNote={
+            typeof t.raw('generator.credits_note') === 'string'
+              ? (t.raw('generator.credits_note') as string)
+              : undefined
+          }
           currentSubscription={currentSubscription}
         />
       </GeneratorErrorBoundary>

@@ -76,11 +76,16 @@ export function Hero({
     texts = section.title?.split(highlightText, 2);
   }
 
-  const handlePrimaryButtonClick = (event: MouseEvent<HTMLAnchorElement>) => {
-    if (
-      primaryButton?.url?.includes('#generator') ||
-      primaryButton?.url === '/create'
-    ) {
+  const isPrimaryInPageAction =
+    primaryButton?.url?.includes('#generator') ||
+    primaryButton?.url?.startsWith('/create');
+
+  // 页内动作按钮（/create 开头或 #generator）渲染成不带 href 的 button：
+  // 中键/Cmd+点击/右键新标签无目标可开，左键打开页内工作台
+  const handlePrimaryButtonClick = (
+    event: MouseEvent<HTMLAnchorElement | HTMLButtonElement>
+  ) => {
+    if (isPrimaryInPageAction) {
       event.preventDefault();
       window.dispatchEvent(new CustomEvent('prompt-showcase:generate'));
     }
@@ -178,48 +183,92 @@ export function Hero({
               {...createFadeInVariant(0.45)}
               className="flex items-center justify-center"
             >
-              <Link
-                href={primaryButton.url ?? ''}
-                target={primaryButton.target ?? '_self'}
-                onClick={handlePrimaryButtonClick}
-                className="group relative inline-flex rounded-full bg-[#dcd6e3] p-px shadow-[0_10px_26px_rgba(24,39,75,0.07)] transition-[transform,box-shadow] duration-200 hover:-translate-y-px hover:shadow-[0_14px_30px_rgba(24,39,75,0.10)]"
-              >
-                <span className="absolute inset-0 rounded-full bg-[linear-gradient(90deg,#7a5cff_0%,#d34dff_48%,#ff9f67_100%)] opacity-0 transition-opacity duration-200 group-hover:opacity-100" />
-                <span className="landing-input-surface relative inline-flex h-11 items-center justify-center gap-2 rounded-full px-7 text-[15px] font-semibold">
-                  <span className="flex items-center justify-center">
-                    <svg
-                      aria-hidden
-                      width="13"
-                      height="13"
-                      viewBox="0 0 13 13"
-                      fill="none"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <defs>
-                        <linearGradient
-                          id="hero-cta-play"
-                          x1="1.5"
-                          y1="1.5"
-                          x2="11.5"
-                          y2="11.5"
-                          gradientUnits="userSpaceOnUse"
-                        >
-                          <stop stopColor="#7C5CFF" />
-                          <stop offset="0.56" stopColor="#D84FFF" />
-                          <stop offset="1" stopColor="#FF9B5C" />
-                        </linearGradient>
-                      </defs>
-                      <path
-                        d="M4.15 3.2C4.15 2.77 4.62 2.5 5 2.73L9.64 5.53C10 5.75 10 6.25 9.64 6.47L5 9.27C4.62 9.5 4.15 9.23 4.15 8.8V3.2Z"
-                        fill="url(#hero-cta-play)"
-                      />
-                    </svg>
+              {isPrimaryInPageAction ? (
+                <button
+                  type="button"
+                  onClick={handlePrimaryButtonClick}
+                  className="group relative inline-flex rounded-full bg-[#dcd6e3] p-px shadow-[0_10px_26px_rgba(24,39,75,0.07)] transition-[transform,box-shadow] duration-200 hover:-translate-y-px hover:shadow-[0_14px_30px_rgba(24,39,75,0.10)]"
+                >
+                  <span className="absolute inset-0 rounded-full bg-[linear-gradient(90deg,#7a5cff_0%,#d34dff_48%,#ff9f67_100%)] opacity-0 transition-opacity duration-200 group-hover:opacity-100" />
+                  <span className="landing-input-surface relative inline-flex h-11 items-center justify-center gap-2 rounded-full px-7 text-[15px] font-semibold">
+                    <span className="flex items-center justify-center">
+                      <svg
+                        aria-hidden
+                        width="13"
+                        height="13"
+                        viewBox="0 0 13 13"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <defs>
+                          <linearGradient
+                            id="hero-cta-play"
+                            x1="1.5"
+                            y1="1.5"
+                            x2="11.5"
+                            y2="11.5"
+                            gradientUnits="userSpaceOnUse"
+                          >
+                            <stop stopColor="#7C5CFF" />
+                            <stop offset="0.56" stopColor="#D84FFF" />
+                            <stop offset="1" stopColor="#FF9B5C" />
+                          </linearGradient>
+                        </defs>
+                        <path
+                          d="M4.15 3.2C4.15 2.77 4.62 2.5 5 2.73L9.64 5.53C10 5.75 10 6.25 9.64 6.47L5 9.27C4.62 9.5 4.15 9.23 4.15 8.8V3.2Z"
+                          fill="url(#hero-cta-play)"
+                        />
+                      </svg>
+                    </span>
+                    <span className="bg-[linear-gradient(90deg,#7a5cff_0%,#d34dff_48%,#ff9f67_100%)] bg-clip-text text-transparent">
+                      {primaryButton.title}
+                    </span>
                   </span>
-                  <span className="bg-[linear-gradient(90deg,#7a5cff_0%,#d34dff_48%,#ff9f67_100%)] bg-clip-text text-transparent">
-                    {primaryButton.title}
+                </button>
+              ) : (
+                <Link
+                  href={primaryButton.url ?? ''}
+                  target={primaryButton.target ?? '_self'}
+                  onClick={handlePrimaryButtonClick}
+                  className="group relative inline-flex rounded-full bg-[#dcd6e3] p-px shadow-[0_10px_26px_rgba(24,39,75,0.07)] transition-[transform,box-shadow] duration-200 hover:-translate-y-px hover:shadow-[0_14px_30px_rgba(24,39,75,0.10)]"
+                >
+                  <span className="absolute inset-0 rounded-full bg-[linear-gradient(90deg,#7a5cff_0%,#d34dff_48%,#ff9f67_100%)] opacity-0 transition-opacity duration-200 group-hover:opacity-100" />
+                  <span className="landing-input-surface relative inline-flex h-11 items-center justify-center gap-2 rounded-full px-7 text-[15px] font-semibold">
+                    <span className="flex items-center justify-center">
+                      <svg
+                        aria-hidden
+                        width="13"
+                        height="13"
+                        viewBox="0 0 13 13"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <defs>
+                          <linearGradient
+                            id="hero-cta-play"
+                            x1="1.5"
+                            y1="1.5"
+                            x2="11.5"
+                            y2="11.5"
+                            gradientUnits="userSpaceOnUse"
+                          >
+                            <stop stopColor="#7C5CFF" />
+                            <stop offset="0.56" stopColor="#D84FFF" />
+                            <stop offset="1" stopColor="#FF9B5C" />
+                          </linearGradient>
+                        </defs>
+                        <path
+                          d="M4.15 3.2C4.15 2.77 4.62 2.5 5 2.73L9.64 5.53C10 5.75 10 6.25 9.64 6.47L5 9.27C4.62 9.5 4.15 9.23 4.15 8.8V3.2Z"
+                          fill="url(#hero-cta-play)"
+                        />
+                      </svg>
+                    </span>
+                    <span className="bg-[linear-gradient(90deg,#7a5cff_0%,#d34dff_48%,#ff9f67_100%)] bg-clip-text text-transparent">
+                      {primaryButton.title}
+                    </span>
                   </span>
-                </span>
-              </Link>
+                </Link>
+              )}
             </motion.div>
           )}
 

@@ -17,10 +17,10 @@ export function CTA({
   className?: string;
 }) {
   const handleButtonClick = (
-    event: MouseEvent<HTMLAnchorElement>,
+    event: MouseEvent<HTMLAnchorElement | HTMLButtonElement>,
     url?: string
   ) => {
-    if (url?.includes('#generator') || url === '/create') {
+    if (url?.includes('#generator') || url?.startsWith('/create')) {
       event.preventDefault();
       window.dispatchEvent(new CustomEvent('prompt-showcase:generate'));
     }
@@ -47,24 +47,50 @@ export function CTA({
 
           <ScrollAnimation delay={0.3}>
             <div className="mt-12 flex flex-wrap justify-center gap-4">
-              {section.buttons?.map((button, idx) => (
-                <Button
-                  asChild
-                  size={button.size || 'default'}
-                  variant={button.variant || 'default'}
-                  key={idx}
-                >
-                  <Link
-                    href={button.url || ''}
-                    target={button.target || '_self'}
-                    onClick={(event) => handleButtonClick(event, button.url)}
+              {section.buttons?.map((button, idx) => {
+                const isPageAction =
+                  button.url?.includes('#generator') ||
+                  button.url?.startsWith('/create');
+                return isPageAction ? (
+                  // 页内动作按钮：不带 href 的 button，中键/右键新标签无目标可开
+                  <Button
+                    type="button"
+                    size={button.size || 'default'}
+                    variant={button.variant || 'default'}
+                    key={idx}
+                    onClick={(event) =>
+                      handleButtonClick(event, button.url)
+                    }
                     className="inline-flex h-10 items-center justify-center gap-2 rounded-md bg-[linear-gradient(135deg,#f0c46a_0%,#ddb04f_100%)] px-6 text-sm font-medium text-[#2b2410] transition-opacity hover:opacity-90"
                   >
-                    {button.icon && <SmartIcon name={button.icon as string} />}
+                    {button.icon && (
+                      <SmartIcon name={button.icon as string} />
+                    )}
                     <span>{button.title}</span>
-                  </Link>
-                </Button>
-              ))}
+                  </Button>
+                ) : (
+                  <Button
+                    asChild
+                    size={button.size || 'default'}
+                    variant={button.variant || 'default'}
+                    key={idx}
+                  >
+                    <Link
+                      href={button.url || ''}
+                      target={button.target || '_self'}
+                      onClick={(event) =>
+                        handleButtonClick(event, button.url)
+                      }
+                      className="inline-flex h-10 items-center justify-center gap-2 rounded-md bg-[linear-gradient(135deg,#f0c46a_0%,#ddb04f_100%)] px-6 text-sm font-medium text-[#2b2410] transition-opacity hover:opacity-90"
+                    >
+                      {button.icon && (
+                        <SmartIcon name={button.icon as string} />
+                      )}
+                      <span>{button.title}</span>
+                    </Link>
+                  </Button>
+                );
+              })}
             </div>
           </ScrollAnimation>
         </div>

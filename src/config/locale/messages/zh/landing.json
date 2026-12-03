@@ -8,6 +8,7 @@
     "pages": {
       "ai-video-generator": "AI 视频生成器",
       "ai-image-generator": "AI 图片生成器",
+      "ai-santa-video": "AI 圣诞视频",
       "pricing": "价格",
       "updates": "更新",
       "blog": "博客"
@@ -135,6 +136,12 @@
         {
           "title": "玩法",
           "children": [
+            {
+              "title": "AI 圣诞视频",
+              "url": "/ai-santa-video",
+              "target": "_self",
+              "description": "一张照片变成会说话、会跳舞的圣诞短片"
+            },
             {
               "title": "AI 视频生成器",
               "url": "/ai-video-generator",

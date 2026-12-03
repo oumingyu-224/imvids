@@ -46,6 +46,8 @@ interface VideoGeneratorProps {
   currentSubscription?: Subscription;
   /** BUG-24：指定默认选中模型（模型不存在或锁定时回退默认逻辑） */
   defaultModel?: string;
+  /** 玩法页指定默认 tab（'text-to-video' | 'image-to-video' | 'video-to-video'），不传走原默认 */
+  defaultTab?: VideoGeneratorTab;
   /** Try It 跳转携带的提示词，挂载时预填 */
   initialPrompt?: string;
 }
@@ -243,12 +245,13 @@ export function VideoGenerator({
   modeLocked = false,
   currentSubscription: serverSubscription,
   defaultModel,
+  defaultTab,
   initialPrompt,
 }: VideoGeneratorProps) {
   const t = useTranslations('ai.video.generator');
 
   const [activeTab, setActiveTab] =
-    useState<VideoGeneratorTab>('text-to-video');
+    useState<VideoGeneratorTab>(defaultTab ?? 'text-to-video');
 
   const [model, setModel] = useState(
     () =>

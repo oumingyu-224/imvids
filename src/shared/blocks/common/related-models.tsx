@@ -13,13 +13,44 @@ export function RelatedModels({
   title,
   videoLabel = 'AI Video Generator',
   imageLabel = 'AI Image Generator',
+  links: customLinks,
 }: {
   currentSlug: string;
   title?: string;
   /** 功能页锚文本（含完整名称），由 i18n 注入 */
   videoLabel?: string;
   imageLabel?: string;
+  /** 玩法页自定义内链清单（由页面 i18n 提供）；非空时优先使用，模型页不传走注册表逻辑 */
+  links?: Array<{ key: string; href: string; label: string }>;
 }) {
+  if (customLinks?.length) {
+    return (
+      <section id="related-models" className="py-10 md:py-14">
+        <div className="mx-auto max-w-4xl px-4 md:px-8">
+          {title ? (
+            <h2 className="landing-title mb-5 text-center text-lg font-semibold tracking-tight md:text-xl">
+              {title}
+            </h2>
+          ) : null}
+          <div className="flex flex-wrap items-center justify-center gap-3">
+            {customLinks.map((link) => (
+              <Link
+                key={link.key}
+                href={link.href}
+                className={cn(
+                  'landing-input-surface inline-flex h-9 items-center rounded-full border px-4 text-sm font-medium transition-colors',
+                  'text-[var(--landing-muted)] hover:text-[var(--landing-strong)]'
+                )}
+              >
+                {link.label}
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+    );
+  }
+
   const current = MODEL_PAGES.find((m) => m.slug === currentSlug);
   if (!current) {
     return null;

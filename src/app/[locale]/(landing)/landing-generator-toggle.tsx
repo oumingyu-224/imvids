@@ -18,6 +18,7 @@ export function LandingGeneratorToggle({
   promptKey,
   modeLocked = false,
   defaultModel,
+  defaultTab,
   currentSubscription,
 }: {
   landing: React.ReactNode;
@@ -26,6 +27,8 @@ export function LandingGeneratorToggle({
   promptKey?: string;
   modeLocked?: boolean;
   defaultModel?: string;
+  /** 视频工作台默认 tab（玩法页如 santa 默认 image-to-video） */
+  defaultTab?: string;
   currentSubscription?: Subscription;
 }) {
   const [showGenerator, setShowGenerator] = useState(false);
@@ -79,6 +82,13 @@ export function LandingGeneratorToggle({
                 srOnlyTitle={generatorSrOnlyTitle}
                 modeLocked={modeLocked}
                 defaultModel={defaultModel}
+                defaultTab={
+                  defaultTab === 'text-to-video' ||
+                  defaultTab === 'image-to-video' ||
+                  defaultTab === 'video-to-video'
+                    ? defaultTab
+                    : undefined
+                }
                 currentSubscription={currentSubscription}
                 initialPrompt={initialConfig?.prompt}
               />

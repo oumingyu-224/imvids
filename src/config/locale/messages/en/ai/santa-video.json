@@ -1,0 +1,211 @@
+{
+  "metadata": {
+    "title": "AI Santa Video Generator — Photo to Santa Clip",
+    "description": "Turn a photo into a talking or dancing Santa video with AI. Upload a portrait, pick a greeting or dance preset, and export a shareable clip."
+  },
+  "generator": {
+    "title": "AI Santa Video Generator"
+  },
+  "presets": [
+    {
+      "label": "Santa greeting",
+      "prompt": "The person faces the camera and speaks one warm Christmas greeting directly to the viewer, lips moving naturally in sync with the words: \"Merry Christmas! Wishing you joy this holiday season.\" Fixed frontal shot, soft warm indoor lighting, gentle smile, cozy holiday background."
+    },
+    {
+      "label": "Santa dance",
+      "prompt": "The person in the photo dances a cheerful Christmas dance full-body, keeping their face and outfit consistent, in a living room decorated with a Christmas tree and warm string lights, upbeat festive mood, smooth natural body motion."
+    },
+    {
+      "label": "Santa in my room",
+      "prompt": "Keep the person exactly as they are, and transform the scene around them into a Christmas-decorated room with a tree, wrapped gifts and snow falling outside the window, subtle gestures with a slight smile, warm cinematic lighting."
+    }
+  ],
+  "related_links": [
+    { "label": "AI Video Generator", "href": "/ai-video-generator" },
+    { "label": "MiniMax H3", "href": "/minimax-h3" },
+    { "label": "Seedance 2.5", "href": "/seedance-2-5" },
+    { "label": "AI Image Generator", "href": "/ai-image-generator" },
+    { "label": "Pricing", "href": "/pricing" }
+  ],
+  "hero": {
+    "id": "hero",
+    "title": "AI Santa Video Generator",
+    "description": "Upload one portrait and get a Santa video that talks or dances. This generator runs on MiniMax H3, a native-audio video model, so the greeting is spoken by the person in your photo — not dubbed over afterwards. Three ready-made presets (greeting, dance, scene swap) fill in a working prompt for you, the clip exports in 9:16 for TikTok and Reels or 16:9 for the big screen, and the download is watermark-free. Credits are charged per generation — 100 credits covers a 5-second 768P clip.",
+    "trust_items": [
+      "Your own photo, one upload",
+      "Spoken greeting with native audio",
+      "9:16 and 16:9, watermark-free"
+    ],
+    "buttons": [
+      {
+        "title": "Generate Santa Video",
+        "icon": "Zap",
+        "url": "/create",
+        "target": "_self",
+        "variant": "default"
+      }
+    ],
+    "show_avatars": false,
+    "show_award": false,
+    "background_image": {
+      "src": "",
+      "alt": "hero"
+    }
+  },
+  "usage": {
+    "block": "features-step",
+    "id": "usage",
+    "title": "From Portrait to Santa Clip in Four Steps",
+    "description": "The whole flow runs on this page — no separate editor, no re-uploads:",
+    "image": {
+      "src": "/imgs/features/1.png",
+      "alt": "usage"
+    },
+    "image_position": "left",
+    "text_align": "center",
+    "items": [
+      {
+        "title": "Upload a Portrait That Reads Well",
+        "description": "One clear photo: a frontal face, even lighting, nothing covering the mouth. Half-body or full-body works — full-body is required for the dance preset. The three photos that fail most often are group shots (the model moves every face at once), portraits with a hand or scarf across the mouth, and back or profile shots — swap in a frontal single-person photo if the first result looks wrong.",
+        "image": {
+          "src": "/imgs/features/5.png",
+          "alt": "usage"
+        }
+      },
+      {
+        "title": "Pick a Preset or Write Your Own",
+        "description": "Santa greeting animates a spoken Christmas wish, Santa dance runs a full-body dance move, Santa in my room keeps your person and redecorates the scene. Each preset fills the prompt box with a complete, working prompt — edit the quoted greeting inside it to say what you want, and the model speaks your line instead.",
+        "image": {
+          "src": "/imgs/features/6.png",
+          "alt": "usage"
+        }
+      },
+      {
+        "title": "Generate and Check the Result",
+        "description": "Pick 9:16 for TikTok and Reels or 16:9 for landscape placements, then generate. If the mouth movement looks off, the greeting text is usually too long — cut it to one short sentence. If the body drifts, simplify the action to one move per clip; a clean 5-second clip beats a torn 10-second one.",
+        "image": {
+          "src": "/imgs/features/7.png",
+          "alt": "usage"
+        }
+      },
+      {
+        "title": "Download Without a Watermark",
+        "description": "The finished clip downloads as a watermark-free file, ready to post as-is. Credits are charged per generation at 20 credits per second in 768P (30 per second in 2K) — a 5-second 768P clip runs 100 credits, and you can switch models in the generator if you want a different look.",
+        "image": {
+          "src": "/imgs/features/8.png",
+          "alt": "usage"
+        }
+      }
+    ]
+  },
+  "features": {
+    "id": "features",
+    "title": "What This Santa Generator Actually Does",
+    "description": "Capability points, written from what the generator really supports:",
+    "items": [
+      {
+        "title": "Your own photo becomes the video",
+        "description": "The person in your upload is the one who moves and speaks — no stock Santa unless you upload one. Frontal portraits with even lighting give the most stable face motion; the model keeps identity consistent across the whole clip.",
+        "icon": "RiUserSmileLine"
+      },
+      {
+        "title": "The greeting is spoken, not dubbed",
+        "description": "MiniMax H3 generates audio natively in the same pass as the video, so the Christmas wish is spoken with lip-sync by the person in your photo. Write the line in quotes inside the prompt and the model renders it as speech.",
+        "icon": "RiSoundModuleLine"
+      },
+      {
+        "title": "Two orientations for two placements",
+        "description": "9:16 vertical for TikTok, Reels and Shorts, 16:9 landscape for websites and horizontal feeds — export the same portrait into either ratio without re-uploading, and pick the aspect ratio before you generate.",
+        "icon": "RiAspectRatioLine"
+      },
+      {
+        "title": "Credits scale with length and resolution",
+        "description": "Pricing is straightforward: 20 credits per second at 768P, 30 per second at 2K. A standard 5-second 768P greeting costs 100 credits — the credit counter in the generator shows the exact cost of your current settings before you hit Generate.",
+        "icon": "RiCoinsLine"
+      },
+      {
+        "title": "Model choice stays open",
+        "description": "The page opens on MiniMax H3 for its native audio, but the generator dropdown lets you switch to Seedance 2.5 or other video models on Oddbeam with the same prompt — useful when you want a different motion style for the same clip.",
+        "icon": "RiExchangeLine"
+      }
+    ]
+  },
+  "testimonials": {
+    "id": "testimonials",
+    "title": "Who Is Making Santa Clips Here",
+    "description": "From family group chats to client campaigns.",
+    "items": [
+      {
+        "name": "Family Chat Organizer",
+        "role": "Parent of two",
+        "quote": "I uploaded one photo of myself, kept the preset greeting, and my kids got a Christmas wish from me as a dancing video. The quote was mine, spoken by me — they replayed it five times.",
+        "image": {
+          "src": "/imgs/avatars/1.png",
+          "alt": "Family Chat Organizer"
+        }
+      },
+      {
+        "name": "Social Media Manager",
+        "role": "Retail Brand",
+        "quote": "We shot one team portrait and produced twelve personalized Santa greetings for the December campaign — 9:16 for Stories, 16:9 for the site banner, all watermark-free.",
+        "image": {
+          "src": "/imgs/avatars/2.png",
+          "alt": "Social Media Manager"
+        }
+      },
+      {
+        "name": "E-commerce Founder",
+        "role": "Gift Shop Owner",
+        "quote": "The scene-swap preset turned our product photos into a decorated Christmas room background. The clip in my room preset kept the product intact and just changed the set around it.",
+        "image": {
+          "src": "/imgs/avatars/3.png",
+          "alt": "E-commerce Founder"
+        }
+      }
+    ]
+  },
+  "faq": {
+    "id": "faq",
+    "title": "FAQ",
+    "items": [
+      {
+        "question": "How much does a Santa video cost to generate?",
+        "answer": "Generation is charged in credits: 20 credits per second at 768P and 30 credits per second at 2K on MiniMax H3, so a standard 5-second 768P clip costs 100 credits. New accounts come with starter credits you can spend right away, and paid plans add more at lower effective rates."
+      },
+      {
+        "question": "Can I use a group family photo?",
+        "answer": "It works, but it is the least reliable input: the model animates every face at once and group shots often produce distorted motion. For best results use a single-person frontal photo. If you want everyone in, generate one clip per person instead of one clip for the whole group."
+      },
+      {
+        "question": "Can I post the video to TikTok and Instagram?",
+        "answer": "Yes. Export at 9:16 and the clip fits TikTok, Instagram Reels and YouTube Shorts without cropping; 16:9 is there for landscape placements. The downloaded file has no watermark, so it posts as-is."
+      },
+      {
+        "question": "Can I use the generated video commercially?",
+        "answer": "The clip downloads as a watermark-free file you can use in personal and business content. For anything beyond standard marketing use, check the platform's terms of service — and do not use photos of real people who have not agreed to appear."
+      },
+      {
+        "question": "How long does a generation take?",
+        "answer": "A clip typically finishes within a couple of minutes; longer durations and 2K resolution take more. You can keep the page open and the finished video appears in the results area with a download button."
+      },
+      {
+        "question": "Can I change the greeting the Santa says?",
+        "answer": "Yes — the presets fill the prompt box with an editable prompt. Replace the sentence inside the quotes with your own greeting and generate again; the model speaks your line with lip-sync. Same for the dance and scene presets: any part of the prompt can be rewritten before generating."
+      }
+    ]
+  },
+  "cta": {
+    "id": "cta",
+    "title": "One Photo, One Christmas Wish.",
+    "description": "Pick a preset, hit generate, and send a Santa video that actually speaks — 5-second 768P clips from 100 credits.",
+    "buttons": [
+      {
+        "title": "Generate Santa Video",
+        "url": "/create",
+        "target": "_self",
+        "icon": "Wand"
+      }
+    ],
+    "className": "landing-cta-band"
+  }
+}

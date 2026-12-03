@@ -8,6 +8,7 @@
     "pages": {
       "ai-video-generator": "AI Video Generator",
       "ai-image-generator": "AI Image Generator",
+      "ai-santa-video": "AI Santa Video",
       "pricing": "Pricing",
       "updates": "Updates",
       "blog": "Blog"
@@ -135,6 +136,12 @@
         {
           "title": "Features",
           "children": [
+            {
+              "title": "AI Santa Video",
+              "url": "/ai-santa-video",
+              "target": "_self",
+              "description": "Turn a photo into a talking or dancing Santa clip"
+            },
             {
               "title": "AI Video Generator",
               "url": "/ai-video-generator",

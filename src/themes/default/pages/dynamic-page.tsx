@@ -61,18 +61,26 @@ export default async function DynamicPage({
       nodes.push(
         <div key="hero-with-prompt" className="relative">
           <div className="absolute inset-0 overflow-hidden">
-            <video
-              src={section.background_image.src}
-              autoPlay
-              muted
-              loop
-              playsInline
-              preload="auto"
-              className="absolute h-full w-full object-cover"
-            />
+            {/\.(mp4|webm)(\?.*)?$/.test(section.background_image.src) ? (
+              <video
+                src={section.background_image.src}
+                autoPlay
+                muted
+                loop
+                playsInline
+                preload="auto"
+                className="absolute h-full w-full object-cover"
+              />
+            ) : (
+              <img
+                src={section.background_image.src}
+                alt=""
+                className="absolute h-full w-full object-cover"
+              />
+            )}
             <div className="absolute inset-0 bg-gradient-to-b from-background/25 via-transparent to-background/80" />
           </div>
-          <div className="relative z-10">
+          <div className="relative z-10 pb-10">
             {heroNode}
             {promptNode}
           </div>

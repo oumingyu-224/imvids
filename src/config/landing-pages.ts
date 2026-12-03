@@ -19,6 +19,8 @@ export interface LandingPageConfig {
   defaultRatio?: string;
   /** 玩法页默认参数：默认分辨率（prompt-showcase 与工作台共用） */
   defaultResolution?: string;
+  /** 玩法页默认参数：输入框初始提示词来源——页面 i18n 中某区块 key（取其 items[0].prompt） */
+  defaultPromptKey?: string;
   /** Metadata config for getMetadata */
   metadata?: {
     metadataKey: string;
@@ -200,6 +202,8 @@ export const santaVideoPageConfig: LandingPageConfig = {
   defaultTab: 'image-to-video',
   defaultRatio: '9:16',
   defaultResolution: '768P',
+  // 输入框初始提示词 = santa-prompt-cards 区块第一条（Spoken Greeting / 亲口祝福）原文
+  defaultPromptKey: 'santa-prompt-cards',
   metadata: {
     metadataKey: 'ai.santa-video.metadata',
     canonicalUrl: '/ai-santa-video',

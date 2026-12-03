@@ -133,6 +133,19 @@ export async function LandingPageRenderer({
             ),
           };
         } else if (section === 'prompt-showcase') {
+          // 页面自带初始提示词：defaultPromptKey 指向 i18n 区块，取其 items[0].prompt
+          // （t.raw 对缺失 key 返回 key 路径字符串，typeof 判断天然排除）
+          const rawPromptBlock =
+            config.defaultPromptKey &&
+            typeof t.raw(config.defaultPromptKey) === 'object'
+              ? (t.raw(config.defaultPromptKey) as {
+                  items?: { prompt?: string }[];
+                })
+              : undefined;
+          const defaultPrompt =
+            typeof rawPromptBlock?.items?.[0]?.prompt === 'string'
+              ? rawPromptBlock.items[0].prompt
+              : undefined;
           acc[section] = {
             component: (
               <div className="pt-0 pb-0" key="prompt-showcase">
@@ -143,8 +156,14 @@ export async function LandingPageRenderer({
                   defaultModel={config.defaultModel}
                   defaultRatio={config.defaultRatio}
                   defaultResolution={config.defaultResolution}
+                  defaultPrompt={defaultPrompt}
                   placeholder={
-                    typeof t.raw('generator.placeholder') === 'string'
+                    // t.raw 对缺失 key 返回 key 路径字符串（如 'landing.generator.placeholder'），
+                    // 需排除这种回退值，避免把 key 当文案显示
+                    typeof t.raw('generator.placeholder') === 'string' &&
+                    !String(t.raw('generator.placeholder')).endsWith(
+                      'generator.placeholder'
+                    )
                       ? (t.raw('generator.placeholder') as string)
                       : undefined
                   }
@@ -262,11 +281,6 @@ export async function LandingPageRenderer({
           defaultTab={config.defaultTab}
           defaultRatio={config.defaultRatio}
           defaultResolution={config.defaultResolution}
-          creditsNote={
-            typeof t.raw('generator.credits_note') === 'string'
-              ? (t.raw('generator.credits_note') as string)
-              : undefined
-          }
           currentSubscription={currentSubscription}
         />
       </GeneratorErrorBoundary>

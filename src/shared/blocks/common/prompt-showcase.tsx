@@ -48,6 +48,10 @@ const RESOLUTIONS = ['480p', '720p', '1080p'];
 const QUALITIES = ['Basic', 'High'];
 const IMAGE_COUNTS = [1, 2, 3, 4];
 
+/** 全站输入框默认示例提示词（聚焦时自动清空）；玩法页可经 defaultPrompt 传入自己的值 */
+const DEFAULT_PROMPT =
+  'A young desert survivor, wearing a hooded desert cloak, runs across golden sand dunes under the intense sunlight.';
+
 type Mode = 'image' | 'video';
 
 export interface PromptShowcaseConfig {
@@ -233,6 +237,8 @@ export function PromptShowcase({
   defaultResolution,
   /** 玩法页默认参数：输入框 placeholder 文案（不传用全站默认） */
   placeholder = 'Describe your idea...',
+  /** 玩法页默认参数：输入框初始提示词（不传用全站默认示例，聚焦自动清空） */
+  defaultPrompt = DEFAULT_PROMPT,
   onGenerate,
 }: {
   className?: string;
@@ -244,10 +250,11 @@ export function PromptShowcase({
   defaultRatio?: string;
   defaultResolution?: string;
   placeholder?: string;
+  defaultPrompt?: string;
   onGenerate?: (config: PromptShowcaseConfig) => void;
 }) {
   const isPanel = variant === 'panel';
-  const [value, setValue] = useState('');
+  const [value, setValue] = useState(defaultPrompt);
   const [activeModel, setActiveModel] = useState(() => {
     if (defaultModel) {
       const table = defaultMode === 'video' ? GEN_VIDEO_MODELS : GEN_IMAGE_MODELS;
@@ -404,6 +411,10 @@ export function PromptShowcase({
               onChange={(event) => setValue(event.target.value)}
               onFocus={() => {
                 setFocused(true);
+                // 全站默认示例提示词聚焦时清空（方便直接输入）；页面自带默认提示词不清
+                if (value === DEFAULT_PROMPT) {
+                  setValue('');
+                }
                 if (!isFloating) {
                   collapseFloating();
                 }

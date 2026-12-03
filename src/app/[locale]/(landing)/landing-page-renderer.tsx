@@ -89,8 +89,35 @@ export async function LandingPageRenderer({
         }
         if (section === 'showcases-flow') {
           const sectionData = (t.raw(section) || landingT.raw(section)) as Section;
-          // 按需加载：服务端不再查库预取，组件挂载后自行 fetch /api/showcases/latest，
-          // 避免 20 条 showcase 全量序列化进 RSC payload
+          // 展示区防空壳：渲染 landing.json 内置的静态 JSON 条目（10 条，R2 视频+提示词）；
+          // 静态也不足 8 条则整节不渲染，绝不留 "No items found" 空态
+          const staticItems = Array.isArray(
+            (sectionData as Record<string, unknown>).items
+          )
+            ? ((sectionData as Record<string, unknown>).items as Array<{
+                title?: string;
+                description?: string;
+                image?: { src?: string; alt?: string };
+                video?: string;
+                prompt?: string;
+              }>)
+            : [];
+          const displayItems = staticItems
+            .filter((item) => item.image?.src || item.video)
+            .map((item, index) => ({
+              id: `static-showcase-${index}`,
+              title: item.title ?? '',
+              description: item.description ?? '',
+              prompt: item.prompt ?? '',
+              image: item.image?.src ?? '',
+              video: item.video ?? null,
+              createdAt: new Date(0).toISOString(),
+            }));
+
+          if (displayItems.length < 8) {
+            return acc;
+          }
+
           acc[section] = {
             ...sectionData,
             component: (
@@ -101,6 +128,7 @@ export async function LandingPageRenderer({
                 description={sectionData.description}
                 excludeTags="hairstyles"
                 sortOrder="desc"
+                initialItems={displayItems}
               />
             ),
           };

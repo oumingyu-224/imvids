@@ -178,7 +178,12 @@ export const grokImagineImageModelPageConfig = modelPageConfig('grok-imagine-ima
 // 结构化数据由页面自己的 page.tsx 渲染，不依赖 renderer 的模型页分支
 export const santaVideoPageConfig: LandingPageConfig = {
   namespace: 'ai.santa-video',
-  showSections: MODEL_PAGE_SECTIONS,
+  // 玩法页专属：usage 之后插入三个预设提示词卡片（santa-prompt-cards），其他模型页不受影响
+  showSections: [
+    ...MODEL_PAGE_SECTIONS.slice(0, MODEL_PAGE_SECTIONS.indexOf('usage') + 1),
+    'santa-prompt-cards',
+    ...MODEL_PAGE_SECTIONS.slice(MODEL_PAGE_SECTIONS.indexOf('usage') + 1),
+  ],
   lockedMode: true,
   defaultMode: 'video',
   workbenchGenerator: 'video',

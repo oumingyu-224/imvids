@@ -53,7 +53,7 @@
       },
       {
         "title": "Copy One of These Three Prompts",
-        "description": "Spoken greeting: \"The person faces the camera and speaks one warm Christmas greeting directly to the viewer, lips moving naturally in sync with the words: 'Merry Christmas! Wishing you joy this holiday season.' Fixed frontal shot, soft warm indoor lighting, gentle smile, cozy holiday background.\" Dance: \"The person in the photo dances a cheerful Christmas dance full-body, keeping their face and outfit consistent, in a living room decorated with a Christmas tree and warm string lights, upbeat festive mood, smooth natural body motion.\" Scene swap: \"Keep the person exactly as they are, and transform the scene around them into a Christmas-decorated room with a tree, wrapped gifts and snow falling outside the window, subtle gestures with a slight smile, warm cinematic lighting.\" Replace the sentence inside the quotes with your own line and the model speaks yours instead.",
+        "description": "Three ready-made prompts are in the cards below — click Try Now to load one straight into the generator, or Copy Prompt to put it on your clipboard. Swap the greeting line for your own words and the model speaks your version.",
         "image": {
           "src": "/imgs/features/6.png",
           "alt": "usage"
@@ -74,6 +74,28 @@
           "src": "/imgs/features/8.png",
           "alt": "usage"
         }
+      }
+    ]
+  },
+  "santa-prompt-cards": {
+    "id": "santa-prompt-cards",
+    "title": "One Click to Try a Ready-Made Prompt",
+    "description": "The same three prompts from step two, now one click each — Try Now drops the prompt straight into the generator below, Copy Prompt puts it on your clipboard.",
+    "items": [
+      {
+        "title": "Spoken Greeting",
+        "description": "One warm Christmas greeting, spoken by the person in your photo with native audio — lips in sync, warm indoor light, cozy holiday background.",
+        "prompt": "The person faces the camera and speaks one warm Christmas greeting directly to the viewer, lips moving naturally in sync with the words: 'Merry Christmas! Wishing you joy this holiday season.' Fixed frontal shot, soft warm indoor lighting, gentle smile, cozy holiday background."
+      },
+      {
+        "title": "Christmas Dance",
+        "description": "A cheerful full-body Christmas dance in a living room decorated with a tree and string lights — face and outfit stay consistent.",
+        "prompt": "The person in the photo dances a cheerful Christmas dance full-body, keeping their face and outfit consistent, in a living room decorated with a Christmas tree and warm string lights, upbeat festive mood, smooth natural body motion."
+      },
+      {
+        "title": "Scene Swap",
+        "description": "Keep the person exactly as they are and transform the scene into a Christmas-decorated room — tree, gifts, snow outside the window.",
+        "prompt": "Keep the person exactly as they are, and transform the scene around them into a Christmas-decorated room with a tree, wrapped gifts and snow falling outside the window, subtle gestures with a slight smile, warm cinematic lighting."
       }
     ]
   },

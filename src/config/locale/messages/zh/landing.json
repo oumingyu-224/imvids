@@ -618,6 +618,21 @@
           ]
         },
         {
+          "title": "玩法",
+          "children": [
+            {
+              "title": "AI 圣诞视频",
+              "url": "/ai-santa-video",
+              "target": "_self"
+            },
+            {
+              "title": "AI 圣诞贺卡",
+              "url": "/ai-christmas-card",
+              "target": "_self"
+            }
+          ]
+        },
+        {
           "title": "模型",
           "children": [
             {

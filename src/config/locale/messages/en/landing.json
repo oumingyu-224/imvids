@@ -618,6 +618,21 @@
           ]
         },
         {
+          "title": "Features",
+          "children": [
+            {
+              "title": "AI Santa Video",
+              "url": "/ai-santa-video",
+              "target": "_self"
+            },
+            {
+              "title": "AI Christmas Card",
+              "url": "/ai-christmas-card",
+              "target": "_self"
+            }
+          ]
+        },
+        {
           "title": "Models",
           "children": [
             {

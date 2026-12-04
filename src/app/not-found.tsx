@@ -1,8 +1,16 @@
+import type { Metadata } from 'next';
+
 import Image from 'next/image';
 import Link from 'next/link';
 
 import { SmartIcon } from '@/shared/blocks/common/smart-icon';
 import { Button } from '@/shared/components/ui/button';
+
+export const metadata: Metadata = {
+  title: 'Page not found | Oddbeam',
+  description:
+    'The page you are looking for does not exist on Oddbeam. Head back to the homepage to keep creating.',
+};
 
 export default function NotFoundPage() {
   return (

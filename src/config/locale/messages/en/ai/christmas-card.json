@@ -62,7 +62,7 @@
       },
       {
         "title": "Describe the Style or Use a Preset",
-        "description": "Type the look you want, or click one of the four preset cards below — family photo card, pet Christmas portrait, Christmas style avatar or Christmas scene portrait — and Try Now drops the full prompt straight into the generator. Style directions that work well on this model: illustrated greeting-card art, flat festive poster style, photo-realistic snowy scenes and vintage postcard looks. Keep the style words in one sentence; the model keeps the faces from your photo while it restyles everything around them.",
+        "description": "Type the look you want, or click one of the four preset cards below — family photo card, pet Christmas portrait, Christmas style avatar or Christmas scene portrait — and Try It drops the full prompt straight into the generator. Style directions that work well on this model: illustrated greeting-card art, flat festive poster style, photo-realistic snowy scenes and vintage postcard looks. Keep the style words in one sentence; the model keeps the faces from your photo while it restyles everything around them.",
         "image": {
           "src": "/imgs/features/7.png",
           "alt": "usage"
@@ -81,7 +81,7 @@
   "christmas-card-prompt-cards": {
     "id": "christmas-card-prompt-cards",
     "title": "One Click to Try a Ready-Made Card",
-    "description": "Four presets, one click each — Try Now drops the prompt straight into the generator below, Copy Prompt puts it on your clipboard. Every preset keeps the face from your uploaded photo.",
+    "description": "Four presets, one click each — Try It drops the prompt straight into the generator below, Copy Prompt puts it on your clipboard. Every preset keeps the face from your uploaded photo.",
     "items": [
       {
         "title": "Family Photo Card",
@@ -122,7 +122,7 @@
       },
       {
         "title": "40 credits a card, free on Unlimited",
-        "description": "Nano Banana 2 costs 40 credits per card at the standard rate, and Unlimited plan subscribers generate cards for free. The Starter plan at $29.99 per month includes 2,500 credits — enough for about 60 Christmas cards. The credit counter in the generator shows the exact cost before you hit Generate.",
+        "description": "Nano Banana 2 costs 40 credits per card at the standard rate — 4 credits during the limited-time flash sale — and Unlimited plan subscribers generate cards for free. The Starter plan at $29.99 per month includes 2,500 credits — enough for about 60 Christmas cards. The credit counter in the generator always shows exactly what the current settings will charge before you hit Generate.",
         "icon": "RiCoinsLine"
       },
       {

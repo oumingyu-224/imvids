@@ -62,7 +62,7 @@
       },
       {
         "title": "描述风格，或直接用预设",
-        "description": "直接输入你想要的样子，或点击下方四张预设卡片之一——全家贺卡、宠物圣诞肖像、圣诞风格头像、圣诞场景人像——点 Try Now 会把完整提示词直接填进生成器。在这款模型上好用的风格方向：插画贺卡风、扁平节日海报风、写实雪景、复古明信片风。风格词控制在一句以内；模型保留照片里的面孔，只重绘周围的一切。",
+        "description": "直接输入你想要的样子，或点击下方四张预设卡片之一——全家贺卡、宠物圣诞肖像、圣诞风格头像、圣诞场景人像——点尝试一下会把完整提示词直接填进生成器。在这款模型上好用的风格方向：插画贺卡风、扁平节日海报风、写实雪景、复古明信片风。风格词控制在一句以内；模型保留照片里的面孔，只重绘周围的一切。",
         "image": {
           "src": "/imgs/features/7.png",
           "alt": "usage"
@@ -81,7 +81,7 @@
   "christmas-card-prompt-cards": {
     "id": "christmas-card-prompt-cards",
     "title": "一键试一张现成的贺卡",
-    "description": "四张预设，每张一键即用——Try Now 把提示词直接填进下方生成器，Copy Prompt 复制到剪贴板。每条预设都会保留你上传照片里的面孔。",
+    "description": "四张预设，每张一键即用——点尝试一下把提示词直接填进下方生成器，Copy Prompt 复制到剪贴板。每条预设都会保留你上传照片里的面孔。",
     "items": [
       {
         "title": "全家福贺卡",
@@ -122,7 +122,7 @@
       },
       {
         "title": "一张 40 积分，Unlimited 免费",
-        "description": "Nano Banana 2 标准价一张 40 积分，Unlimited 套餐用户免费生成。Starter 套餐每月 $29.99 含 2,500 积分——大约够 60 张圣诞贺卡。生成器的积分计数器会在点 Generate 之前显示当前设置的准确费用。",
+        "description": "Nano Banana 2 标准价一张 40 积分，限时一折期间实付 4 积分，Unlimited 套餐用户免费生成。Starter 套餐每月 $29.99 含 2,500 积分——大约够 60 张圣诞贺卡。生成器的积分计数器会在点 Generate 之前显示本次实际扣多少。",
         "icon": "RiCoinsLine"
       },
       {
@@ -218,27 +218,27 @@
       {
         "title": "Nano Banana 2",
         "description": "多轮局部编辑不跑偏，最多 4 张参考图保持人物一致——本页使用的模型。",
-        "url": "/nano-banana-2"
+        "url": "/zh/nano-banana-2"
       },
       {
         "title": "Seedream 5.0 Lite",
         "description": "带推理能力的图像生成，一张 40 积分——适合纯文字驱动的贺卡设计。",
-        "url": "/seedream-5-lite"
+        "url": "/zh/seedream-5-lite"
       },
       {
         "title": "AI 图片生成器",
         "description": "OddBeam 全部图像模型共用一个工作台——对比、切换、一站式生成。",
-        "url": "/ai-image-generator"
+        "url": "/zh/ai-image-generator"
       },
       {
         "title": "价格",
         "description": "Starter、Pro、Unlimited 三档套餐——积分数额、费率与各档解锁的图像和视频能力。",
-        "url": "/pricing"
+        "url": "/zh/pricing"
       },
       {
         "title": "AI 圣诞视频",
         "description": "把一张照片变成会说话、会跳舞的圣诞老人视频（MiniMax H3 驱动）——今年同批上线的另一个圣诞页。",
-        "url": "/ai-santa-video"
+        "url": "/zh/ai-santa-video"
       }
     ]
   }

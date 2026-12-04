@@ -1,6 +1,6 @@
 'use client';
 
-import { ArrowUpRight, Sparkles } from 'lucide-react';
+import { Sparkles } from 'lucide-react';
 import { useLocale, useTranslations } from 'next-intl';
 
 import { applyPromo } from '@/config/constants/promo';
@@ -35,18 +35,6 @@ export function PricingPromo() {
             <span className="promo-bubble-title-accent"> {promo('title_accent')}</span>
           </span>
           <span className="promo-bubble-copy">{promo('copy')}</span>
-        </span>
-      </span>
-      <span className="relative z-10 flex w-full items-center justify-between gap-3">
-        <span className="promo-bubble-footnote hidden sm:inline">
-          {promo('footnote')}
-        </span>
-        <span className="promo-bubble-cta">
-          {promo('cta')}
-          <ArrowUpRight
-            className="lucide lucide-arrow-up-right h-4 w-4"
-            aria-hidden="true"
-          />
         </span>
       </span>
     </button>

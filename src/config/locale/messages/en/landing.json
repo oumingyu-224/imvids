@@ -17,13 +17,6 @@
   },
   "header": {
     "id": "header",
-    "topbanner": {
-      "text": "Oddbeam Launch Special - Get {discount} on all Pro plans for a limited time!",
-      "buttonText": "Claim Now →",
-      "href": "/pricing",
-      "target": "_self",
-      "dismissedExpiryDays": 1
-    },
     "brand": {
       "title": "Oddbeam",
       "logo": {
@@ -749,12 +742,10 @@
   "pricing": {
     "id": "pricing",
     "promo": {
-      "badge": "Yearly exclusive",
-      "title": "Seedance 2.5 is here!",
+      "badge": "Christmas exclusive",
+      "title": "Merry Christmas!",
       "title_accent": "{discount}!",
-      "copy": "Get {discount} on all Pro plans for a limited time. Offer ends November 30, 2026.",
-      "footnote": "{discount} on all Pro plans — limited time.",
-      "cta": "Try it now"
+      "copy": "Get {discount} on all Pro plans for a limited time. Happy holidays from Oddbeam!"
     },
     "sr_only_title": "Pricing plans",
     "groups": [
@@ -1102,7 +1093,7 @@
         "credits_videos": "1,000 videos",
         "valid_days": 365,
         "group": "yearly",
-        "discount_text": "· {percent_off}% off",
+        "discount_text": "· 20% off",
         "per_video_price": "$0.10"
       },
       {
@@ -1191,7 +1182,7 @@
         "credits_videos": "Unlimited videos",
         "valid_days": 365,
         "group": "yearly",
-        "discount_text": "· {percent_off}% off",
+        "discount_text": "· 60% off",
         "per_video_price": "~ $0.001"
       },
       {
@@ -1260,7 +1251,7 @@
         "credits_videos": "3,200 videos",
         "valid_days": 365,
         "group": "yearly",
-        "discount_text": "· {percent_off}% off",
+        "discount_text": "· 30% off",
         "per_video_price": "$0.09"
       },
       {

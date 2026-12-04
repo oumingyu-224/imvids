@@ -11,6 +11,32 @@ export const PROMO_DISCOUNT_TEXT: Record<string, string> = {
 };
 
 /**
+ * 站点顶部促销横幅配置：开关、档期与各语言文案
+ * header.tsx 读取此配置渲染横幅，日期区间外不渲染
+ */
+export const PROMO_CONFIG = {
+  enabled: true,
+  start: '2026-12-01',
+  end: '2026-12-31',
+  banner: {
+    en: {
+      text: 'Oddbeam Christmas Special - Get {discount} on all Pro plans for a limited time!',
+      buttonText: 'View plans →',
+      href: '/pricing',
+      target: '_self',
+      dismissedExpiryDays: 1,
+    },
+    zh: {
+      text: 'Oddbeam 圣诞特惠，全场 Pro 套餐限时 {discount}！',
+      buttonText: '查看套餐 →',
+      href: '/pricing',
+      target: '_self',
+      dismissedExpiryDays: 1,
+    },
+  },
+} as const;
+
+/**
  * 将文案中的促销占位符替换为当前折扣口径；无占位符原文返回：
  * - {discount}    → 促销表述（en: 50% OFF / zh: 5 折）
  * - {percent_off} → 折扣百分数（50）

@@ -5,7 +5,7 @@ import { useLocale } from 'next-intl';
 import { ChevronDown, Menu, Sparkles, X } from 'lucide-react';
 
 import { Link, usePathname } from '@/core/i18n/navigation';
-import { applyPromo } from '@/config/constants/promo';
+import { PROMO_CONFIG, applyPromo } from '@/config/constants/promo';
 import {
   BrandLogo,
   LocaleSelector,
@@ -150,6 +150,15 @@ export function Header({ header }: { header: HeaderType }) {
     };
   }, []);
 
+  // 促销横幅：读 PROMO_CONFIG，日期区间外不渲染
+  const today = new Date().toISOString().slice(0, 10);
+  const promoBanner =
+    PROMO_CONFIG.enabled &&
+    today >= PROMO_CONFIG.start &&
+    today <= PROMO_CONFIG.end
+      ? PROMO_CONFIG.banner[locale === 'zh' ? 'zh' : 'en']
+      : null;
+
   const isItemActive = (item: NavItem) => {
     if (!item.url) return false;
     return pathname === item.url || pathname.startsWith(`${item.url}/`);
@@ -164,12 +173,12 @@ export function Header({ header }: { header: HeaderType }) {
             'landing-surface-header-scrolled shadow-[0_8px_28px_rgba(15,23,42,0.06)]'
         )}
       >
-        {!promoClosed ? (
+        {!promoClosed && promoBanner ? (
           <HeaderTopPromo
-            text={applyPromo(header.topbanner?.text, locale)}
-            buttonText={header.topbanner?.buttonText}
-            href={header.topbanner?.href}
-            target={header.topbanner?.target}
+            text={applyPromo(promoBanner.text, locale)}
+            buttonText={promoBanner.buttonText}
+            href={promoBanner.href}
+            target={promoBanner.target}
             onClose={handlePromoClose}
           />
         ) : null}

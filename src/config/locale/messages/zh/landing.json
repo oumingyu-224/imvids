@@ -17,13 +17,6 @@
   },
   "header": {
     "id": "header",
-    "topbanner": {
-      "text": "Oddbeam 限时特惠，全场 Pro 套餐限时 {discount}！",
-      "buttonText": "立即领取 →",
-      "href": "/pricing",
-      "target": "_self",
-      "dismissedExpiryDays": 1
-    },
     "brand": {
       "title": "Oddbeam",
       "logo": {
@@ -749,12 +742,10 @@
   "pricing": {
     "id": "pricing",
     "promo": {
-      "badge": "年费专属",
-      "title": "Seedance 2.5 正式上线！",
+      "badge": "圣诞专属",
+      "title": "圣诞快乐！",
       "title_accent": "{discount}！",
-      "copy": "限时 Pro 套餐 {discount}。优惠截止至 2026 年 11 月 30 日。",
-      "footnote": "Pro 套餐 {discount}，限时专享。",
-      "cta": "立即试用"
+      "copy": "圣诞限时，全场 Pro 套餐 {discount}。Oddbeam 祝你节日快乐！"
     },
     "sr_only_title": "定价方案",
     "groups": [
@@ -1114,7 +1105,7 @@
         "per_video_price": "$0.10",
         "valid_days": 365,
         "group": "yearly",
-        "discount_text": "· {discount}"
+        "discount_text": "· 8 折"
       },
       {
         "title": "无限制",
@@ -1204,7 +1195,7 @@
         "per_video_price": "~ $0.001",
         "valid_days": 365,
         "group": "yearly",
-        "discount_text": "· {discount}"
+        "discount_text": "· 4 折"
       },
       {
         "title": "专业版",
@@ -1212,7 +1203,7 @@
         "label": "热门",
         "features": [
           {
-            "title": "基础模型使用权",
+            "title": "全部基础与增强模型一折（限时特惠）",
             "items": [
               "Seedance 2.0 和 MiniMax H3 不参与此限时折扣，采用按秒计费的积分定价，并按套餐单独享受最高 60% 折扣。"
             ]
@@ -1293,7 +1284,7 @@
         "per_video_price": "$0.09",
         "valid_days": 365,
         "group": "yearly",
-        "discount_text": "· {discount}"
+        "discount_text": "· 7 折"
       },
       {
         "features": [

@@ -11,29 +11,13 @@ export const PROMO_DISCOUNT_TEXT: Record<string, string> = {
 };
 
 /**
- * 站点顶部促销横幅配置：开关、档期与各语言文案
- * header.tsx 读取此配置渲染横幅，日期区间外不渲染
+ * 站点顶部促销横幅档期配置：header.tsx 据此控制横幅显隐，日期区间外自动不渲染。
+ * 横幅文案在 landing.json 的 header.topbanner（en/zh），改文案只改 json。
  */
 export const PROMO_CONFIG = {
   enabled: true,
   start: '2026-12-01',
   end: '2026-12-31',
-  banner: {
-    en: {
-      text: 'Oddbeam Christmas Special - Get {discount} on all Pro plans for a limited time!',
-      buttonText: 'View plans →',
-      href: '/pricing',
-      target: '_self',
-      dismissedExpiryDays: 1,
-    },
-    zh: {
-      text: 'Oddbeam 圣诞特惠，全场 Pro 套餐限时 {discount}！',
-      buttonText: '查看套餐 →',
-      href: '/pricing',
-      target: '_self',
-      dismissedExpiryDays: 1,
-    },
-  },
 } as const;
 
 /**

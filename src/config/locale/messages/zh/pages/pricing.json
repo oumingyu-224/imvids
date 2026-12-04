@@ -9,8 +9,8 @@
     "promo": {
       "badge": "圣诞专属",
       "title": "圣诞快乐！",
-      "title_accent": "{discount}！",
-      "copy": "圣诞限时，全场 Pro 套餐 {discount}。Oddbeam 祝你节日快乐！"
+      "title_accent": "年付最高省 70%。",
+      "copy": "年付更划算，套餐低至每月 $8.3，圣诞价限时。"
     },
     "sr_only_title": "定价方案",
     "groups": [
@@ -353,6 +353,7 @@
         "currency": "USD",
         "price": "$8.3",
         "total_price_note": "$100/年 按年计费",
+        "original_price": "$29.99/mo",
         "unit": "/ 月",
         "is_featured": false,
         "tip": "$0.10 /video",
@@ -370,7 +371,7 @@
         "per_video_price": "$0.10",
         "valid_days": 365,
         "group": "yearly",
-        "discount_text": "· 8 折"
+        "discount_text": "· 3 折"
       },
       {
         "title": "无限制",
@@ -460,7 +461,7 @@
         "per_video_price": "~ $0.001",
         "valid_days": 365,
         "group": "yearly",
-        "discount_text": "· 4 折"
+        "discount_text": "· 5 折"
       },
       {
         "title": "专业版",

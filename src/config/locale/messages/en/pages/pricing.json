@@ -9,8 +9,8 @@
     "promo": {
       "badge": "Christmas exclusive",
       "title": "Merry Christmas!",
-      "title_accent": "{discount}!",
-      "copy": "Get {discount} on all Pro plans for a limited time. Happy holidays from Oddbeam!"
+      "title_accent": "Up to 70% off yearly plans.",
+      "copy": "Yearly is the smarter buy — plans from $8.3/mo, holiday pricing for a limited time."
     },
     "sr_only_title": "Pricing plans",
     "groups": [
@@ -343,6 +343,7 @@
         "currency": "USD",
         "price": "$8.3",
         "total_price_note": "$100/yr billed annually",
+        "original_price": "$29.99/mo",
         "unit": "/ mo",
         "is_featured": false,
         "tip": "$0.10 /video",
@@ -358,7 +359,7 @@
         "credits_videos": "1,000 videos",
         "valid_days": 365,
         "group": "yearly",
-        "discount_text": "· 20% off",
+        "discount_text": "· 70% off",
         "per_video_price": "$0.10"
       },
       {
@@ -447,7 +448,7 @@
         "credits_videos": "Unlimited videos",
         "valid_days": 365,
         "group": "yearly",
-        "discount_text": "· 60% off",
+        "discount_text": "· 50% off",
         "per_video_price": "~ $0.001"
       },
       {

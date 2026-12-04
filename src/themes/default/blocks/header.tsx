@@ -150,14 +150,12 @@ export function Header({ header }: { header: HeaderType }) {
     };
   }, []);
 
-  // 促销横幅：读 PROMO_CONFIG，日期区间外不渲染
+  // 促销横幅：文案读 header.topbanner（json），档期由 PROMO_CONFIG 控制，区间外不渲染
   const today = new Date().toISOString().slice(0, 10);
-  const promoBanner =
+  const promoActive =
     PROMO_CONFIG.enabled &&
     today >= PROMO_CONFIG.start &&
-    today <= PROMO_CONFIG.end
-      ? PROMO_CONFIG.banner[locale === 'zh' ? 'zh' : 'en']
-      : null;
+    today <= PROMO_CONFIG.end;
 
   const isItemActive = (item: NavItem) => {
     if (!item.url) return false;
@@ -173,12 +171,12 @@ export function Header({ header }: { header: HeaderType }) {
             'landing-surface-header-scrolled shadow-[0_8px_28px_rgba(15,23,42,0.06)]'
         )}
       >
-        {!promoClosed && promoBanner ? (
+        {!promoClosed && promoActive ? (
           <HeaderTopPromo
-            text={applyPromo(promoBanner.text, locale)}
-            buttonText={promoBanner.buttonText}
-            href={promoBanner.href}
-            target={promoBanner.target}
+            text={header.topbanner?.text}
+            buttonText={header.topbanner?.buttonText}
+            href={header.topbanner?.href}
+            target={header.topbanner?.target}
             onClose={handlePromoClose}
           />
         ) : null}

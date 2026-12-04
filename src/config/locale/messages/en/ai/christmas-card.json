@@ -1,0 +1,245 @@
+{
+  "metadata": {
+    "title": "AI Christmas Card Generator — Photo to Holiday Card",
+    "description": "Turn your photos into Christmas cards with AI. Upload a photo, pick a style, and download a print-ready card in 1:1, 3:4 or 16:9."
+  },
+  "generator": {
+    "title": "AI Christmas Card Generator",
+    "placeholder": "Upload a photo, or describe the Christmas card you want..."
+  },
+  "hero": {
+    "id": "hero",
+    "title": "AI Christmas Card Generator",
+    "description": "Turn any photo into a Christmas card you can actually send. This generator runs on Nano Banana 2, so your own photo stays the star of the card — upload up to four reference images and the card keeps the same faces, pets and outfits while the scene turns festive. Pick the size before you generate: 1:1 for social posts, 3:4 for a printed vertical card, 16:9 for an email or desktop header. The four preset cards below turn a family photo, a pet, a portrait or a scene into a finished card in one click, every download comes out watermark-free and print-ready, and a card costs 40 credits — free on the Unlimited plan.",
+    "trust_items": [
+      "Your own photo, up to 4 references",
+      "Real ratios: 1:1, 3:4 and 16:9",
+      "Watermark-free, print-ready downloads"
+    ],
+    "buttons": [
+      {
+        "title": "Generate Christmas Card",
+        "icon": "Zap",
+        "url": "/create",
+        "target": "_self",
+        "variant": "default"
+      }
+    ],
+    "show_avatars": false,
+    "show_award": false,
+    "background_image": {
+      "src": "",
+      "alt": "hero"
+    }
+  },
+  "usage": {
+    "block": "features-step",
+    "id": "usage",
+    "title": "From Photo to Card You Can Send, in Four Steps",
+    "description": "Everything runs on this page — no separate editor, no re-uploads:",
+    "image": {
+      "src": "/imgs/features/1.png",
+      "alt": "usage"
+    },
+    "image_position": "left",
+    "text_align": "center",
+    "items": [
+      {
+        "title": "Pick a Photo That Reads Well",
+        "description": "One clear photo of what the card is about: a frontal face, even lighting, nothing covering the features. A single-person portrait or a small group shot works best; the photos that fail most often are large group shots (small faces drift), backlit silhouettes and harsh side shadows — swap in an evenly lit photo if the first result looks wrong. Faces come out most consistent when you upload up to 4 reference images of the same person or pet.",
+        "image": {
+          "src": "/imgs/features/5.png",
+          "alt": "usage"
+        }
+      },
+      {
+        "title": "Choose the Size for Where the Card Goes",
+        "description": "Pick the ratio before you generate, because each size has a job: 1:1 is the square that fits social posts and profile headers, 3:4 is the vertical card that prints as a real greeting card or fills an Instagram portrait post, and 16:9 is the wide layout for email headers and desktop wallpapers. The ratio dropdown in the generator shows exactly these real sizes — what you pick is what downloads.",
+        "image": {
+          "src": "/imgs/features/6.png",
+          "alt": "usage"
+        }
+      },
+      {
+        "title": "Describe the Style or Use a Preset",
+        "description": "Type the look you want, or click one of the four preset cards below — family photo card, pet Christmas portrait, Christmas style avatar or Christmas scene portrait — and Try Now drops the full prompt straight into the generator. Style directions that work well on this model: illustrated greeting-card art, flat festive poster style, photo-realistic snowy scenes and vintage postcard looks. Keep the style words in one sentence; the model keeps the faces from your photo while it restyles everything around them.",
+        "image": {
+          "src": "/imgs/features/7.png",
+          "alt": "usage"
+        }
+      },
+      {
+        "title": "Download Without a Watermark, Then Send It",
+        "description": "The finished card downloads as a watermark-free file, ready to print on card stock, attach to an email or post as-is. Add your greeting where text renders crisply — in the printed layout, the email body or the social caption — because image models render lettering unreliably, so the artwork stays text-free on purpose. Copy one of these ready-made greetings: \"Wishing you a Christmas full of warmth and wonder.\" / \"May your days be merry, bright and full of love.\" / \"Here's to a cozy Christmas and a happy New Year.\" / \"Sending you peace, joy and good cheer this holiday season.\" / \"Merry Christmas — may your home be full of laughter.\"",
+        "image": {
+          "src": "/imgs/features/8.png",
+          "alt": "usage"
+        }
+      }
+    ]
+  },
+  "christmas-card-prompt-cards": {
+    "id": "christmas-card-prompt-cards",
+    "title": "One Click to Try a Ready-Made Card",
+    "description": "Four presets, one click each — Try Now drops the prompt straight into the generator below, Copy Prompt puts it on your clipboard. Every preset keeps the face from your uploaded photo.",
+    "items": [
+      {
+        "title": "Family Photo Card",
+        "description": "Turns a family photo into a warm illustrated Christmas card — everyone stays recognizable, the scene turns festive.",
+        "prompt": "Turn this family photo into a warm Christmas card illustration: keep every family member recognizable exactly as in the photo, add a decorated Christmas tree, soft snowfall outside the window and a red-and-green festive border, cozy illustrated greeting-card style."
+      },
+      {
+        "title": "Pet Christmas Portrait",
+        "description": "Your pet in a Santa hat by the fireplace — face and fur stay true to the photo.",
+        "prompt": "Turn this pet photo into a festive Christmas portrait: keep the pet's face and fur exactly as in the photo, add a small Santa hat and a knitted red scarf, softly blurred fireplace background with warm holiday lighting, greeting-card composition."
+      },
+      {
+        "title": "Christmas Style Avatar",
+        "description": "A square profile-ready avatar in winter tones — same face, cozy sweater, bokeh lights.",
+        "prompt": "Turn this portrait into a Christmas-themed avatar: keep the face identical to the photo, add a cozy knitted sweater, subtle falling snow and soft bokeh string lights in the background, warm winter tones, square composition for profile use."
+      },
+      {
+        "title": "Christmas Scene Portrait",
+        "description": "Places the person on a snow-covered street at night — swap the scene words for a fireside if you prefer.",
+        "prompt": "Place this person on a snow-covered street at night with warm lamplight and gently falling snow, keep the face consistent with the photo, cinematic winter mood, greeting-card framing with space at the bottom for a printed greeting."
+      }
+    ]
+  },
+  "features": {
+    "id": "features",
+    "title": "What This Card Generator Actually Does",
+    "description": "Capability points, written from what the generator really supports:",
+    "items": [
+      {
+        "title": "Your photo stays your photo",
+        "description": "Nano Banana 2 keeps faces consistent across the card — upload up to 4 reference images of the same person or pet, and the generated card keeps them recognizable while the scene, outfit and lighting turn festive.",
+        "icon": "RiUserSmileLine"
+      },
+      {
+        "title": "Three real ratios for three placements",
+        "description": "1:1 for social posts, 3:4 for printed vertical cards and Instagram portrait, 16:9 for email headers and desktop wallpapers — pick the ratio in the generator before you generate, and the download matches it exactly. No cropping afterwards.",
+        "icon": "RiAspectRatioLine"
+      },
+      {
+        "title": "40 credits a card, free on Unlimited",
+        "description": "Nano Banana 2 costs 40 credits per card at the standard rate, and Unlimited plan subscribers generate cards for free. The Starter plan at $29.99 per month includes 2,500 credits — enough for about 60 Christmas cards. The credit counter in the generator shows the exact cost before you hit Generate.",
+        "icon": "RiCoinsLine"
+      },
+      {
+        "title": "Print-ready downloads, no watermark",
+        "description": "Every card downloads as a watermark-free file you can print on card stock, attach to an email or post as-is. The artwork is generated text-free on purpose — lettering added afterwards always renders crisper than text drawn by an image model.",
+        "icon": "RiPrinterLine"
+      }
+    ]
+  },
+  "testimonials": {
+    "id": "testimonials",
+    "title": "Who Is Making Christmas Cards Here",
+    "description": "From family group chats to client mailouts.",
+    "items": [
+      {
+        "name": "Group Chat Organizer",
+        "role": "Parent of two",
+        "quote": "One photo of the kids became the family card this year — same faces, snowy scene, 3:4 so it actually printed on card stock. Grandma got it in the mail and my aunt asked where we had it printed.",
+        "image": {
+          "src": "/imgs/avatars/1.png",
+          "alt": "Group Chat Organizer"
+        }
+      },
+      {
+        "name": "Newsletter Creator",
+        "role": "Independent writer",
+        "quote": "I made a 16:9 card as my December newsletter header and a 1:1 avatar for the masthead — same photo, two sizes, both watermark-free. Forty credits each and done in an afternoon.",
+        "image": {
+          "src": "/imgs/avatars/2.png",
+          "alt": "Newsletter Creator"
+        }
+      },
+      {
+        "name": "Gift Shop Owner",
+        "role": "Small retail brand",
+        "quote": "The pet portrait preset turned customer-submitted pet photos into little Christmas cards we bundle with orders. The fur stays true to the photo, which is the part every other tool got wrong.",
+        "image": {
+          "src": "/imgs/avatars/3.png",
+          "alt": "Gift Shop Owner"
+        }
+      }
+    ]
+  },
+  "faq": {
+    "id": "faq",
+    "title": "FAQ",
+    "items": [
+      {
+        "question": "How much does it cost to generate a Christmas card?",
+        "answer": "On Oddbeam, Nano Banana 2 costs 40 credits per card at the standard rate, and Unlimited plan subscribers generate cards for free. The Starter plan at $29.99 per month includes 2,500 credits — enough for about 60 cards."
+      },
+      {
+        "question": "Can I use a family photo for the card?",
+        "answer": "Yes — Nano Banana 2 accepts up to 4 reference images. Small group shots work better than large ones, because faces in big group photos are tiny and can drift. If a face comes out wrong, try a closer photo of that person as an extra reference image."
+      },
+      {
+        "question": "Can I add my own greeting to the card?",
+        "answer": "Yes — write it into the printed layout, the email body or the social caption after you download the card. The generator draws the artwork text-free on purpose, because image models render lettering unreliably; text added where it renders crisply always looks better. Five ready-made greetings are in step four above, or write your own."
+      },
+      {
+        "question": "Can I print the card or use it commercially?",
+        "answer": "The download is a watermark-free file you can print on card stock and use in personal and business content — holiday mailouts, client cards, product bundles. For anything beyond standard marketing use, check Oddbeam's terms of service, and do not use photos of real people who have not agreed to appear."
+      },
+      {
+        "question": "How long does a card take to generate?",
+        "answer": "A Nano Banana 2 card usually finishes within a minute or two. You can keep the page open and the finished card appears in the results area with a download button."
+      },
+      {
+        "question": "Can I upload photos from my phone?",
+        "answer": "Yes. The generator works in the mobile browser — tap the upload area to pick a photo from your phone's gallery, pick the ratio, and generate. The download saves straight to your phone, ready to post or print."
+      }
+    ]
+  },
+  "cta": {
+    "id": "cta",
+    "title": "Your Photo, One Real Card.",
+    "description": "Upload a photo, pick a preset, and download a print-ready Christmas card — 40 credits a card, free on Unlimited.",
+    "buttons": [
+      {
+        "title": "Generate Christmas Card",
+        "url": "/create",
+        "target": "_self",
+        "icon": "Wand"
+      }
+    ],
+    "className": "landing-cta-band"
+  },
+  "christmas-card-related-links": {
+    "id": "christmas-card-related-links",
+    "title": "Explore More",
+    "description": "The model behind this page, the workbench it lives in, and the other Christmas page from this year's run.",
+    "items": [
+      {
+        "title": "Nano Banana 2",
+        "description": "Multi-turn local editing without drift, up to 4 reference images for consistent characters — the model powering this page.",
+        "url": "/nano-banana-2"
+      },
+      {
+        "title": "Seedream 5.0 Lite",
+        "description": "Reasoning image generation at 40 credits per image — the lightweight Seedream for text-driven card designs.",
+        "url": "/seedream-5-lite"
+      },
+      {
+        "title": "AI Image Generator",
+        "description": "One workbench for every image model on OddBeam — compare, switch and generate in a single place.",
+        "url": "/ai-image-generator"
+      },
+      {
+        "title": "Pricing",
+        "description": "Starter, Pro and Unlimited plans — credits, rates and what each tier unlocks for image and video generation.",
+        "url": "/pricing"
+      },
+      {
+        "title": "AI Santa Video",
+        "description": "Turn a photo into a talking or dancing Santa video on MiniMax H3 — the other Christmas page from this year's run.",
+        "url": "/ai-santa-video"
+      }
+    ]
+  }
+}

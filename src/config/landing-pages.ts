@@ -209,3 +209,30 @@ export const santaVideoPageConfig: LandingPageConfig = {
     canonicalUrl: '/ai-santa-video',
   },
 };
+
+// 12-04 排期页（Agent必读/11 排期 12-04 节）：ai-christmas-card 玩法页，
+// 照 santaVideoPageConfig 同构——只加自有配置行，renderer 等公共组件零改动
+export const christmasCardPageConfig: LandingPageConfig = {
+  namespace: 'ai.christmas-card',
+  // 玩法页专属：usage 之后插入四张预设提示词卡片（christmas-card-prompt-cards），
+  // cta 之后插入 5 条内链（christmas-card-related-links），其他模型页不受影响
+  showSections: [
+    ...MODEL_PAGE_SECTIONS.slice(0, MODEL_PAGE_SECTIONS.indexOf('usage') + 1),
+    'christmas-card-prompt-cards',
+    ...MODEL_PAGE_SECTIONS.slice(MODEL_PAGE_SECTIONS.indexOf('usage') + 1),
+    'christmas-card-related-links',
+  ],
+  lockedMode: true,
+  defaultMode: 'image',
+  workbenchGenerator: 'image',
+  defaultModel: 'nano-banana-2',
+  // 玩法页默认参数：与正文「1:1 社交、3:4 打印、16:9 横版」一致——1:1 在
+  // 全量 RATIO_OPTIONS 档位内（nano-banana-2 无写死 ratioOptions，走通用档位）
+  defaultRatio: '1:1',
+  // 输入框初始提示词 = christmas-card-prompt-cards 区块第一条（Family Photo Card / 全家福贺卡）原文
+  defaultPromptKey: 'christmas-card-prompt-cards',
+  metadata: {
+    metadataKey: 'ai.christmas-card.metadata',
+    canonicalUrl: '/ai-christmas-card',
+  },
+};

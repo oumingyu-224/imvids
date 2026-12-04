@@ -64,6 +64,8 @@ export interface PromptShowcaseConfig {
   quality: string;
   imageCount: number;
   referenceImage: string | null;
+  /** 图片模式初始 tab：'image' = 图生图。可选，不传 = 文生图（原行为） */
+  workTab?: 'text' | 'image';
 }
 
 function OptionChip({

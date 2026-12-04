@@ -401,7 +401,8 @@ export function ImageGenerator({
         setAspectRatio(initialConfig.ratio);
       }
       setMediaMode(initialConfig.mode === 'video' ? 'video' : 'image');
-      setWorkTab('text');
+      // 初始 tab 跟随来源配置：图生图预设（workTab:'image'）进图生图，不传保持文生图
+      setWorkTab(initialConfig.workTab ?? 'text');
     }
   }, [initialConfig]);
 

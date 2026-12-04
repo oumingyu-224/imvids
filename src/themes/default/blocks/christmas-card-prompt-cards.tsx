@@ -29,6 +29,8 @@ function buildGeneratorConfig(prompt: string) {
     quality: 'standard',
     imageCount: 1,
     referenceImage: null,
+    // 四张预设都是图生图（上传照片保脸），Try Now 直接进图生图 tab
+    workTab: 'image' as const,
   };
 }
 

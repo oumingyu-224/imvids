@@ -501,7 +501,7 @@
         "currency": "USD",
         "price": "$25.0",
         "total_price_note": "$300/yr billed annually",
-        "original_price": "$35.99/mo",
+        "original_price": "$89.99/mo",
         "unit": "/ mo",
         "is_featured": false,
         "tip": "$300 / year",
@@ -517,7 +517,7 @@
         "credits_videos": "3,200 videos",
         "valid_days": 365,
         "group": "yearly",
-        "discount_text": "· 30% off",
+        "discount_text": "· 70% off",
         "per_video_price": "$0.09"
       },
       {

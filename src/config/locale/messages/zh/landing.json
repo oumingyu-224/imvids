@@ -1273,7 +1273,7 @@
         "currency": "USD",
         "price": "$25.0",
         "total_price_note": "$300/年 按年计费",
-        "original_price": "$35.99/mo",
+        "original_price": "$89.99/mo",
         "unit": "/ 月",
         "is_featured": false,
         "tip": "$300/年",
@@ -1291,7 +1291,7 @@
         "per_video_price": "$0.09",
         "valid_days": 365,
         "group": "yearly",
-        "discount_text": "· 7 折"
+        "discount_text": "· 3 折"
       },
       {
         "features": [

@@ -27,6 +27,7 @@ const MODEL_ID_TO_SLUG: Record<string, string> = {
   'nano-banana-2': 'nano-banana-2',
   'seedream-4': 'seedream-4-0',
   'seedream-5-lite': 'seedream-5-lite',
+  'seedream-5-5': 'seedream-5-5',
   'flux-kontext-max': 'flux-kontext-max',
   'grok-imagine-image': 'grok-imagine-image',
 };

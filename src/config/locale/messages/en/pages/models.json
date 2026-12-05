@@ -38,6 +38,7 @@
     "gpt-images-2-5-flare": "5+ reference images, multi-image input, HD output, accurate text rendering",
     "seedream-4": "Accepts text and image input, generates matched image sets in one run",
     "seedream-5-lite": "Research-aware lightweight image model, accepts text and image input",
+    "seedream-5-5": "Pixel-locked multi-turn editing, up to 10 reference images, transparent PNG output",
     "nano-banana-pro": "Search-grounded, 14 reference images, 5 consistent characters, HD output",
     "nano-banana-2": "Multi-turn local editing without drift, accepts text and image input",
     "nano-banana": "Accepts text and image input",

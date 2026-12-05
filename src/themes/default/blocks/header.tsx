@@ -188,7 +188,7 @@ export function Header({ header }: { header: HeaderType }) {
             'bg-[var(--landing-header-bg)] lg:bg-transparent'
         )}
       >
-        <div className="mx-auto max-w-[100rem]">
+        <div className="mx-auto max-w-[100rem] px-4 md:px-8">
           <div className="relative flex h-16 items-center justify-between gap-6">
             <div className="flex min-w-0 items-center">
               {header.brand ? <BrandLogo brand={header.brand} /> : null}

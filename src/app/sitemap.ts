@@ -38,6 +38,7 @@ const staticPaths = [
   '/seedream-4-0',
   '/nano-banana-2',
   '/seedream-5-lite',
+  '/seedream-5-5',
   '/grok-imagine-image',
 ];
 
@@ -52,6 +53,7 @@ const pathLastModified: Record<string, string> = {
   '/ai-image-generator': '2026-10-27',
   '/ai-santa-video': '2026-12-03',
   '/ai-christmas-card': '2026-12-04',
+  '/seedream-5-5': '2026-12-05',
   '/seedance-2-free': '2026-10-24',
   '/nano-banana-pro': '2026-10-27',
   '/z-image': '2026-10-24',
@@ -127,6 +129,7 @@ const MODEL_PAGE_PATHS = new Set([
   '/seedream-4-0',
   '/nano-banana-2',
   '/seedream-5-lite',
+  '/seedream-5-5',
   '/nano-banana-pro',
 ]);
 

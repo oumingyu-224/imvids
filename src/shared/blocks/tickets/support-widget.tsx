@@ -69,9 +69,9 @@ export function SupportWidget() {
       <button
         aria-label={statusT('open_label')}
         onClick={() => setOpen(true)}
-        className="bg-primary text-primary-foreground shadow-lg hover:shadow-xl fixed right-6 bottom-6 z-50 flex size-12 items-center justify-center rounded-full transition-all hover:scale-105"
+        className="bg-[linear-gradient(135deg,#f0c46a_0%,#ddb04f_100%)] inline-flex size-11 items-center justify-center rounded-xl text-[#2b2410] shadow-[0_12px_24px_rgba(23,115,234,0.22)] transition-transform hover:-translate-y-0.5"
       >
-        <LifeBuoy className="size-5" />
+        <LifeBuoy className="size-4" />
       </button>
 
       <Dialog open={open} onOpenChange={setOpen}>

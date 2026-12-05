@@ -80,6 +80,13 @@
   },
   "christmas-card-prompt-cards": {
     "id": "christmas-card-prompt-cards",
+    "block": "prompt-cards",
+    "mode": "image",
+    "ratio": "1:1",
+    "resolution": "2K",
+    "workTab": "image",
+    "columns": 4,
+    "stackButtons": true,
     "title": "一键试一张现成的贺卡",
     "description": "四张预设，每张一键即用——点尝试一下把提示词直接填进下方生成器，Copy Prompt 复制到剪贴板。每条预设都会保留你上传照片里的面孔。",
     "items": [

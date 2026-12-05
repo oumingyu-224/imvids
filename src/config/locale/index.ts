@@ -73,6 +73,7 @@ export const localeMessagesPaths = [
   'models/flux-kontext-max',
   'models/nano-banana-2',
   'models/seedream-5-lite',
+  'models/seedream-5-5',
   'models/grok-imagine-image',
   'admin/prompts',
   'admin/showcases',

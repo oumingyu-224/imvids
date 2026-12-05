@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "title": "Seedream 5.0 Lite — The Image Model That Searches | Oddbeam",
-    "description": "Reason through multi-step visual tasks and pull real-time web facts into posters and infographics. Text-to-image from 40 credits, free on Unlimited."
+    "title": "Seedream 5.0 Lite — Fast, Cheap Reasoning on a Budget | Oddbeam",
+    "description": "The lightweight tier of the Seedream 5 family: reasoning-grade text-to-image at the family's lowest price — 40 credits, free on Unlimited, yearly plans from 4 credits."
   },
   "generator": {
     "title": "Seedream 5.0 Lite Image Generator"
@@ -9,11 +9,11 @@
   "hero": {
     "id": "hero",
     "title": "Seedream 5.0 Lite Image Generator",
-    "description": "It reads the brief before it draws. Seedream 5.0 Lite is ByteDance's reasoning-first image model: multi-step visual thinking, a built-in world knowledge base, and — a first for the Seedream line — real-time web retrieval, so a poster can carry today's facts instead of training-data ghosts. From 40 credits per image.",
+    "description": "The budget tier of the Seedream 5 family. Seedream 5.0 Lite keeps the line's thinking core — multi-step visual reasoning and real-time web retrieval — but trims the price, not the understanding: 40 credits per image on monthly plans, free on Unlimited, and yearly plans generate it for 4 credits. When you need volume on a budget, this is the Seedream to run.",
     "trust_items": [
-      "Multi-step visual reasoning",
-      "Real-time web-grounded generation",
-      "40 credits · free on Unlimited"
+      "Lightweight, budget tier of Seedream 5",
+      "40 credits · free on Unlimited",
+      "Yearly plans: 4 credits per image"
     ],
     "buttons": [
       {
@@ -34,8 +34,8 @@
   "usage": {
     "block": "features-step",
     "id": "usage",
-    "title": "State the Goal, Let It Think",
-    "description": "Seedream 5.0 Lite responds to intent, not keywords — the workflow:",
+    "title": "Cheap Drafts, Free on Unlimited",
+    "description": "Seedream 5.0 Lite is built for volume on a budget — the workflow:",
     "image": {
       "src": "/imgs/features/1.png",
       "alt": "usage"
@@ -44,32 +44,32 @@
     "text_align": "center",
     "items": [
       {
-        "title": "State the Goal, Not Just the Scene",
-        "description": "Say what the image must accomplish — explain a concept, sell a deadline, teach a process. The model plans the composition around the intent instead of matching style keywords.",
+        "title": "Run the Cheap Tier Daily",
+        "description": "At 40 credits per image — 4 on yearly plans — a Starter plan's 2,500 monthly credits cover roughly 62 images. Daily explorations stop being a line item.",
         "image": {
           "src": "/imgs/features/5.png",
           "alt": "usage"
         }
       },
       {
-        "title": "Add the Facts That Must Be True",
-        "description": "Names, dates, data, locations. With real-time retrieval, the render reflects what is actually current — a weather poster can carry today's forecast, not last year's training data.",
+        "title": "Let It Think for Free",
+        "description": "On the Unlimited plan Seedream 5.0 Lite generates free, so the reasoning core — the same thinking model the flagship tiers build on — runs without watching a credit meter.",
         "image": {
           "src": "/imgs/features/6.png",
           "alt": "usage"
         }
       },
       {
-        "title": "Pick Quality: Basic, High, or Ultra",
-        "description": "Choose the render tier for the job — Basic for quick concept checks, Ultra for the final frame. Draft cheap, finish sharp, without changing the prompt.",
+        "title": "Ground Posters in Today's Web",
+        "description": "Real-time web retrieval — a first for the Seedream line — stays in the Lite tier: trend posters and fact-carrying graphics render from live results, not stale training data.",
         "image": {
           "src": "/imgs/features/7.png",
           "alt": "usage"
         }
       },
       {
-        "title": "Check the Logic in the Frame",
-        "description": "Because generation follows multi-step reasoning, the result should survive a read-through: labels point where they should, structures obey physics, sequences run in order. Re-roll only if the logic misses.",
+        "title": "Upgrade Only When You Must",
+        "description": "For iterative multi-turn editing, 10-image references, or transparent PNGs, move up to Seedream 5.5. If text-to-image volume is the job, Lite is already enough — and costs less.",
         "image": {
           "src": "/imgs/features/8.png",
           "alt": "usage"
@@ -79,61 +79,61 @@
   },
   "features": {
     "id": "features",
-    "title": "What 'Thinking' Buys You Here",
-    "description": "The capabilities that set Seedream 5.0 Lite apart on Oddbeam:",
+    "title": "What 'Lite' Actually Saves You",
+    "description": "Where the budget tier pays off on Oddbeam:",
     "items": [
       {
-        "title": "It reasons before it renders",
-        "description": "Multi-step visual reasoning handles tasks one-shot models fumble: infer how scattered parts assemble into a whole, work through a game position, plan a composition that obeys its own internal logic.",
+        "title": "The family's lowest price",
+        "description": "40 credits per image on Starter and Pro, free on Unlimited, 4 credits on yearly plans — the cheapest way into the Seedream 5 family's reasoning core.",
+        "icon": "RiCoinsLine"
+      },
+      {
+        "title": "Built for daily volume",
+        "description": "The Starter plan's 2,500 monthly credits stretch to about 62 Lite images at $29.99 — a full month of daily social posts, product explorations, or thumbnail drafts on one plan.",
+        "icon": "RiGalleryLine"
+      },
+      {
+        "title": "Reasoning you'd expect from a flagship",
+        "description": "Multi-step visual reasoning comes standard: the model infers how scattered parts assemble, works through a composition's internal logic, and plans before it renders.",
         "icon": "RiBrainLine"
       },
       {
-        "title": "Posters that carry today's facts",
-        "description": "Real-time web retrieval — a first for the Seedream line — lets the model respond to time-sensitive briefs: weather-aware city posters, box-office summaries, trend-anchored creatives that training-data-frozen models cannot render honestly.",
+        "title": "Web facts without a flagship price",
+        "description": "Real-time retrieval lets time-sensitive briefs — weather-aware posters, box-office summaries, trend creatives — render from live search results at the budget tier.",
         "icon": "RiTimeLine"
-      },
-      {
-        "title": "Infographics that obey physics",
-        "description": "An enhanced world knowledge base covers tech and humanities verticals, so information visualization — layered ecosystems, geological cross-sections, process diagrams — comes out structurally correct, not just pretty.",
-        "icon": "RiBarChartGroupedLine"
-      },
-      {
-        "title": "A subject that stays itself",
-        "description": "Subject consistency and prompt alignment both improved over Seedream 4.0, and its benchmark Elo score surpasses Seedream 4.5 — the smarter tier, priced at 40 credits on Oddbeam.",
-        "icon": "RiUserSmileLine"
       }
     ]
   },
   "testimonials": {
     "id": "testimonials",
-    "title": "For Briefs Where Being Right Matters",
-    "description": "Teams whose images have to be true, not just attractive.",
+    "title": "For Teams Watching the Credit Meter",
+    "description": "Volume users who need Seedream quality at a lightweight price.",
     "items": [
       {
-        "name": "Newsroom Designer",
-        "role": "Digital Media",
-        "quote": "Trend posters used to need a fact-check pass on every render. With retrieval built in, the poster carries the day's actual numbers — our correction rate dropped to near zero.",
+        "name": "Social Media Manager",
+        "role": "Retail Brand",
+        "quote": "Five posts a day, every day — at 4 credits each on the yearly plan the math finally works. Lite is the only tier in the family priced for daily volume.",
         "image": {
           "src": "/imgs/avatars/1.png",
-          "alt": "Newsroom Designer"
+          "alt": "Social Media Manager"
         }
       },
       {
-        "name": "Science Communicator",
-        "role": "Education Channel",
-        "quote": "Diagrams that obey physics and get the layering right — rainforest strata, geological sections — mean my visuals teach instead of mislead. That was never true of one-shot models.",
+        "name": "Indie Creator",
+        "role": "Solo Channel",
+        "quote": "Thumbnails, explainers, trend graphics — the retrieval feature used to live behind flagship pricing. Now my one-person channel runs on the cheap tier and the facts still check out.",
         "image": {
           "src": "/imgs/avatars/2.png",
-          "alt": "Science Communicator"
+          "alt": "Indie Creator"
         }
       },
       {
-        "name": "Campaign Planner",
-        "role": "Marketing Agency",
-        "quote": "Briefing intent instead of keywords cut our iteration loop in half. On the Unlimited plan it generates free, so the team explores directions without watching a credit meter.",
+        "name": "Startup Founder",
+        "role": "Early-Stage Team",
+        "quote": "We put the whole team on Unlimited so Lite generates free — no approvals, no meter, everyone drafts at will. The reasoning quality at zero marginal cost is the deal.",
         "image": {
           "src": "/imgs/avatars/3.png",
-          "alt": "Campaign Planner"
+          "alt": "Startup Founder"
         }
       }
     ]
@@ -144,34 +144,34 @@
     "items": [
       {
         "question": "How much does Seedream 5.0 Lite cost per image?",
-        "answer": "Seedream 5.0 Lite costs 40 credits per generation on Oddbeam for Starter and Pro plans, and Unlimited plan subscribers generate it for free — yearly Unlimited drops the rate to 4 credits. The Starter plan's 2,500 monthly credits cover about 62 images at $29.99 per month."
+        "answer": "Seedream 5.0 Lite costs 40 credits per image on Starter and Pro monthly plans — the lowest price in the Seedream 5 family. Unlimited plan subscribers generate it free, and yearly plans drop it to 4 credits per image."
       },
       {
-        "question": "What does 'reasoning' actually mean for an image model?",
-        "answer": "Seedream 5.0 Lite plans multi-step visual logic before rendering: it can infer how scattered parts assemble into one object, work through a board-game position, or build a composition whose elements obey each other. You brief the goal, and the model works out the steps in between."
-      },
-      {
-        "question": "Can Seedream 5.0 Lite use current events and real-time data?",
-        "answer": "Yes — real-time web retrieval is its headline feature and a first for the Seedream line. Time-sensitive briefs like weather-aware posters, box-office summaries, or trend-anchored creatives are rendered from live search results rather than frozen training data."
-      },
-      {
-        "question": "Is Seedream 5.0 Lite good for infographics and diagrams?",
-        "answer": "Yes. Its enhanced world knowledge base spans tech and humanities verticals, and information visualization is a core strength — layered ecosystem charts, geological cross-sections, and process diagrams come out structurally accurate enough for education and explainer use."
+        "question": "Is there a free way to use Seedream 5.0 Lite?",
+        "answer": "Yes — the Unlimited plan at $149.99 per month includes free Seedream 5.0 Lite generation with no per-image cost. Yearly Unlimited is free too, so heavy users pay one flat subscription instead of metering every draft."
       },
       {
         "question": "What does 'Lite' mean — is it a weaker model?",
-        "answer": "Lite is the reasoning-focused tier of the Seedream 5.0 family, and ByteDance's own benchmark Elo places it above Seedream 4.5. It trades nothing on understanding — the family's flagship tiers add higher-fidelity rendering on top of the same thinking core."
+        "answer": "Lite is the budget tier of the Seedream 5 family. It keeps the line's reasoning core and web retrieval but drops the flagship's premium rendering — which is exactly why it costs 40 credits instead of more. For everyday text-to-image volume, the trade is usually invisible."
       },
       {
-        "question": "Seedream 5.0 Lite or Seedream 4.0 — which should I pick?",
-        "answer": "Pick 5.0 Lite for thinking work: time-sensitive posters, knowledge-dense infographics, multi-step compositions, at 40 credits. Pick Seedream 4.0 for volume and sets — up to 9 coordinated images per run at 30 credits with 4K output. One reasons, one mass-produces."
+        "question": "When should I pay more for Seedream 5.5 instead?",
+        "answer": "Move to Seedream 5.5 when the job is editing, not volume: multi-round refinements with pixel-locked unedited regions, up to 10 reference images, and native transparent-background PNGs, from 25 credits. For plain text-to-image on a budget, Lite at 40 credits is the right tier."
+      },
+      {
+        "question": "Can Seedream 5.0 Lite use current events and real-time data?",
+        "answer": "Yes — real-time web retrieval is built into the Lite tier. Time-sensitive briefs like weather-aware posters, box-office summaries, or trend-anchored creatives render from live search results rather than frozen training data."
+      },
+      {
+        "question": "How many images does a Starter plan cover with Lite?",
+        "answer": "The Starter plan's 2,500 monthly credits ($29.99) cover about 62 Seedream 5.0 Lite images at 40 credits each — roughly two per day. On yearly plans the same credits stretch to over 600 images at 4 credits per image."
       }
     ]
   },
   "cta": {
     "id": "cta",
-    "title": "Brief the Goal. It Does the Thinking.",
-    "description": "Facts from today's web, logic in every frame — Seedream 5.0 Lite from 40 credits per image, free on Unlimited.",
+    "title": "Seedream Quality at the Lite Price.",
+    "description": "The family's cheapest tier — reasoning and web facts included, 40 credits per image, free on Unlimited.",
     "buttons": [
       {
         "title": "Generate with Seedream 5.0 Lite",

@@ -9,12 +9,16 @@ import {
   LocaleSelector,
   // ThemeToggler, // 主题切换已禁用（仅暗色模式）
 } from '@/shared/blocks/common';
+import { SupportWidget } from '@/shared/blocks/tickets/support-widget';
 import { NavItem } from '@/shared/types/blocks/common';
 import { Footer as FooterType } from '@/shared/types/blocks/landing';
 
 export function Footer({ footer }: { footer: FooterType }) {
   const emailItem = footer.social?.items?.find((item) =>
     item.url?.startsWith('mailto:')
+  );
+  const ticketItem = footer.social?.items?.find(
+    (item) => item.url === '/settings/tickets'
   );
   const navItems = (footer.nav?.items || [])
     .filter((item) => !item.hidden)
@@ -41,14 +45,17 @@ export function Footer({ footer }: { footer: FooterType }) {
                 />
               ) : null}
 
-              <a
-                href={emailItem?.url || 'mailto:noreply@oddbeam.com'}
-                target={emailItem?.target || '_self'}
-                aria-label={emailItem?.title || 'Subscribe'}
-                className="bg-[linear-gradient(135deg,#f0c46a_0%,#ddb04f_100%)] inline-flex size-11 items-center justify-center rounded-xl text-[#2b2410] shadow-[0_12px_24px_rgba(23,115,234,0.22)] transition-transform hover:-translate-y-0.5"
-              >
-                <Send className="size-4" />
-              </a>
+              <div className="flex items-center gap-3">
+                <a
+                  href={emailItem?.url || 'mailto:noreply@oddbeam.com'}
+                  target={emailItem?.target || '_self'}
+                  aria-label={emailItem?.title || 'Subscribe'}
+                  className="bg-[linear-gradient(135deg,#f0c46a_0%,#ddb04f_100%)] inline-flex size-11 items-center justify-center rounded-xl text-[#2b2410] shadow-[0_12px_24px_rgba(23,115,234,0.22)] transition-transform hover:-translate-y-0.5"
+                >
+                  <Send className="size-4" />
+                </a>
+                {ticketItem ? <SupportWidget /> : null}
+              </div>
             </div>
 
             <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">

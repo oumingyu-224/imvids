@@ -1,0 +1,233 @@
+{
+  "metadata": {
+    "title": "Seedream 5.5 — Multi-Turn Edits That Hold | Oddbeam",
+    "description": "Iterate the same image without drift — Seedream 5.5 locks unedited regions pixel by pixel and outputs native transparent PNGs. From 25 credits, free on Unlimited."
+  },
+  "generator": {
+    "title": "Seedream 5.5 Image Generator"
+  },
+  "hero": {
+    "id": "hero",
+    "title": "Seedream 5.5 Image Generator",
+    "description": "Change the jacket, keep the face. Seedream 5.5 is ByteDance's iterative-editing image model: refine the same picture across round after round while every unedited region holds at the pixel level — no color drift, no detail loss, no starting over. It also renders transparent-background PNGs natively and keeps dense small text legible. From 25 credits per image.",
+    "trust_items": [
+      "Pixel-locked multi-turn editing",
+      "Native transparent-background PNG",
+      "Up to 10 reference images per edit"
+    ],
+    "buttons": [
+      {
+        "title": "Generate with Seedream 5.5",
+        "icon": "Zap",
+        "url": "/create",
+        "target": "_self",
+        "variant": "default"
+      }
+    ],
+    "show_avatars": false,
+    "show_award": false,
+    "background_image": {
+      "src": "",
+      "alt": "hero"
+    }
+  },
+  "usage": {
+    "block": "features-step",
+    "id": "usage",
+    "title": "Brief the Change, Not the Whole Image",
+    "description": "Seedream 5.5 responds to what must stay, not just what changes — the workflow:",
+    "image": {
+      "src": "/imgs/features/1.png",
+      "alt": "usage"
+    },
+    "image_position": "left",
+    "text_align": "center",
+    "items": [
+      {
+        "title": "Describe Only the Delta",
+        "description": "Say what should change and what must not: swap the packaging, keep the pose; relight the scene, hold the composition. Editing reacts to the delta instead of repainting the frame.",
+        "image": {
+          "src": "/imgs/features/5.png",
+          "alt": "usage"
+        }
+      },
+      {
+        "title": "Pin Your References",
+        "description": "Attach up to 10 images — a product, a character, a brand asset — and each editing round keeps them recognizable. Each reference image adds 10 credits to the round.",
+        "image": {
+          "src": "/imgs/features/6.png",
+          "alt": "usage"
+        }
+      },
+      {
+        "title": "Iterate Round by Round",
+        "description": "Fix the headline in round two, adjust the material in round three, retouch the shadow in round four. Unedited regions stay put, so every round starts from an approved base instead of a fresh gamble.",
+        "image": {
+          "src": "/imgs/features/7.png",
+          "alt": "usage"
+        }
+      },
+      {
+        "title": "Pick the Size Tier",
+        "description": "1K and 1.5K cost the same 25 credits per image — draft and review cheap. Move to 2K at 45 credits when the composition is locked and the asset ships.",
+        "image": {
+          "src": "/imgs/features/8.png",
+          "alt": "usage"
+        }
+      }
+    ]
+  },
+  "prompt-cards": {
+    "id": "prompt-cards",
+    "mode": "image",
+    "resolution": "2K",
+    "columns": 3,
+    "title": "Copy a Prompt, Try It Now",
+    "description": "Five ready-to-run prompts that show how Seedream 5.5 wants to be briefed — what changes, what stays. Try It drops the prompt straight into the generator, Copy Prompt puts it on your clipboard.",
+    "items": [
+      {
+        "title": "Product shot, background swap only",
+        "description": "The classic delta brief: the product is untouchable, the scene is fair game.",
+        "prompt": "Keep the sneaker exactly as in the reference photo — stitching, logo and shape unchanged. Replace the background with a matte stone pedestal and soft studio light, add a subtle drop shadow. Commercial product photography."
+      },
+      {
+        "title": "Portrait consistency across two references",
+        "description": "Pin the face to image 1, the wardrobe to image 2 — and say which stays which.",
+        "prompt": "Use image 1 for the woman's face and image 2 for the blazer. Keep her face, freckles and hairstyle exactly as in image 1. Change the blazer fabric to charcoal wool. Studio background, soft key light."
+      },
+      {
+        "title": "Style transfer, geometry locked",
+        "description": "Take the rendering style from one image, keep the structure of the other.",
+        "prompt": "Apply the watercolor style of image 2 to the cityscape photo in image 1. Keep the buildings' geometry, camera angle and composition from image 1 unchanged — only the rendering style changes."
+      },
+      {
+        "title": "Transparent-background asset",
+        "description": "Design-ready PNG with clean alpha edges, no cutout step.",
+        "prompt": "Place this product on a fully transparent background, PNG output. Keep the label text and edge reflections accurate, alpha channel clean at the silhouette, no halo artifacts."
+      },
+      {
+        "title": "Round-two refinement, 2K",
+        "description": "A follow-up round that sharpens detail without touching the approved base.",
+        "prompt": "Refine the previous round: keep the composition, character and lighting unchanged. Sharpen the label typography and fabric texture, add detail only in the product area. 2K output."
+      }
+    ]
+  },
+  "features": {
+    "id": "features",
+    "title": "What 'Locked' Editing Buys You",
+    "description": "The capabilities that set Seedream 5.5 apart on Oddbeam:",
+    "items": [
+      {
+        "title": "Ten rounds later, the base still holds",
+        "description": "Multi-turn editing keeps unedited regions intact at the pixel level and removes the color shift that used to creep in round after round — approve a base once, then keep refining it.",
+        "icon": "RiLockLine"
+      },
+      {
+        "title": "Transparent backgrounds, no cutout step",
+        "description": "Request a transparent background and Seedream 5.5 renders the alpha channel natively in PNG — packaging shots, stickers and design assets drop straight into a layout with no background-removal pass.",
+        "icon": "RiShapeLine"
+      },
+      {
+        "title": "Small text survives the render",
+        "description": "Complex character shapes and densely arranged small text come out legible — spec labels, menu boards, infographic footnotes — where most image models melt them into noise.",
+        "icon": "RiFontSize2"
+      },
+      {
+        "title": "References that stay on-model",
+        "description": "Feed 1 to 10 reference images per round — characters, products, scenes — and edits keep them consistent across the whole iteration chain instead of reinterpreting them each time.",
+        "icon": "RiImageEditLine"
+      },
+      {
+        "title": "Honest pricing per tier",
+        "description": "1K and 1.5K renders cost the same 25 credits, 2K costs 45, and each reference image adds 10 — you pay for resolution when you need it, not a flat premium on every draft.",
+        "icon": "RiCoinsLine"
+      }
+    ]
+  },
+  "testimonials": {
+    "id": "testimonials",
+    "title": "For Work That Ships Round by Round",
+    "description": "Teams whose images go through revision cycles, not one-shot renders.",
+    "items": [
+      {
+        "name": "E-commerce Art Director",
+        "role": "Online Retail",
+        "quote": "Product shots used to restart from zero on every client note. Now we swap one element per round and the approved base never moves — a ten-note revision takes ten cheap 25-credit rounds instead of ten relaunches.",
+        "image": {
+          "src": "/imgs/avatars/1.png",
+          "alt": "E-commerce Art Director"
+        }
+      },
+      {
+        "name": "Brand Designer",
+        "role": "Design Studio",
+        "quote": "Native transparent PNGs killed our cutout step. Stickers and packaging mockups land in the layout with clean alpha edges, and the logo lockup stays crisp across every round.",
+        "image": {
+          "src": "/imgs/avatars/2.png",
+          "alt": "Brand Designer"
+        }
+      },
+      {
+        "name": "Indie Developer",
+        "role": "App Studio",
+        "quote": "I iterate icon sets against a pinned reference so every export stays on-model. On the Unlimited plan Seedream 5.5 runs free, so experimenting with a direction costs nothing.",
+        "image": {
+          "src": "/imgs/avatars/3.png",
+          "alt": "Indie Developer"
+        }
+      }
+    ]
+  },
+  "faq": {
+    "id": "faq",
+    "title": "FAQ",
+    "items": [
+      {
+        "question": "How much does Seedream 5.5 cost per image?",
+        "answer": "Seedream 5.5 costs 25 credits per image at 1K or 1.5K and 45 credits at 2K on Oddbeam. Each reference image adds 10 credits to the generation. The Starter plan's 2,500 monthly credits cover about 100 single-image rounds at $29.99 per month."
+      },
+      {
+        "question": "Is Seedream 5.5 free on any plan?",
+        "answer": "Yes — Unlimited plan subscribers generate Seedream 5.5 for free, and yearly Unlimited is free too. Yearly Starter and Pro plans drop the rate to 3/3/5 credits across the 1K/1.5K/2K tiers, with each reference image adding 1 credit."
+      },
+      {
+        "question": "Will unedited areas change between rounds?",
+        "answer": "No — pixel-level consistency is Seedream 5.5's core editing feature. Regions you did not mention hold their pixels across rounds, the color shift common in earlier editing models is removed, and detail loss in untouched areas is reduced."
+      },
+      {
+        "question": "Can Seedream 5.5 output transparent-background images?",
+        "answer": "Yes. Set the background to transparent with PNG output and the alpha channel is generated natively — a 2K request returns a PNG with clean transparency. JPEG output cannot carry transparency, so PNG is required for cut-out-ready assets."
+      },
+      {
+        "question": "How many reference images can one edit take?",
+        "answer": "Seedream 5.5 accepts 1 to 10 reference images per generation through the editing pipeline. Every reference image is billed separately — 10 credits each on monthly plans, 1 credit each on yearly plans."
+      },
+      {
+        "question": "Seedream 5.5 or Seedream 5.0 Lite — which should I pick?",
+        "answer": "Pick 5.5 for iterative work: it edits existing images across rounds with pixel-locked regions, takes up to 10 references, and outputs transparent PNGs, from 25 credits. Pick 5.0 Lite for reasoning-heavy text-to-image — web-grounded posters and knowledge infographics at 40 credits. One refines, one researches."
+      },
+      {
+        "question": "An area I never asked to change shifted between rounds — how do I fix it?",
+        "answer": "Write the must-stay regions into the prompt explicitly, for example 'keep the background and her hairstyle exactly unchanged'. Change one thing per round instead of stacking several edits — Seedream 5.5 locks unedited regions, but naming them makes the lock reliable even for subtle areas like skin texture."
+      },
+      {
+        "question": "My reference image stops matching after a few rounds — how do I keep it consistent?",
+        "answer": "Re-attach the reference image on every round instead of relying on earlier rounds, and name what must hold in the prompt: 'keep the character identical to the reference image'. Fewer references improve consistency — 1 to 3 pinned images hold far better than a full set of 10."
+      }
+    ]
+  },
+  "cta": {
+    "id": "cta",
+    "title": "Refine Ten Rounds. The Base Holds.",
+    "description": "Pixel-locked editing, native transparent PNGs — Seedream 5.5 from 25 credits per image, free on Unlimited.",
+    "buttons": [
+      {
+        "title": "Generate with Seedream 5.5",
+        "url": "/create",
+        "target": "_self",
+        "icon": "Wand"
+      }
+    ],
+    "className": "landing-cta-band"
+  }
+}

@@ -81,6 +81,7 @@
   },
   "santa-prompt-cards": {
     "id": "santa-prompt-cards",
+    "block": "prompt-cards",
     "title": "One Click to Try a Ready-Made Prompt",
     "description": "The same three prompts from step two, now one click each — Try Now drops the prompt straight into the generator below, Copy Prompt puts it on your clipboard.",
     "items": [

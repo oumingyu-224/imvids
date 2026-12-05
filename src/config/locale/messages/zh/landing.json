@@ -126,6 +126,12 @@
               "group": "图片生成模型"
             },
             {
+              "title": "Seedream 5.5",
+              "url": "/seedream-5-5",
+              "target": "_self",
+              "group": "图片生成模型"
+            },
+            {
               "title": "Grok Imagine Image",
               "url": "/grok-imagine-image",
               "target": "_self",
@@ -241,19 +247,19 @@
     "description": "使用 Oddbeam 的 AI 图片与视频生成工作流创作的真实作品。",
     "items": [
       {
-        "title": "鱼眼街头自拍系列",
+        "title": "水面光影落在雀斑上",
         "description": "视频 · Kling 2.5",
         "video": "https://r2.oddbeam.com/uploads/kie/assets/1760434788210cjt1t1sz.mp4",
-        "prompt": "Cinematic aerial shot of a gray utility helicopter flying low over a burning forest at golden hour, rotor blades spinning, thick white smoke and orange flames rising through dense green treetops, warm sunset light breaking through the haze, slow tracking shot following the helicopter across the valley, realistic detail, dramatic atmosphere, photorealistic"
+        "prompt": "Extreme close-up cinematic portrait of a young woman with curly dark hair and freckles, rainbow water caustics dancing across her face, warm golden-hour light, lips slightly parted in quiet wonder, iridescent light patterns shifting over her skin, photorealistic skin texture, shallow depth of field, dreamy warm tones"
       },
       {
-        "title": "霓虹城市夜景穿越",
+        "title": "黄金时段的水面光斑人像",
         "description": "视频 · Veo 3.1",
         "video": "https://r2.oddbeam.com/uploads/kie/assets/17622493381934oqt0mus.mp4",
         "prompt": "Extreme close-up cinematic portrait of a young woman with curly dark hair and freckles, warm golden hour sunlight reflecting off rippling water onto her face in shimmering caustic light patterns, amber and orange tones, soft lens flare, she slowly turns her gaze toward the light with a calm serene expression, photorealistic skin texture, dreamy intimate mood, shallow depth of field"
       },
       {
-        "title": "产品主视觉动态镜头",
+        "title": "雨后庭院的现代舞",
         "description": "视频 · Seedance 2.5",
         "video": "https://r2.oddbeam.com/uploads/kie/assets/1785487301522_oGe4Az8V.mp4",
         "prompt": "Create a 15-second cinematic contemporary-dance scene in a quiet historic courtyard shortly after rainfall. The courtyard has pale stone arches, weathered columns, shallow puddles, and soft reflections across the wet ground. A young woman stands alone in the center wearing a flowing dark red midi dress with long sleeves and simple black dance shoes. Preserve her face, hairstyle, clothing, and body proportions throughout the entire performance.\n[0-3 seconds]\nBegin in a restrained medium-wide shot from behind. The dancer stands completely still while water drips from the surrounding arches. A soft piano note begins. She slowly turns her head, then rotates her shoulders and body toward the camera with controlled natural movement.\n[3-7 seconds]\nShe begins a contemporary dance phrase with one extended arm, a grounded step forward, a low turn, and a smooth recovery into an upright pose. Her dress follows the movement with believable weight and delayed fabric motion. Keep both feet connected naturally to the wet stone surface without sliding.\n[7-11 seconds]\nThe rhythm becomes stronger. Track laterally as she performs two connected turns, opens both arms, lowers briefly through the knees, and rises into a longer traveling movement across the courtyard. Her reflection should remain aligned with her position and motion in the puddles.\n[11-15 seconds]\nMove slightly closer as she completes one final controlled rotation and stops in a stable pose with one arm raised and the other lowered. The music cuts to a quiet sustained note. Hold the final posture while fabric and loose hair settle naturally and rain continues dripping in the background.\nCamera: measured dolly movement, restrained lateral tracking, natural perspective, no rapid orbiting or abrupt zooms.\nLighting: soft overcast daylight with subtle warm reflections from the surrounding stone.\nAudio: original minimal piano and low strings, light rainfall, fabric movement, footsteps on wet stone, and natural courtyard ambience.\nMaintain realistic anatomy, continuous choreography, stable facial identity, accurate hand and foot placement, and physically believable clothing motion.\nNo extra dancers, cuts to unrelated locations, duplicated limbs, distorted hands, floating feet, sudden costume changes, exaggerated acrobatics, theatrical facial expressions, subtitles, text, or logos."
@@ -262,55 +268,61 @@
         "title": "微缩立体世界",
         "description": "视频 · Wan 3.0",
         "video": "https://r2.oddbeam.com/uploads/kie/assets/1796040414575-50gqk216e2x.mp4",
-        "prompt": "Create a 15-second cinematic contemporary-dance scene in a quiet historic courtyard shortly after rainfall. The courtyard has pale stone arches, weathered columns, shallow puddles, and soft reflections across the wet ground. A young woman stands alone in the center wearing a flowing dark red midi dress with long sleeves and simple black dance shoes. Preserve her face, hairstyle, clothing, and body proportions throughout the entire performance.\n[0-3 seconds]\nBegin in a restrained medium-wide shot from behind. The dancer stands completely still while water drips from the surrounding arches. A soft piano note begins. She slowly turns her head, then rotates her shoulders and body toward the camera with controlled natural movement.\n[3-7 seconds]\nShe begins a contemporary dance phrase with one extended arm, a grounded step forward, a low turn, and a smooth recovery into an upright pose. Her dress follows the movement with believable weight and delayed fabric motion. Keep both feet connected naturally to the wet stone surface without sliding.\n[7-11 seconds]\nThe rhythm becomes stronger. Track laterally as she performs two connected turns, opens both arms, lowers briefly through the knees, and rises into a longer traveling movement across the courtyard. Her reflection should remain aligned with her position and motion in the puddles.\n[11-15 seconds]\nMove slightly closer as she completes one final controlled rotation and stops in a stable pose with one arm raised and the other lowered. The music cuts to a quiet sustained note. Hold the final posture while fabric and loose hair settle naturally and rain continues dripping in the background.\nCamera: measured dolly movement, restrained lateral tracking, natural perspective, no rapid orbiting or abrupt zooms.\nLighting: soft overcast daylight with subtle warm reflections from the surrounding stone.\nAudio: original minimal piano and low strings, light rainfall, fabric movement, footsteps on wet stone, and natural courtyard ambience.\nMaintain realistic anatomy, continuous choreography, stable facial identity, accurate hand and foot placement, and physically believable clothing motion.\nNo extra dancers, cuts to unrelated locations, duplicated limbs, distorted hands, floating feet, sudden costume changes, exaggerated acrobatics, theatrical facial expressions, subtitles, text, or logos."
+        "prompt": "A handmade paper-craft miniature harbor town at sunrise: layered cardboard houses with tiny striped awnings line the quay, origami paper boats float on scalloped paper waves in shades of blue, a large rising sun made of concentric yellow paper arcs glows behind the rooftops, gentle stop-motion camera drift, soft studio lighting, tilt-shift miniature aesthetic, warm pastel palette"
       },
       {
-        "title": "海岸日出延时",
-        "description": "视频 · MiniMax H3",
+        "title": "圣诞促销海报·发光大字排版",
+        "description": "图片 · GPT Images 2.5",
         "image": {
           "src": "/imgs/showcases/5.jpeg",
-          "alt": "海岸日出延时 (视频 · MiniMax H3)"
-        }
+          "alt": "圣诞促销海报·发光大字排版 (图片 · GPT Images 2.5)"
+        },
+        "prompt": "A bold Christmas sale poster on a deep red background: a young woman in a navy puffer coat and plaid scarf stands at the center looking over her shoulder, giant golden 3D numerals '50' with a glowing neon outline surround her, snowflakes and blue gift boxes scattered around, bottom text '50% OFF Xmas SALE' in layered white and gold type, festive e-commerce campaign design, crisp legible typography"
       },
       {
-        "title": "时尚人像风格重绘",
+        "title": "电影感人像四联·风格全程一致",
         "description": "图片 · Nano Banana Pro",
         "image": {
           "src": "/imgs/showcases/6.jpeg",
-          "alt": "时尚人像风格重绘 (图片 · Nano Banana Pro)"
-        }
+          "alt": "电影感人像四联·风格全程一致 (图片 · Nano Banana Pro)"
+        },
+        "prompt": "A four-panel portrait series: different men in black trench coats standing in a historic European square as pigeons burst into flight around them, one pigeon crossing each frame, muted cinematic color grade, consistent lighting and composition across all four panels, photorealistic"
       },
       {
-        "title": "海报文字修正",
+        "title": "手绘风讲解信息图",
         "description": "图片 · GPT Images 2.5",
         "image": {
           "src": "/imgs/showcases/7.jpeg",
-          "alt": "海报文字修正 (图片 · GPT Images 2.5)"
-        }
+          "alt": "手绘风讲解信息图 (图片 · GPT Images 2.5)"
+        },
+        "prompt": "A hand-drawn notebook-style infographic titled 'HOW GIT WORKS': a flow diagram with colored sticky-note boxes showing Working directory, Staging area, Local repository and Remote repository, hand-lettered labels and arrows, a branch diagram with commit dots below, a highlighted 'Most used commands' list at the bottom, sketchy marker illustration style on notebook paper, crisp legible handwriting"
       },
       {
-        "title": "透明背景贴纸包",
+        "title": "电影剧照里的角色替换",
         "description": "图片 · Flux Kontext Max",
         "image": {
           "src": "/imgs/showcases/8.jpeg",
-          "alt": "透明背景贴纸包 (图片 · Flux Kontext Max)"
-        }
+          "alt": "电影剧照里的角色替换 (图片 · Flux Kontext Max)"
+        },
+        "prompt": "Using the reference portrait in the corner, replace the man in the center of the beach photo with him: keep the two women, their poses, the ocean backdrop and the lighting unchanged, match the pastel color grade and film grain, photorealistic seamless composite"
       },
       {
-        "title": "九图成套产品图",
-        "description": "图片 · Seedream 4.0",
-        "image": {
-          "src": "/imgs/showcases/9.jpeg",
-          "alt": "九图成套产品图 (图片 · Seedream 4.0)"
-        }
-      },
-      {
-        "title": "角色三视图设定",
+        "title": "一位运动员，一整套传播物料",
         "description": "图片 · Nano Banana 2",
         "image": {
+          "src": "/imgs/showcases/9.jpeg",
+          "alt": "一位运动员，一整套传播物料 (图片 · Nano Banana 2)"
+        },
+        "prompt": "From the athlete photo in the top panel, generate close-up detail shots of the green and gold football boot — embroidered logo, sole studs, laces — plus two full-body action frames of the same athlete sprinting and heading a ball, keep the dark green and gold palette and the motion-blur energy consistent across all shots"
+      },
+      {
+        "title": "YouTube 缩略图·醒目标题字",
+        "description": "图片 · Nano Banana Pro",
+        "image": {
           "src": "/imgs/showcases/10.jpeg",
-          "alt": "角色三视图设定 (图片 · Nano Banana 2)"
-        }
+          "alt": "YouTube 缩略图·醒目标题字 (图片 · Nano Banana Pro)"
+        },
+        "prompt": "A high-energy YouTube thumbnail: two excited creators point at a monitor showing a model review slide with banana example images, bold yellow and red display text top-left and bottom-right, emoji accents, studio background with cameras and softbox lights, crisp legible typography, high contrast"
       }
     ]
   },
@@ -695,6 +707,11 @@
               "target": "_self"
             },
             {
+              "title": "Seedream 5.5",
+              "url": "/seedream-5-5",
+              "target": "_self"
+            },
+            {
               "title": "Grok Imagine Image",
               "url": "/grok-imagine-image",
               "target": "_self"
@@ -714,6 +731,12 @@
           "title": "邮箱",
           "icon": "Mail",
           "url": "mailto:noreply@oddbeam.com",
+          "target": "_self"
+        },
+        {
+          "title": "支持",
+          "icon": "LifeBuoy",
+          "url": "/settings/tickets",
           "target": "_self"
         }
       ]

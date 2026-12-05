@@ -81,6 +81,7 @@
   },
   "santa-prompt-cards": {
     "id": "santa-prompt-cards",
+    "block": "prompt-cards",
     "title": "一键试用现成提示词",
     "description": "就是第二步那三条提示词，现在点一下就行——「立即生成」把提示词直接带进下方工作台，「复制提示词」把它放进剪贴板。",
     "items": [

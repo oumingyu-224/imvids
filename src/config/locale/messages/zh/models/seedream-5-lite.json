@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "title": "Seedream 5.0 Lite — 会思考、会查资料的 AI 图片模型 | Oddbeam",
-    "description": "Seedream 5.0 Lite 在 Oddbeam 上支持多步视觉推理，可联网检索实时事实生成海报与信息图，世界知识支撑每一帧。文生图每张 40 积分起，Unlimited 套餐免费。"
+    "title": "Seedream 5.0 Lite — 家族最便宜的推理档 | Oddbeam",
+    "description": "Seedream 5 家族的轻量档：推理级文生图卖家族最低价——每张 40 积分，Unlimited 免费，年付降到 4 积分。量大管饱，预算友好。"
   },
   "generator": {
     "title": "Seedream 5.0 Lite 图片生成器"
@@ -9,11 +9,11 @@
   "hero": {
     "id": "hero",
     "title": "Seedream 5.0 Lite 图片生成器",
-    "description": "动笔之前，它先读懂需求。Seedream 5.0 Lite 是字节跳动推理优先的图像模型：多步视觉思考、内置世界知识体系，并为 Seedream 系列首次引入实时联网检索——海报里可以放今天的事实，而不是训练数据里的旧影。每张 40 积分起。",
+    "description": "Seedream 5 家族的预算档。Lite 保留这条产品线的思考内核——多步视觉推理和实时联网检索一样不少——砍掉的是价格，不是理解力：月付每张 40 积分，Unlimited 免费生成，年付降到 4 积分一张。要按预算跑量，选它就对了。",
     "trust_items": [
-      "多步视觉推理",
-      "联网实时检索生成",
-      "40 积分 · Unlimited 免费"
+      "Seedream 5 家族轻量预算档",
+      "40 积分 · Unlimited 免费",
+      "年付每张 4 积分"
     ],
     "buttons": [
       {
@@ -34,8 +34,8 @@
   "usage": {
     "block": "features-step",
     "id": "usage",
-    "title": "说清目标，让它去想",
-    "description": "Seedream 5.0 Lite 响应的是意图，不是关键词——工作流如下：",
+    "title": "草稿便宜跑，Unlimited 随便用",
+    "description": "Seedream 5.0 Lite 为「按预算跑量」而生——工作流如下：",
     "image": {
       "src": "/imgs/features/1.png",
       "alt": "usage"
@@ -44,32 +44,32 @@
     "text_align": "center",
     "items": [
       {
-        "title": "说目标，不只是说画面",
-        "description": "讲清这张图要完成什么——解释一个概念、烘托一个节点、讲清一个流程。模型会围绕意图规划构图，而不是匹配风格关键词。",
+        "title": "便宜档天天跑",
+        "description": "每张 40 积分、年付 4 积分，Starter 套餐每月 2500 积分大约够 62 张。每天出几张探方向，不再是一笔要审批的开销。",
         "image": {
           "src": "/imgs/features/5.png",
           "alt": "usage"
         }
       },
       {
-        "title": "补上必须为真的事实",
-        "description": "名称、日期、数据、地点。有了实时检索，画面反映的是当下真实——天气海报可以带上今天的预报，而不是去年的训练数据。",
+        "title": "让它免费思考",
+        "description": "Unlimited 套餐下 Lite 免费生成——旗舰档赖以立足的推理内核，跑起来不用盯积分表。",
         "image": {
           "src": "/imgs/features/6.png",
           "alt": "usage"
         }
       },
       {
-        "title": "选画质：基础、高清或极致",
-        "description": "按用途选渲染档位——基础档快速验证创意，极致档出定稿。草稿便宜、成稿清晰，提示词一个字不用改。",
+        "title": "海报接上今天的网络",
+        "description": "实时联网检索——Seedream 系列的首次——在 Lite 档照样可用：热点海报、带事实的图，基于实时检索结果渲染，不是训练数据的旧影。",
         "image": {
           "src": "/imgs/features/7.png",
           "alt": "usage"
         }
       },
       {
-        "title": "检查画面里的逻辑",
-        "description": "因为生成走的是多步推理，结果经得起「读」：标注指向该指的地方，结构符合物理规律，流程按顺序推进。逻辑不通才需要重跑。",
+        "title": "确有必要再升级",
+        "description": "要做多轮迭代编辑、挂 10 张参考图、出透明底 PNG，再上 Seedream 5.5。如果活儿就是文生图跑量，Lite 已经够用——还更便宜。",
         "image": {
           "src": "/imgs/features/8.png",
           "alt": "usage"
@@ -79,99 +79,99 @@
   },
   "features": {
     "id": "features",
-    "title": "「会思考」到底带来什么",
-    "description": "Seedream 5.0 Lite 在 Oddbeam 上的差异化能力：",
+    "title": "「轻量」到底帮你省了什么",
+    "description": "预算档在 Oddbeam 上的价值点：",
     "items": [
       {
-        "title": "动笔之前先推理",
-        "description": "多步视觉推理能搞定一次成图模型搞不定的事：推断一堆零件如何组装成整体、推演棋局下一步、规划一幅自身逻辑自洽的构图。",
+        "title": "家族最低价",
+        "description": "Starter 和 Pro 月付每张 40 积分，Unlimited 免费，年付 4 积分——进入 Seedream 5 家族推理内核的最低门槛。",
+        "icon": "RiCoinsLine"
+      },
+      {
+        "title": "为日常跑量设计",
+        "description": "Starter 套餐 2500 月度积分（$29.99）够跑约 62 张 Lite——一个月的日常社媒图、产品探索、封面草稿，一份套餐全包。",
+        "icon": "RiGalleryLine"
+      },
+      {
+        "title": "旗舰级推理，轻量价",
+        "description": "多步视觉推理是标配：模型会推断散落零件如何组装、推演构图自身的逻辑，先想清楚再动笔。",
         "icon": "RiBrainLine"
       },
       {
-        "title": "海报里放今天的事实",
-        "description": "实时联网检索——Seedream 系列的首次——让它能接时效性需求：跟着天气走的城市海报、票房汇总、锚定热点的创意，训练数据冻结的模型做不了这些。",
+        "title": "不用旗舰价也能接网络事实",
+        "description": "实时检索让时效性需求——天气海报、票房汇总、热点创意——在预算档也能基于实时搜索结果渲染。",
         "icon": "RiTimeLine"
-      },
-      {
-        "title": "信息图遵守物理规律",
-        "description": "增强的世界知识体系覆盖科技与人文多个垂类——雨林分层、地质剖面、流程示意图，结构正确是底线，好看只是顺便。",
-        "icon": "RiBarChartGroupedLine"
-      },
-      {
-        "title": "主体始终是它自己",
-        "description": "主体一致性与图文对齐较 Seedream 4.0 显著提升，官方评测 Elo 超越 Seedream 4.5——更聪明的档位，在 Oddbeam 上只要 40 积分。",
-        "icon": "RiUserSmileLine"
       }
     ]
   },
   "testimonials": {
     "id": "testimonials",
-    "title": "为「必须是对的」需求而生",
-    "description": "图片不仅要好看、还必须为真的团队。",
+    "title": "为盯积分表的团队而生",
+    "description": "要 Seedream 品质、也要轻量价格的跑量用户。",
     "items": [
       {
-        "name": "新闻编辑室设计师",
-        "role": "数字媒体",
-        "quote": "以前每张热点海报都要人工核一遍事实。内置检索之后，海报上就是当天的真实数字——我们的纠错率基本归零。",
+        "name": "社媒运营",
+        "role": "零售品牌",
+        "quote": "一天五条、天天不断——年付 4 积分一张，账终于算得过来。家族里只有 Lite 这个档位是为日常跑量定价的。",
         "image": {
           "src": "/imgs/avatars/1.png",
-          "alt": "新闻编辑室设计师"
+          "alt": "社媒运营"
         }
       },
       {
-        "name": "科普作者",
-        "role": "教育频道",
-        "quote": "示意图遵守物理规律、分层分层不乱——雨林分层、地质剖面，画面能「教对」而不是「教错」，这是一次成图模型从来做不到的。",
+        "name": "个人创作者",
+        "role": "自媒体频道",
+        "quote": "封面、讲解图、热点图——联网检索以前是旗舰价专属。现在我一个人的频道跑在最便宜的档上，事实照样核得住。",
         "image": {
           "src": "/imgs/avatars/2.png",
-          "alt": "科普作者"
+          "alt": "个人创作者"
         }
       },
       {
-        "name": "Campaign 策划",
-        "role": "营销代理",
-        "quote": "从堆关键词改成讲意图，迭代周期直接砍半。Unlimited 套餐免费生成，团队放开探方向，不用盯着积分表。",
+        "name": "创业公司创始人",
+        "role": "早期团队",
+        "quote": "全团队上 Unlimited，Lite 免费生成——不用审批、不用看表，人人放开画。零边际成本还有这个推理质量，这就是卖点。",
         "image": {
           "src": "/imgs/avatars/3.png",
-          "alt": "Campaign 策划"
+          "alt": "创业公司创始人"
         }
       }
     ]
   },
   "faq": {
     "id": "faq",
-    "title": "FAQ",
+    "title": "常见问题",
     "items": [
       {
-        "question": "Seedream 5.0 Lite 生成一张图要多少积分？",
-        "answer": "在 Oddbeam 上 Seedream 5.0 Lite 每张 40 积分（Starter 和 Pro 套餐同价），Unlimited 套餐免费生成，年付 Unlimited 降到 4 积分。Starter 套餐每月 2500 积分（$29.99），大约够生成 62 张。"
+        "question": "Seedream 5.0 Lite 一张图多少积分？",
+        "answer": "Starter 和 Pro 月付套餐下每张 40 积分——Seedream 5 家族最低价。Unlimited 套餐免费生成，年付套餐降到每张 4 积分。"
       },
       {
-        "question": "图像模型的「推理」到底是什么意思？",
-        "answer": "Seedream 5.0 Lite 在渲染前会规划多步视觉逻辑：推断散落零件如何组装成一个整体、推演棋局局面、构建元素之间互相自洽的构图。你给出目标，中间的步骤由模型自己想清楚。"
-      },
-      {
-        "question": "Seedream 5.0 Lite 能用时事和实时数据吗？",
-        "answer": "可以——实时联网检索是它的招牌能力，也是 Seedream 系列的第一次。天气海报、票房汇总、锚定热点的创意等时效性需求，都基于实时检索结果渲染，而不是冻结的训练数据。"
-      },
-      {
-        "question": "Seedream 5.0 Lite 适合做信息图和示意图吗？",
-        "answer": "适合。它的世界知识体系覆盖科技与人文多个垂类，信息可视化是核心强项——分层生态图、地质剖面、流程示意图的结构准确度足以支撑教育和讲解场景。"
+        "question": "有免费使用 Seedream 5.0 Lite 的方式吗？",
+        "answer": "有——Unlimited 套餐（$149.99/月）包含 Lite 免费生成，不按张计费；年付 Unlimited 同样免费。重度用户付一笔固定订阅费，比每张草稿都走积分划算。"
       },
       {
         "question": "「Lite」是不是意味着更弱？",
-        "answer": "Lite 是 Seedream 5.0 家族的推理主打档位，字节官方评测 Elo 超越 Seedream 4.5。它在理解力上没有缩水——家族旗舰档位是在同样的思考内核之上叠加了更高保真的渲染。"
+        "answer": "Lite 是 Seedream 5 家族的预算档：保留推理内核和联网检索，砍掉旗舰档的高保真渲染——所以它只卖 40 积分。对日常文生图跑量来说，这个取舍基本看不出来。"
       },
       {
-        "question": "Seedream 5.0 Lite 和 Seedream 4.0 怎么选？",
-        "answer": "要「想」选 5.0 Lite：时效海报、知识密集信息图、多步构图，每张 40 积分。要「量」选 Seedream 4.0：单次最多 9 张成套图、每张 30 积分、最高 4K。一个负责想，一个负责量产。"
+        "question": "什么时候该多花钱上 Seedream 5.5？",
+        "answer": "活儿是「编辑」而不是「跑量」时上 5.5：多轮改稿且未编辑区域逐像素锁定、最多 10 张参考图、原生透明底 PNG，25 积分起。纯文生图跑预算，40 积分的 Lite 就是对的档位。"
+      },
+      {
+        "question": "Seedream 5.0 Lite 能用时事和实时数据吗？",
+        "answer": "能——实时联网检索内置在 Lite 档。天气海报、票房汇总、热点创意等时效性需求，都基于实时搜索结果渲染，而不是冻结的训练数据。"
+      },
+      {
+        "question": "Starter 套餐够跑多少张 Lite？",
+        "answer": "Starter 每月 2500 积分（$29.99），按 40 积分一张大约够 62 张——一天两张左右。年付套餐同样的积分按 4 积分一张能跑超过 600 张。"
       }
     ]
   },
   "cta": {
     "id": "cta",
-    "title": "你给目标，它负责思考。",
-    "description": "事实来自今天的网络，逻辑落在每一帧——Seedream 5.0 Lite 每张 40 积分起，Unlimited 免费。",
+    "title": "Seedream 的品质，Lite 的价格。",
+    "description": "家族最便宜的档位——推理和联网事实都在，每张 40 积分，Unlimited 免费。",
     "buttons": [
       {
         "title": "用 Seedream 5.0 Lite 生成",

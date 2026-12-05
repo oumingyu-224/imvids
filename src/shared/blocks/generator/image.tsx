@@ -40,7 +40,9 @@ import type { PromptShowcaseConfig } from '@/shared/blocks/common/prompt-showcas
 import { useAppContext } from '@/shared/contexts/app';
 import {
   applyPlanDiscount,
+  calcSeedream55RawCredits,
   getBaseCredits,
+  SEEDREAM_5_5_MODEL_ID,
 } from '@/shared/lib/plan-credits';
 import { trackEvent } from '@/shared/lib/track-event';
 import { cn } from '@/shared/lib/utils';
@@ -460,12 +462,14 @@ export function ImageGenerator({
       Number.parseInt(outputCountStyle, 10) || 1
     );
     const raw =
-      baseCredits * getQualityMultiplier(qualityStyle) * quantityMultiplier;
+      model === SEEDREAM_5_5_MODEL_ID
+        ? calcSeedream55RawCredits(qualityStyle, referenceImageUrls.length)
+        : baseCredits * getQualityMultiplier(qualityStyle) * quantityMultiplier;
     const applied = applyPlanDiscount(model, currentProductId, raw);
     return applied === 'free'
       ? { costCredits: 0, creditsFree: true }
       : { costCredits: applied, creditsFree: false };
-  }, [model, currentProductId, qualityStyle, outputCountStyle, currentModelPricing]);
+  }, [model, currentProductId, qualityStyle, outputCountStyle, currentModelPricing, referenceImageUrls]);
   // 当前模型的差异参数配置（控件支持范围 + 提交字段名）
   const currentModelParams = useMemo(
     () => getModelsByMode(mediaMode).find((m) => m.id === model)?.params ?? null,

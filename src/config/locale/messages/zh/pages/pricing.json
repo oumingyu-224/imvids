@@ -1133,6 +1133,27 @@
           }
         },
         {
+          "name": "Seedream 5.5",
+          "category": "image",
+          "description": "1K、单张图片(25积分)。1.5K同为25积分，2K为45积分；每张参考图另加10积分。年付套餐分别为3/3/5积分，每张参考图另加1积分。Unlimited套餐免积分。",
+          "credits": {
+            "starter-monthly": 25,
+            "standard-monthly": 25,
+            "premium-monthly": "free",
+            "starter-yearly": {
+              "original": 25,
+              "value": 3
+            },
+            "standard-yearly": {
+              "original": 25,
+              "value": 3
+            },
+            "premium-yearly": "free",
+            "starter": 25,
+            "standard": 25
+          }
+        },
+        {
           "name": "Seedream 5.0 Lite",
           "category": "image",
           "description": "限时一折：40 → 4 积分。Seedream 最新轻量版，速度与质量兼顾。",

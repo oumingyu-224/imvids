@@ -1,0 +1,233 @@
+{
+  "metadata": {
+    "title": "Seedream 5.5 — 改十轮，底子不动 | Oddbeam",
+    "description": "在同一张图上反复改稿不跑偏——Seedream 5.5 逐像素锁定未编辑区域，原生输出透明底 PNG。25 积分起，Unlimited 套餐免积分。"
+  },
+  "generator": {
+    "title": "Seedream 5.5 图像生成器"
+  },
+  "hero": {
+    "id": "hero",
+    "title": "Seedream 5.5 图像生成器",
+    "description": "换外套，不动脸。Seedream 5.5 是字节跳动的迭代编辑模型：同一张图一轮一轮接着改，没提到的区域逐像素保持原样——不串色、不掉细节、不用从头重来。原生输出透明背景 PNG，海报上的密集小字也保持清晰。单张 25 积分起。",
+    "trust_items": [
+      "逐像素锁定多轮编辑",
+      "原生透明背景 PNG 输出",
+      "单次编辑最多 10 张参考图"
+    ],
+    "buttons": [
+      {
+        "title": "用 Seedream 5.5 生成",
+        "icon": "Zap",
+        "url": "/create",
+        "target": "_self",
+        "variant": "default"
+      }
+    ],
+    "show_avatars": false,
+    "show_award": false,
+    "background_image": {
+      "src": "",
+      "alt": "hero"
+    }
+  },
+  "usage": {
+    "block": "features-step",
+    "id": "usage",
+    "title": "只描述要改的，别复述整张图",
+    "description": "Seedream 5.5 认「保持什么」，不只是「改什么」——工作流如下：",
+    "image": {
+      "src": "/imgs/features/1.png",
+      "alt": "usage"
+    },
+    "image_position": "left",
+    "text_align": "center",
+    "items": [
+      {
+        "title": "只说变化量",
+        "description": "讲清哪里要变、哪里不能动：换包装、留姿势；调光线、保构图。编辑围绕变化量进行，而不是整帧重画。",
+        "image": {
+          "src": "/imgs/features/5.png",
+          "alt": "usage"
+        }
+      },
+      {
+        "title": "钉住参考图",
+        "description": "最多挂 10 张参考——产品图、角色设定、品牌素材——每一轮编辑都保持它们清晰可辨。每张参考图本轮另加 10 积分。",
+        "image": {
+          "src": "/imgs/features/6.png",
+          "alt": "usage"
+        }
+      },
+      {
+        "title": "一轮一轮接着改",
+        "description": "第二轮改标题字，第三轮调材质，第四轮修阴影。没改的区域保持原样，每一轮都从上一轮通过稿出发，而不是重新赌一张。",
+        "image": {
+          "src": "/imgs/features/7.png",
+          "alt": "usage"
+        }
+      },
+      {
+        "title": "按用途选尺寸档",
+        "description": "1K 和 1.5K 同为 25 积分一张——草稿和内部评审阶段便宜地跑。构图锁定后上 2K（45 积分）出交付稿。",
+        "image": {
+          "src": "/imgs/features/8.png",
+          "alt": "usage"
+        }
+      }
+    ]
+  },
+  "prompt-cards": {
+    "id": "prompt-cards",
+    "mode": "image",
+    "resolution": "2K",
+    "columns": 3,
+    "title": "复制一条提示词，现在就试",
+    "description": "五条可直接跑的提示词，示范 Seedream 5.5 想怎么被吩咐——什么要变、什么别动。点「尝试一下」直接进生成器，「复制提示词」进剪贴板。",
+    "items": [
+      {
+        "title": "产品图，只换背景",
+        "description": "经典的「变化量」写法：产品动不得，场景随便换。",
+        "prompt": "保持参考照片中的球鞋完全不变——走线、标志、鞋型都不要动。把背景换成哑光石质展台和柔和影棚光，加淡淡的投影。商业产品摄影风格。"
+      },
+      {
+        "title": "双参考图锁定人物一致",
+        "description": "脸钉在图 1，外套钉在图 2——并且明说哪张管哪个。",
+        "prompt": "图 1 提供女士的面部，图 2 提供西装外套。她的脸、雀斑和发型严格保持图 1 原样。把外套面料换成炭灰色羊毛。影棚背景，柔和主光。"
+      },
+      {
+        "title": "风格迁移，几何不动",
+        "description": "从一张图拿渲染风格，另一张图保结构。",
+        "prompt": "把图 2 的水彩风格套用到图 1 的城市照片上。图 1 的建筑几何、机位角度和构图保持不变——只换渲染风格。"
+      },
+      {
+        "title": "透明底设计资产",
+        "description": "干净 alpha 边缘的设计用 PNG，跳过抠图步骤。",
+        "prompt": "把这个产品放到完全透明的背景上，PNG 输出。保持标签文字和边缘反光准确，轮廓处 alpha 通道干净，不要出现光晕伪影。"
+      },
+      {
+        "title": "第二轮精修，2K 出稿",
+        "description": "接上一轮继续改，已通过稿的部分纹丝不动。",
+        "prompt": "在上一轮基础上精修：构图、人物和光照保持不变。只锐化标签字体和面料纹理，细节只加在产品区域。输出 2K。"
+      }
+    ]
+  },
+  "features": {
+    "id": "features",
+    "title": "「锁定式编辑」带来什么",
+    "description": "Seedream 5.5 在 Oddbeam 上的差异化能力：",
+    "items": [
+      {
+        "title": "改到第十轮，底子依然在",
+        "description": "多轮编辑让未提及的区域逐像素保持不变，并消除了旧编辑模型一轮轮累积的串色——通过稿定一次，之后只做增量修改。",
+        "icon": "RiLockLine"
+      },
+      {
+        "title": "透明背景原生出图，跳过抠图",
+        "description": "指定透明背景并用 PNG 输出，alpha 通道由模型直接生成——产品图、贴纸、设计素材直接进版面，不需要再跑一遍去背景。",
+        "icon": "RiShapeLine"
+      },
+      {
+        "title": "小字经得起放大看",
+        "description": "复杂字形和排得很密的小字保持清晰——规格标签、菜单板、信息图脚注——不再像多数图像模型那样糊成一团噪点。",
+        "icon": "RiFontSize2"
+      },
+      {
+        "title": "参考图整条链路不跑偏",
+        "description": "每轮可挂 1 到 10 张参考图——角色、产品、场景——整条迭代链里保持一致，不会每轮重新演绎一遍。",
+        "icon": "RiImageEditLine"
+      },
+      {
+        "title": "按档位老实计价",
+        "description": "1K 和 1.5K 同价 25 积分，2K 45 积分，每张参考图另加 10——分辨率按需付费，不是每张草稿都收一笔统一溢价。",
+        "icon": "RiCoinsLine"
+      }
+    ]
+  },
+  "testimonials": {
+    "id": "testimonials",
+    "title": "适合一轮轮改着交付的活",
+    "description": "图片要走修订周期、而不是一把梭的团队。",
+    "items": [
+      {
+        "name": "电商美术总监",
+        "role": "在线零售",
+        "quote": "以前客户一句意见就得整张重跑。现在一轮只换一个元素，通过稿纹丝不动——十条修改意见就是十轮 25 积分的增量修改，不再是十次推倒重来。",
+        "image": {
+          "src": "/imgs/avatars/1.png",
+          "alt": "电商美术总监"
+        }
+      },
+      {
+        "name": "品牌设计师",
+        "role": "设计工作室",
+        "quote": "原生透明 PNG 把抠图那一步干掉了。贴纸和包装打样带着干净的 alpha 边缘直接进版面，logo 组合每一轮都保持锐利。",
+        "image": {
+          "src": "/imgs/avatars/2.png",
+          "alt": "品牌设计师"
+        }
+      },
+      {
+        "name": "独立开发者",
+        "role": "应用工作室",
+        "quote": "我钉着参考图迭代一整套图标，保证每次导出都不跑偏。Unlimited 套餐下 Seedream 5.5 免积分，试方向零成本。",
+        "image": {
+          "src": "/imgs/avatars/3.png",
+          "alt": "独立开发者"
+        }
+      }
+    ]
+  },
+  "faq": {
+    "id": "faq",
+    "title": "常见问题",
+    "items": [
+      {
+        "question": "Seedream 5.5 一张图多少积分？",
+        "answer": "Oddbeam 上 Seedream 5.5 的 1K 和 1.5K 档同为 25 积分一张，2K 档 45 积分；每张参考图本轮另加 10 积分。Starter 套餐每月 2,500 积分（$29.99/月），按单图轮次算大约够 100 次。"
+      },
+      {
+        "question": "Seedream 5.5 在哪些套餐下免费？",
+        "answer": "Unlimited（月无限制）和年付 Unlimited 下都免积分使用。年付 Starter 和 Pro 档降到 3/3/5 积分（对应 1K/1.5K/2K 三档），每张参考图另加 1 积分。"
+      },
+      {
+        "question": "没提到的区域，下一轮会变吗？",
+        "answer": "不会——逐像素一致性就是 Seedream 5.5 编辑能力的核心。你没提动的区域跨轮保持原像素，早期编辑模型常见的整图串色被消除，未触碰区域的细节损失也明显降低。"
+      },
+      {
+        "question": "能输出透明背景的图吗？",
+        "answer": "能。背景选 transparent 并用 PNG 输出，alpha 通道由模型原生生成——2K 请求会返回带干净透明通道的 PNG。JPEG 不支持透明，要抠图就绪的素材必须用 PNG。"
+      },
+      {
+        "question": "一次编辑最多挂几张参考图？",
+        "answer": "Seedream 5.5 单次生成支持 1 到 10 张参考图。参考图单独计费——月付套餐每张 10 积分，年付套餐每张 1 积分。"
+      },
+      {
+        "question": "Seedream 5.5 和 Seedream 5.0 Lite 怎么选？",
+        "answer": "做迭代编辑选 5.5：跨轮改图、逐像素锁定、最多 10 张参考、透明底 PNG，25 积分起。做推理型文生图选 5.0 Lite：联网检索的事实海报和知识信息图，40 积分一张。一个负责改稿，一个负责调研。"
+      },
+      {
+        "question": "没让它改的区域，下一轮偏了怎么修？",
+        "answer": "把必须保持的区域直接写进提示词，例如「背景和她的发型严格保持不变」。一轮只改一件事，别把几个改动堆在同一条里——Seedream 5.5 会锁定未编辑区域，但把它们点名出来，锁才可靠，皮肤纹理这类细微区域尤其如此。"
+      },
+      {
+        "question": "跑了几轮之后参考图对不上了，怎么保持一致？",
+        "answer": "每一轮都重新挂上参考图，不要指望前面几轮记住它，并在提示词里点名：「人物保持与参考图完全一致」。参考图越少一致性越好——钉 1 到 3 张的效果远好于挂满 10 张。"
+      }
+    ]
+  },
+  "cta": {
+    "id": "cta",
+    "title": "改十轮，底子不动。",
+    "description": "逐像素锁定编辑、原生透明 PNG——Seedream 5.5 单张 25 积分起，Unlimited 套餐免积分。",
+    "buttons": [
+      {
+        "title": "用 Seedream 5.5 生成",
+        "url": "/create",
+        "target": "_self",
+        "icon": "Wand"
+      }
+    ],
+    "className": "landing-cta-band"
+  }
+}

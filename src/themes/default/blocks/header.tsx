@@ -338,7 +338,7 @@ export function Header({ header }: { header: HeaderType }) {
           </div>
 
           {isMobileMenuOpen ? (
-            <div className="landing-divider min-h-[calc(100svh-4rem)] border-t bg-[var(--landing-header-bg)] py-4 lg:hidden">
+            <div className="landing-divider min-h-[calc(100svh-4rem)] border-t bg-[var(--landing-header-bg)] px-4 py-4 lg:hidden">
               <Accordion type="single" collapsible className="space-y-1">
                 {navItems.map((item, idx) => (
                   <AccordionItem
@@ -416,7 +416,7 @@ export function Header({ header }: { header: HeaderType }) {
                 {header.show_sign ? (
                   <SignUser
                     userNav={header.user_nav}
-                    containerClassName="items-center gap-2 space-y-0"
+                    containerClassName="items-center gap-2 space-y-0 w-fit ml-auto"
                     signedInActionsClassName="order-3 flex w-full items-start justify-between gap-3"
                     signButtonSize="sm"
                     signInClassName="landing-input-surface ml-0 h-9 rounded-lg border px-4 text-sm font-medium"

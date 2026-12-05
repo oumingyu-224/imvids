@@ -10,29 +10,42 @@ import { Button } from '@/shared/components/ui/button';
 import { cn } from '@/shared/lib/utils';
 import { Section } from '@/shared/types/blocks/landing';
 
-// ai-santa-video 玩法页专属：usage 第二步的三个预设提示词做成可点击卡片，
-// 点击方式与首页案例区（showcases-flow）一致——Copy Prompt 复制、Try Now 带提示词进工作台
-type SantaPromptCard = {
+// 通用预设提示词卡片区：json 里写 prompt-cards 区块即渲染，不写不显示（renderer 现有 skip 机制）。
+// 区块字段：items[{title,description,prompt}]，以及可选参数：
+// - mode: 'video'（默认）| 'image' —— Try Now 进工作台的模式
+// - ratio / resolution / workTab —— 工作台预设参数（workTab: 'image' 直进图生图 tab）
+// - columns: 3（默认）| 4 —— 卡片栅格列数
+// - stackButtons: true 时按钮竖排（4 列窄卡用），默认横排
+// santa / christmas-card 两个页面组件是对本组件的薄壳，行为与原私有实现一致
+type PromptCardItem = {
   title?: string;
   description?: string;
   prompt?: string;
 };
 
-function buildGeneratorConfig(prompt: string) {
+function buildGeneratorConfig(prompt: string, section: Section) {
   return {
     prompt,
-    mode: 'video' as const,
+    mode: section.mode === 'image' ? ('image' as const) : ('video' as const),
     model: '',
-    ratio: '',
+    ratio: typeof section.ratio === 'string' ? section.ratio : '',
     duration: 5,
-    resolution: '1080p',
+    resolution: typeof section.resolution === 'string' ? section.resolution : '1080p',
     quality: 'standard',
     imageCount: 1,
     referenceImage: null,
+    ...(section.workTab === 'image' || section.workTab === 'text'
+      ? { workTab: section.workTab as 'image' | 'text' }
+      : {}),
   };
 }
 
-export function SantaPromptCards({
+const GRID_CLASS: Record<number, string> = {
+  3: 'md:grid-cols-3',
+  4: 'md:grid-cols-2 lg:grid-cols-4',
+};
+
+export function PromptCards({
   section,
   className,
 }: {
@@ -40,7 +53,9 @@ export function SantaPromptCards({
   className?: string;
 }) {
   const t = useTranslations('pages.showcases.ui');
-  const cards = (Array.isArray(section.items) ? section.items : []) as SantaPromptCard[];
+  const cards = (Array.isArray(section.items) ? section.items : []) as PromptCardItem[];
+  const columns = section.columns === 4 ? 4 : 3;
+  const stackButtons = section.stackButtons === true;
   const [copiedIndex, setCopiedIndex] = useState<number | null>(null);
 
   const copyPrompt = useCallback(async (prompt: string, index: number) => {
@@ -56,13 +71,16 @@ export function SantaPromptCards({
     }
   }, [t]);
 
-  const tryPrompt = useCallback((prompt: string) => {
-    window.dispatchEvent(
-      new CustomEvent('prompt-showcase:generate', {
-        detail: buildGeneratorConfig(prompt),
-      })
-    );
-  }, []);
+  const tryPrompt = useCallback(
+    (prompt: string) => {
+      window.dispatchEvent(
+        new CustomEvent('prompt-showcase:generate', {
+          detail: buildGeneratorConfig(prompt, section),
+        })
+      );
+    },
+    [section]
+  );
 
   if (cards.length === 0) {
     return null;
@@ -70,7 +88,7 @@ export function SantaPromptCards({
 
   return (
     <section
-      id={section.id || 'santa-prompt-cards'}
+      id={section.id || 'prompt-cards'}
       className={cn('py-12 md:py-16', section.className, className)}
     >
       <motion.div
@@ -90,7 +108,12 @@ export function SantaPromptCards({
         )}
       </motion.div>
 
-      <div className="container mx-auto grid gap-5 md:grid-cols-3">
+      <div
+        className={cn(
+          'container mx-auto grid gap-5',
+          GRID_CLASS[columns]
+        )}
+      >
         {cards.map((card, index) => (
           <motion.div
             key={card.title || index}
@@ -115,7 +138,12 @@ export function SantaPromptCards({
                 {card.prompt}
               </p>
             </div>
-            <div className="flex gap-2 px-6 pb-6">
+            <div
+              className={cn(
+                'px-6 pb-6',
+                stackButtons ? 'flex flex-col gap-2' : 'flex gap-2'
+              )}
+            >
               <Button
                 type="button"
                 variant="outline"

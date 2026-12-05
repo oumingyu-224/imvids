@@ -109,6 +109,7 @@ const MODEL_PAGE_SECTIONS = [
   'hero',
   'prompt-showcase',
   'usage',
+  'prompt-cards',
   'features',
   'testimonials',
   'pricing',
@@ -140,6 +141,7 @@ export const MODEL_PAGES: Array<{
   { slug: 'nano-banana-2', name: 'Nano Banana 2', category: 'image', series: 'nano-banana' },
   { slug: 'seedream-4-0', name: 'Seedream 4.0', category: 'image', series: 'seedream' },
   { slug: 'seedream-5-lite', name: 'Seedream 5.0 Lite', category: 'image', series: 'seedream' },
+  { slug: 'seedream-5-5', name: 'Seedream 5.5', category: 'image', series: 'seedream' },
   { slug: 'flux-kontext-max', name: 'Flux Kontext Max', category: 'image', series: 'flux' },
   { slug: 'grok-imagine-image', name: 'Grok Imagine Image', category: 'image', series: 'grok' },
 ];
@@ -179,6 +181,7 @@ export const seedream40ModelPageConfig = modelPageConfig('seedream-4-0', 'image'
 export const fluxKontextMaxModelPageConfig = modelPageConfig('flux-kontext-max', 'image', 'flux-kontext-max');
 export const nanoBanana2ModelPageConfig = modelPageConfig('nano-banana-2', 'image', 'nano-banana-2');
 export const seedream5LiteModelPageConfig = modelPageConfig('seedream-5-lite', 'image', 'seedream-5-lite');
+export const seedream55ModelPageConfig = modelPageConfig('seedream-5-5', 'image', 'seedream-5-5');
 export const grokImagineImageModelPageConfig = modelPageConfig('grok-imagine-image', 'image', 'grok-imagine-image');
 
 // —— 玩法页（08 规范：同一 renderer 同一 json 结构，共享组件零改动）——

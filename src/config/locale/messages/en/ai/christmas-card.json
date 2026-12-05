@@ -80,6 +80,13 @@
   },
   "christmas-card-prompt-cards": {
     "id": "christmas-card-prompt-cards",
+    "block": "prompt-cards",
+    "mode": "image",
+    "ratio": "1:1",
+    "resolution": "2K",
+    "workTab": "image",
+    "columns": 4,
+    "stackButtons": true,
     "title": "One Click to Try a Ready-Made Card",
     "description": "Four presets, one click each — Try It drops the prompt straight into the generator below, Copy Prompt puts it on your clipboard. Every preset keeps the face from your uploaded photo.",
     "items": [

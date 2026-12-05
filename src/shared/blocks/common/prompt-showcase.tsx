@@ -33,7 +33,7 @@ import './prompt-showcase.css';
 // 中键/Cmd+点击在新标签打开模型页
 const MODELS = [
   { name: 'Seedance', icon: BarChart3, href: '/seedance-2-5' },
-  { name: 'Seedream', icon: AudioLines, href: '/seedream-4-0' },
+  { name: 'Seedream', icon: AudioLines, href: '/seedream-5-5' },
   { name: 'Veo', icon: Sparkles, href: '/veo-3-1' },
   { name: 'Wan', icon: Aperture, href: '/wan-3-0' },
   { name: 'Grok', icon: CircleSlash, href: '/grok-imagine-image' },

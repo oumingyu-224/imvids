@@ -1101,6 +1101,27 @@
           }
         },
         {
+          "name": "Seedream 5.5",
+          "category": "image",
+          "description": "1K, single image (25 credits). 1.5K also 25 credits, 2K 45 credits; each reference image adds 10 credits. Yearly plans: 3/3/5 credits per size tier, each reference image adds 1 credit. Unlimited plan is free.",
+          "credits": {
+            "starter-monthly": 25,
+            "standard-monthly": 25,
+            "premium-monthly": "free",
+            "starter-yearly": {
+              "original": 25,
+              "value": 3
+            },
+            "standard-yearly": {
+              "original": 25,
+              "value": 3
+            },
+            "premium-yearly": "free",
+            "starter": 25,
+            "standard": 25
+          }
+        },
+        {
           "name": "Seedream 5.0 Lite",
           "category": "image",
           "description": "Flash sale: 40 → 4 credits. The latest lightweight Seedream balancing speed and quality.",

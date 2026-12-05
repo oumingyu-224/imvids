@@ -18,6 +18,7 @@ const pricingModels = (
 /** 工作台模型 id -> 价格 json 模型名 */
 const MODEL_NAME_MAP: Record<string, string> = {
   'gpt-images-2-5-flare': 'GPT Images 2.5 Flare',
+  'seedream-5-5': 'Seedream 5.5',
   'seedream-5-lite': 'Seedream 5.0 Lite',
   'seedream-4': 'Seedream 4.0',
   'nano-banana': 'Nano Banana',
@@ -161,6 +162,28 @@ export function applyPlanDiscount(
   const { free, multiplier } = getPlanDiscount(modelId, productId);
   if (free) return 'free';
   return Math.ceil(rawCredits * multiplier);
+}
+
+/** Seedream 5.5 专属计价：size 档位积分（1K/1.5K 同为基准 25，2K 为 45）+ 每张参考图另加 10；
+ *  之后走 applyPlanDiscount 通用折扣（premium-monthly / premium-yearly free，
+ *  年付一折自动得 3/3/5、参考图年付每张 +1），不做套餐特判。 */
+export const SEEDREAM_5_5_MODEL_ID = 'seedream-5-5';
+
+const SEEDREAM_5_5_SIZE_CREDITS: Record<string, number> = {
+  standard: 25,
+  hd: 25,
+  ultra: 45,
+};
+
+const SEEDREAM_5_5_REF_IMAGE_CREDITS = 10;
+
+export function calcSeedream55RawCredits(
+  qualityStyle: string,
+  refImageCount: number
+): number {
+  const sizeCredits = SEEDREAM_5_5_SIZE_CREDITS[qualityStyle] ?? 25;
+  const refCount = Math.max(0, Number(refImageCount) || 0);
+  return sizeCredits + refCount * SEEDREAM_5_5_REF_IMAGE_CREDITS;
 }
 
 /** 视频分辨率档位序（每升一档积分 ×2）；基准为各模型 resolutionOptions 的第一档 */

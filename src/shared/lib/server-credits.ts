@@ -7,8 +7,10 @@ import {
 } from '@/shared/blocks/generator/models';
 import {
   applyPlanDiscount,
+  calcSeedream55RawCredits,
   getBaseCredits,
   getResolutionMultiplier,
+  SEEDREAM_5_5_MODEL_ID,
 } from '@/shared/lib/plan-credits';
 
 /** api model（提交给上游的 model 值）-> 工作台模型 id */
@@ -53,7 +55,14 @@ export function calcImageCostCredits(
     Number.parseInt(String(options?.output_count ?? '1'), 10) || 1
   );
 
-  const raw = baseCredits * qualityMultiplier * quantityMultiplier;
+  // Seedream 5.5 专属：size 档位积分 + 每张参考图加 10，无数量倍率（单次一张）
+  const raw =
+    modelId === SEEDREAM_5_5_MODEL_ID
+      ? calcSeedream55RawCredits(
+          String(quality ?? 'standard'),
+          Array.isArray(options?.image_urls) ? options.image_urls.length : 0
+        )
+      : baseCredits * qualityMultiplier * quantityMultiplier;
   const applied = applyPlanDiscount(modelId, productId, raw);
   return applied === 'free' ? 0 : applied;
 }

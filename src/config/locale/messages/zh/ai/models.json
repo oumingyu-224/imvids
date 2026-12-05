@@ -22,6 +22,16 @@
         "文本和图片"
       ]
     },
+    "seedream-5-5": {
+      "badges": [
+        "新"
+      ],
+      "description": "字节跳动图像编辑旗舰：逐像素锁定的多轮编辑，最多 10 张参考图，支持透明底 PNG 输出",
+      "capabilities": [
+        "25+",
+        "文本和图片"
+      ]
+    },
     "seedream-5-lite": {
       "badges": [
         "新"

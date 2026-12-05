@@ -22,6 +22,16 @@
         "Text & image"
       ]
     },
+    "seedream-5-5": {
+      "badges": [
+        "New"
+      ],
+      "description": "ByteDance's flagship image editor: pixel-locked multi-turn edits, up to 10 reference images, transparent PNG output",
+      "capabilities": [
+        "25+",
+        "Text & image"
+      ]
+    },
     "seedream-5-lite": {
       "badges": [
         "New"

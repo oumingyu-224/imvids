@@ -39,11 +39,30 @@ export async function generateMetadata({
     title = staticPage.title || '';
     description = staticPage.description || '';
 
+    const previewImage = `${envConfigs.app_url}${envConfigs.app_preview_image}`;
+
     return {
       title,
       description,
       alternates: {
         canonical: canonicalUrl,
+      },
+      // 法律页输出自己的 og，不继承父 layout（父 layout 是首页默认值，
+      // 会导致 og:title/og:url 全变成首页的）
+      openGraph: {
+        type: 'website',
+        locale: locale,
+        url: canonicalUrl,
+        title,
+        description,
+        siteName: envConfigs.app_name,
+        images: [previewImage],
+      },
+      twitter: {
+        card: 'summary_large_image',
+        title,
+        description,
+        images: [previewImage],
       },
     };
   }

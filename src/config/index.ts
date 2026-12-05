@@ -59,6 +59,10 @@ export const envConfigs: ConfigMap = {
     ) || '',
   auth_secret: process.env.AUTH_SECRET ?? '', // openssl rand -base64 32
   version: packageJson.version,
+  // 法律页（terms-of-service / privacy-policy）统一生效日期，单源配置：
+  // 显示格式由 getPostDate 按 locale 处理（en: Dec 5, 2026 / zh: 2026/12/05）
+  legal_effective_date:
+    process.env.NEXT_PUBLIC_LEGAL_EFFECTIVE_DATE ?? '2026-12-05',
   locale_detect_enabled:
     process.env.NEXT_PUBLIC_LOCALE_DETECT_ENABLED ?? 'false',
 };

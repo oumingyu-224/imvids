@@ -338,7 +338,7 @@ export function Header({ header }: { header: HeaderType }) {
           </div>
 
           {isMobileMenuOpen ? (
-            <div className="landing-divider min-h-[calc(100svh-4rem)] border-t bg-[var(--landing-header-bg)] px-4 py-4 lg:hidden">
+            <div className="landing-divider min-h-[calc(100svh-4rem)] border-t bg-[var(--landing-header-bg)] py-4 lg:hidden">
               <Accordion type="single" collapsible className="space-y-1">
                 {navItems.map((item, idx) => (
                   <AccordionItem

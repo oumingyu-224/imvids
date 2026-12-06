@@ -6,14 +6,14 @@ import { Section } from '@/shared/types/blocks/landing';
 
 // ai-christmas-card 玩法页专属：页面底部相关页内链（排期要求 5 条：
 // /ai-image-generator、/seedream-5-lite、/nano-banana-2、/pricing、/ai-santa-video），
-// 放在 cta 之后，引导 SEO 权重流转；仅 christmas-card 页 showSections 引用，不影响其他页面
+// 放在 cta 之后，引导 SEO 权重流转；仅 ai-christmas-card 页 showSections 引用，不影响其他页面
 type RelatedLinkItem = {
   title?: string;
   description?: string;
   url?: string;
 };
 
-export function ChristmasCardRelatedLinks({
+export function AiChristmasCardRelatedLinks({
   section,
   className,
 }: {
@@ -28,7 +28,7 @@ export function ChristmasCardRelatedLinks({
 
   return (
     <section
-      id={section.id || 'christmas-card-related-links'}
+      id={section.id || 'ai-christmas-card-related-links'}
       className={cn('py-12 md:py-16', section.className, className)}
     >
       <div className="container mx-auto">

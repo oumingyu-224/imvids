@@ -79,8 +79,8 @@
       }
     ]
   },
-  "santa-prompt-cards": {
-    "id": "santa-prompt-cards",
+  "ai-santa-video-prompt-cards": {
+    "id": "ai-santa-video-prompt-cards",
     "block": "prompt-cards",
     "title": "一键试用现成提示词",
     "description": "就是第二步那三条提示词，现在点一下就行——「立即生成」把提示词直接带进下方工作台，「复制提示词」把它放进剪贴板。",
@@ -212,8 +212,8 @@
     ],
     "className": "landing-cta-band"
   },
-  "santa-related-links": {
-    "id": "santa-related-links",
+  "ai-santa-video-related-links": {
+    "id": "ai-santa-video-related-links",
     "title": "继续探索",
     "description": "了解驱动本页的模型，或在一处浏览站内全部视频模型。",
     "items": [

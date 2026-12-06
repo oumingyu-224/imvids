@@ -78,8 +78,8 @@
       }
     ]
   },
-  "christmas-card-prompt-cards": {
-    "id": "christmas-card-prompt-cards",
+  "ai-christmas-card-prompt-cards": {
+    "id": "ai-christmas-card-prompt-cards",
     "block": "prompt-cards",
     "mode": "image",
     "ratio": "1:1",
@@ -217,8 +217,8 @@
     ],
     "className": "landing-cta-band"
   },
-  "christmas-card-related-links": {
-    "id": "christmas-card-related-links",
+  "ai-christmas-card-related-links": {
+    "id": "ai-christmas-card-related-links",
     "title": "继续探索",
     "description": "本页背后的模型、它所在的工作台，以及今年同批上线的另一个圣诞页。",
     "items": [

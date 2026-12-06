@@ -78,8 +78,8 @@
       }
     ]
   },
-  "christmas-card-prompt-cards": {
-    "id": "christmas-card-prompt-cards",
+  "ai-christmas-card-prompt-cards": {
+    "id": "ai-christmas-card-prompt-cards",
     "block": "prompt-cards",
     "mode": "image",
     "ratio": "1:1",
@@ -217,8 +217,8 @@
     ],
     "className": "landing-cta-band"
   },
-  "christmas-card-related-links": {
-    "id": "christmas-card-related-links",
+  "ai-christmas-card-related-links": {
+    "id": "ai-christmas-card-related-links",
     "title": "Explore More",
     "description": "The model behind this page, the workbench it lives in, and the other Christmas page from this year's run.",
     "items": [

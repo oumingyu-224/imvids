@@ -2,14 +2,14 @@ import { getTranslations, setRequestLocale } from 'next-intl/server';
 
 import { envConfigs } from '@/config';
 import { buildPricingAggregateOffer } from '@/config/constants/pricing';
-import { santaVideoPageConfig } from '@/config/landing-pages';
+import { aiSantaVideoPageConfig } from '@/config/landing-pages';
 import { getMetadata } from '@/shared/lib/seo';
 import { JsonLd } from '@/shared/blocks/common/json-ld';
 
 import { LandingPageRenderer } from '../landing-page-renderer';
 
 export const generateMetadata = getMetadata({
-  metadataKey: 'ai.santa-video.metadata',
+  metadataKey: 'ai.ai-santa-video.metadata',
   canonicalUrl: '/ai-santa-video',
 });
 
@@ -26,7 +26,7 @@ export default async function AiSantaVideoPage({
   const { prompt: promptKey } = await searchParams;
   setRequestLocale(locale);
 
-  const t = await getTranslations({ locale, namespace: 'ai.santa-video' });
+  const t = await getTranslations({ locale, namespace: 'ai.ai-santa-video' });
   const faqItems = (t.raw('faq.items') || []) as Array<{
     question?: string;
     answer?: string;
@@ -65,7 +65,7 @@ export default async function AiSantaVideoPage({
       ) : null}
       <LandingPageRenderer
         locale={locale}
-        config={santaVideoPageConfig}
+        config={aiSantaVideoPageConfig}
         promptKey={promptKey}
       />
     </>

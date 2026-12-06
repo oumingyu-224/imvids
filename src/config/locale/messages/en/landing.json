@@ -10,6 +10,7 @@
       "ai-image-generator": "AI Image Generator",
       "ai-santa-video": "AI Santa Video",
       "ai-christmas-card": "AI Christmas Card",
+      "ai-photo-to-video": "AI Photo to Video",
       "pricing": "Pricing",
       "updates": "Updates",
       "blog": "Blog"
@@ -153,6 +154,12 @@
               "url": "/ai-christmas-card",
               "target": "_self",
               "description": "Turn your photos into print-ready Christmas cards"
+            },
+            {
+              "title": "AI Photo to Video",
+              "url": "/ai-photo-to-video",
+              "target": "_self",
+              "description": "Turn any photo into a shareable video clip"
             },
             {
               "title": "AI Video Generator",
@@ -639,6 +646,11 @@
             {
               "title": "AI Christmas Card",
               "url": "/ai-christmas-card",
+              "target": "_self"
+            },
+            {
+              "title": "AI Photo to Video",
+              "url": "/ai-photo-to-video",
               "target": "_self"
             }
           ]

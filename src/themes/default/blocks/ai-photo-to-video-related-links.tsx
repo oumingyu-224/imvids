@@ -4,15 +4,16 @@ import { ArrowRight } from 'lucide-react';
 import { cn } from '@/shared/lib/utils';
 import { Section } from '@/shared/types/blocks/landing';
 
-// ai-santa-video 玩法页专属：页面底部相关页内链（MiniMax H3 模型页 / AI Video Generator），
-// 放在 cta 之后，引导 SEO 权重流转；仅 santa 页 showSections 引用，不影响其他页面
+// ai-photo-to-video 玩法页专属：页面底部相关页内链（排期要求 5 条：
+// /minimax-h3、/ai-video-generator、/ai-santa-video、/seedance-2-5、/pricing），
+// 放在 cta 之后，引导 SEO 权重流转；仅 ai-photo-to-video 页 showSections 引用，不影响其他页面
 type RelatedLinkItem = {
   title?: string;
   description?: string;
   url?: string;
 };
 
-export function SantaRelatedLinks({
+export function AiPhotoToVideoRelatedLinks({
   section,
   className,
 }: {
@@ -27,7 +28,7 @@ export function SantaRelatedLinks({
 
   return (
     <section
-      id={section.id || 'santa-related-links'}
+      id={section.id || 'ai-photo-to-video-related-links'}
       className={cn('py-12 md:py-16', section.className, className)}
     >
       <div className="container mx-auto">

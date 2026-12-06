@@ -79,8 +79,8 @@
       }
     ]
   },
-  "santa-prompt-cards": {
-    "id": "santa-prompt-cards",
+  "ai-santa-video-prompt-cards": {
+    "id": "ai-santa-video-prompt-cards",
     "block": "prompt-cards",
     "title": "One Click to Try a Ready-Made Prompt",
     "description": "The same three prompts from step two, now one click each — Try Now drops the prompt straight into the generator below, Copy Prompt puts it on your clipboard.",
@@ -212,8 +212,8 @@
     ],
     "className": "landing-cta-band"
   },
-  "santa-related-links": {
-    "id": "santa-related-links",
+  "ai-santa-video-related-links": {
+    "id": "ai-santa-video-related-links",
     "title": "Explore More",
     "description": "Learn about the model behind this page, or browse every video model in one place.",
     "items": [

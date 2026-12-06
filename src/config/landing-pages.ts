@@ -187,14 +187,14 @@ export const grokImagineImageModelPageConfig = modelPageConfig('grok-imagine-ima
 // —— 玩法页（08 规范：同一 renderer 同一 json 结构，共享组件零改动）——
 // 不进 MODEL_PAGES 注册表、面包屑走 pages 分支（breadcrumb.pages 条目在 landing.json）；
 // 结构化数据由页面自己的 page.tsx 渲染，不依赖 renderer 的模型页分支
-export const santaVideoPageConfig: LandingPageConfig = {
-  namespace: 'ai.santa-video',
-  // 玩法页专属：usage 之后插入三个预设提示词卡片（santa-prompt-cards），其他模型页不受影响
+export const aiSantaVideoPageConfig: LandingPageConfig = {
+  namespace: 'ai.ai-santa-video',
+  // 玩法页专属：usage 之后插入三个预设提示词卡片（ai-santa-video-prompt-cards），其他模型页不受影响
   showSections: [
     ...MODEL_PAGE_SECTIONS.slice(0, MODEL_PAGE_SECTIONS.indexOf('usage') + 1),
-    'santa-prompt-cards',
+    'ai-santa-video-prompt-cards',
     ...MODEL_PAGE_SECTIONS.slice(MODEL_PAGE_SECTIONS.indexOf('usage') + 1),
-    'santa-related-links',
+    'ai-santa-video-related-links',
   ],
   lockedMode: true,
   defaultMode: 'video',
@@ -206,24 +206,24 @@ export const santaVideoPageConfig: LandingPageConfig = {
   defaultRatio: '9:16',
   defaultResolution: '768P',
   // 输入框初始提示词 = santa-prompt-cards 区块第一条（Spoken Greeting / 亲口祝福）原文
-  defaultPromptKey: 'santa-prompt-cards',
+  defaultPromptKey: 'ai-santa-video-prompt-cards',
   metadata: {
-    metadataKey: 'ai.santa-video.metadata',
+    metadataKey: 'ai.ai-santa-video.metadata',
     canonicalUrl: '/ai-santa-video',
   },
 };
 
 // 12-04 排期页（Agent必读/11 排期 12-04 节）：ai-christmas-card 玩法页，
-// 照 santaVideoPageConfig 同构——只加自有配置行，renderer 等公共组件零改动
-export const christmasCardPageConfig: LandingPageConfig = {
-  namespace: 'ai.christmas-card',
-  // 玩法页专属：usage 之后插入四张预设提示词卡片（christmas-card-prompt-cards），
-  // cta 之后插入 5 条内链（christmas-card-related-links），其他模型页不受影响
+// 照 aiSantaVideoPageConfig 同构——只加自有配置行，renderer 等公共组件零改动
+export const aiChristmasCardPageConfig: LandingPageConfig = {
+  namespace: 'ai.ai-christmas-card',
+  // 玩法页专属：usage 之后插入四张预设提示词卡片（ai-christmas-card-prompt-cards），
+  // cta 之后插入 5 条内链（ai-christmas-card-related-links），其他模型页不受影响
   showSections: [
     ...MODEL_PAGE_SECTIONS.slice(0, MODEL_PAGE_SECTIONS.indexOf('usage') + 1),
-    'christmas-card-prompt-cards',
+    'ai-christmas-card-prompt-cards',
     ...MODEL_PAGE_SECTIONS.slice(MODEL_PAGE_SECTIONS.indexOf('usage') + 1),
-    'christmas-card-related-links',
+    'ai-christmas-card-related-links',
   ],
   lockedMode: true,
   defaultMode: 'image',
@@ -232,10 +232,39 @@ export const christmasCardPageConfig: LandingPageConfig = {
   // 玩法页默认参数：与正文「1:1 社交、3:4 打印、16:9 横版」一致——1:1 在
   // 全量 RATIO_OPTIONS 档位内（nano-banana-2 无写死 ratioOptions，走通用档位）
   defaultRatio: '1:1',
-  // 输入框初始提示词 = christmas-card-prompt-cards 区块第一条（Family Photo Card / 全家福贺卡）原文
-  defaultPromptKey: 'christmas-card-prompt-cards',
+  // 输入框初始提示词 = ai-christmas-card-prompt-cards 区块第一条（Family Photo Card / 全家福贺卡）原文
+  defaultPromptKey: 'ai-christmas-card-prompt-cards',
   metadata: {
-    metadataKey: 'ai.christmas-card.metadata',
+    metadataKey: 'ai.ai-christmas-card.metadata',
     canonicalUrl: '/ai-christmas-card',
+  },
+};
+
+// 12-06 排期页（Agent必读/11 排期第十节：MAGI-2 卡接入时的替补）：ai-photo-to-video
+// 玩法页，照 aiSantaVideoPageConfig 同构——只加自有配置行，renderer 等公共组件零改动
+export const aiPhotoToVideoPageConfig: LandingPageConfig = {
+  namespace: 'ai.ai-photo-to-video',
+  // 玩法页专属：usage 之后插入四张预设提示词卡片（ai-photo-to-video-prompt-cards），
+  // cta 之后插入 5 条内链（ai-photo-to-video-related-links），其他模型页不受影响
+  showSections: [
+    ...MODEL_PAGE_SECTIONS.slice(0, MODEL_PAGE_SECTIONS.indexOf('usage') + 1),
+    'ai-photo-to-video-prompt-cards',
+    ...MODEL_PAGE_SECTIONS.slice(MODEL_PAGE_SECTIONS.indexOf('usage') + 1),
+    'ai-photo-to-video-related-links',
+  ],
+  lockedMode: true,
+  defaultMode: 'video',
+  workbenchGenerator: 'video',
+  defaultModel: 'minimax-h3',
+  // 玩法页默认参数：与正文「9:16 竖屏发短视频、16:9 横版」一致——9:16、768P 均在
+  // minimax-h3 的 ratioOptions/resolutionOptions 档位内，不会被自动校正覆盖
+  defaultTab: 'image-to-video',
+  defaultRatio: '9:16',
+  defaultResolution: '768P',
+  // 输入框初始提示词 = ai-photo-to-video-prompt-cards 区块第一条（Gentle Motion / 轻微自然运动）原文
+  defaultPromptKey: 'ai-photo-to-video-prompt-cards',
+  metadata: {
+    metadataKey: 'ai.ai-photo-to-video.metadata',
+    canonicalUrl: '/ai-photo-to-video',
   },
 };

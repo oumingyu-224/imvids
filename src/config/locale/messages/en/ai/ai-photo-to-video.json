@@ -1,0 +1,254 @@
+{
+  "metadata": {
+    "title": "AI Photo to Video Generator — Bring Any Photo to Life",
+    "description": "Turn any photo into a video with AI. Upload a picture, describe the motion, and export a shareable 9:16 or 16:9 clip, from 100 credits."
+  },
+  "generator": {
+    "title": "AI Photo to Video Generator",
+    "credits_note": "Standard price per second: 768P = 20 credits/sec, 2K = 30 credits/sec (a 5-second 768P clip runs 100 credits).",
+    "placeholder": "Upload a photo, then describe how it should move..."
+  },
+  "hero": {
+    "id": "hero",
+    "title": "AI Photo to Video Generator",
+    "description": "Upload one photo and tell it how to move — that is the whole workflow. This generator runs on MiniMax H3, so the motion is generated, not a filter: hair lifts, lights flicker, people speak with lip-synced audio straight from the model. Write the motion into the prompt (or click one of the four preset cards below), pick 9:16 for TikTok and Reels or 16:9 for the web, set the length anywhere from 4 to 15 seconds, and export a watermark-free clip. A standard 5-second 768P clip runs 100 credits, and the counter shows the exact cost before you generate.",
+    "trust_items": [
+      "Your photo, generated motion",
+      "Native audio with lip-synced speech",
+      "4–15 seconds, 9:16 and 16:9"
+    ],
+    "buttons": [
+      {
+        "title": "Animate My Photo",
+        "icon": "Zap",
+        "url": "/create",
+        "target": "_self",
+        "variant": "default"
+      }
+    ],
+    "show_avatars": false,
+    "show_award": false,
+    "background_image": {
+      "src": "",
+      "alt": "hero"
+    }
+  },
+  "usage": {
+    "block": "features-step",
+    "id": "usage",
+    "title": "From Still Photo to Moving Clip in Four Steps",
+    "description": "The whole flow runs on this page — no separate editor, no re-uploads:",
+    "image": {
+      "src": "/imgs/features/1.png",
+      "alt": "usage"
+    },
+    "image_position": "left",
+    "text_align": "center",
+    "items": [
+      {
+        "title": "Pick a Photo That Can Move",
+        "description": "One clear photo of one subject works best: a frontal face or a still scene, evenly lit, with the part you want to move fully visible. The three inputs that fail most often are group photos (every face moves at once and hands drift), shots where the subject is half-covered, and heavily filtered images — the model reads filter artifacts as part of the scene. For a talking clip, a single-person portrait with an unobstructed mouth is the requirement.",
+        "image": {
+          "src": "/imgs/features/5.png",
+          "alt": "usage"
+        }
+      },
+      {
+        "title": "Write the Motion Into the Prompt",
+        "description": "The prompt decides what moves and what stays still — name one motion, one camera behavior and the sound if you want audio. \"Hair moving gently in the wind, camera locked, soft street ambience\" outperforms a paragraph of adjectives every time. Or click one of the four preset cards below — Try It loads the full prompt straight into the generator, and you swap in your own details.",
+        "image": {
+          "src": "/imgs/features/6.png",
+          "alt": "usage"
+        }
+      },
+      {
+        "title": "Set the Format, Then Generate",
+        "description": "Pick the ratio for where the clip goes — 9:16 for TikTok, Reels and Shorts, 16:9 for web and landscape feeds — and set the length between 4 and 15 seconds. Start at 5 seconds: short clips hold their shape best, and a clean 5-second loop beats a torn 15-second run. If limbs or hands warp, the motion is too big — cut it to one small movement per clip. If the mouth is out of sync, shorten the quoted line.",
+        "image": {
+          "src": "/imgs/features/7.png",
+          "alt": "usage"
+        }
+      },
+      {
+        "title": "Download Without a Watermark",
+        "description": "The finished clip downloads as a watermark-free MP4, ready to post as-is or drop into an edit. Credits are charged per second at your chosen resolution — 20 per second in 768P, 30 per second in 2K — so a standard 5-second 768P clip runs 100 credits. You can switch to another video model in the dropdown without leaving the page if you want a different motion style.",
+        "image": {
+          "src": "/imgs/features/8.png",
+          "alt": "usage"
+        }
+      }
+    ]
+  },
+  "ai-photo-to-video-prompt-cards": {
+    "id": "ai-photo-to-video-prompt-cards",
+    "block": "prompt-cards",
+    "title": "One Click to Try a Ready-Made Motion",
+    "description": "Four presets covering the four things photos most often need — Try It drops the prompt straight into the generator below, Copy Prompt puts it on your clipboard.",
+    "columns": 4,
+    "stackButtons": true,
+    "items": [
+      {
+        "title": "Gentle Motion",
+        "description": "The safest preset and the one that almost never breaks: subtle, alive, camera locked.",
+        "prompt": "The scene stays exactly as photographed, with subtle natural motion: hair and fabric drifting gently in a light breeze, ambient light flickering softly, the subject breathing naturally. Camera locked, no zoom, realistic physics, quiet atmosphere."
+      },
+      {
+        "title": "Talking Portrait",
+        "description": "The person in the photo speaks your line with lip-synced native audio.",
+        "prompt": "The person in the photo turns slightly toward the camera and speaks one short line directly to the viewer, lips moving naturally in sync with the words: 'Hi — thanks for stopping by.' Fixed frontal framing, natural blinking and micro-expressions, soft even lighting, room-tone ambience."
+      },
+      {
+        "title": "Cinematic Push-In",
+        "description": "A slow camera push toward the subject — makes any still photo feel like film.",
+        "prompt": "The camera slowly and steadily pushes in toward the subject while the subject stays still, shallow depth of field increasing as the camera approaches, subtle parallax in the background, cinematic lighting, no cuts, smooth motion throughout."
+      },
+      {
+        "title": "Product Showcase",
+        "description": "A clean display motion for product photos — slow rotation, no background chaos.",
+        "prompt": "The product stays sharp and centered while the camera orbits it slowly through a quarter turn, studio lighting with soft reflections on the surface, the background stays clean and slightly defocused, smooth continuous motion, commercial look."
+      }
+    ]
+  },
+  "features": {
+    "id": "features",
+    "title": "What This Photo-to-Video Generator Actually Does",
+    "description": "Capability points, written from what the generator really supports:",
+    "items": [
+      {
+        "title": "The prompt decides the motion",
+        "description": "One motion, one camera behavior, one sound — written in plain words. The model generates the movement from your description instead of applying a canned effect, so the same photo can become a breeze clip, a spoken greeting or a product turn just by changing the prompt.",
+        "icon": "RiEditBoxLine"
+      },
+      {
+        "title": "Speech comes out of the model, not a dub",
+        "description": "MiniMax H3 generates audio in the same pass as the video. Put the line in quotes inside the prompt and the person in your photo speaks it with lip-sync — the audio you hear was generated with the motion, not layered on afterwards.",
+        "icon": "RiSoundModuleLine"
+      },
+      {
+        "title": "Real formats for real placements",
+        "description": "Seven aspect ratios from 21:9 cinematic to 9:16 vertical, two resolutions (768P and 2K), and any length from 4 to 15 seconds. What you pick in the generator is exactly what downloads — no cropping, no re-render.",
+        "icon": "RiAspectRatioLine"
+      },
+      {
+        "title": "Cost scales per second, shown upfront",
+        "description": "MiniMax H3 charges 20 credits per second in 768P and 30 per second in 2K — a standard 5-second 768P clip runs 100 credits. The credit counter in the generator shows the exact cost of your current settings before you hit Generate.",
+        "icon": "RiCoinsLine"
+      },
+      {
+        "title": "Model choice stays open",
+        "description": "The page opens on MiniMax H3 for its native audio and stable faces, but the dropdown lets you switch to Seedance 2.5 or other video models with the same prompt and photo — useful when you want multi-shot camera work instead of a single continuous clip.",
+        "icon": "RiExchangeLine"
+      }
+    ]
+  },
+  "testimonials": {
+    "id": "testimonials",
+    "title": "Who Is Turning Photos Into Videos Here",
+    "description": "From phone galleries to product catalogs.",
+    "items": [
+      {
+        "name": "Short-Form Creator",
+        "role": "TikTok, 40k followers",
+        "quote": "Old family photos with the Gentle Motion preset became my best-performing series — subtle movement, locked camera, 9:16 straight out of the generator. My grandfather's portrait photo got 300k views.",
+        "image": {
+          "src": "/imgs/avatars/1.png",
+          "alt": "Short-Form Creator"
+        }
+      },
+      {
+        "name": "Catalog Manager",
+        "role": "E-commerce, home goods",
+        "quote": "We had 200 static product photos. The Product Showcase preset turned them into slow-orbit clips for the storefront without a single reshoot — 5 seconds each, no watermark, consistent lighting across the set.",
+        "image": {
+          "src": "/imgs/avatars/2.png",
+          "alt": "Catalog Manager"
+        }
+      },
+      {
+        "name": "Portrait Photographer",
+        "role": "Studio owner",
+        "quote": "Clients get a still set and now a moving one — the push-in preset on my best frame is the clip that closes the sale. Faces stay true to the photo, which is the part no other tool got right.",
+        "image": {
+          "src": "/imgs/avatars/3.png",
+          "alt": "Portrait Photographer"
+        }
+      }
+    ]
+  },
+  "faq": {
+    "id": "faq",
+    "title": "FAQ",
+    "items": [
+      {
+        "question": "How much does it cost to turn a photo into a video?",
+        "answer": "On Oddbeam, MiniMax H3 charges per second: 20 credits per second in 768P and 30 per second in 2K, so a standard 5-second 768P clip costs 100 credits. The Starter plan at $29.99 per month includes 2,500 credits — enough for about 25 five-second 768P clips."
+      },
+      {
+        "question": "What photos work best?",
+        "answer": "One clear subject, evenly lit, fully in frame: a frontal portrait for talking clips, a still scene for ambient motion. Group photos, half-covered subjects and heavily filtered images are the three inputs that break most often — the model animates every face at once and reads filter artifacts as scene detail."
+      },
+      {
+        "question": "How long can the video be?",
+        "answer": "Any length from 4 to 15 seconds on MiniMax H3. Start at 5 seconds — short clips keep faces and hands stable, and you can always extend the shot in a second generation. 2K resolution and longer runs take more time to finish."
+      },
+      {
+        "question": "Can I post the video to TikTok and Instagram?",
+        "answer": "Yes. Export at 9:16 and the clip fits TikTok, Instagram Reels and YouTube Shorts without cropping; 16:9 covers web headers and landscape feeds. The download has no watermark, so it posts as-is."
+      },
+      {
+        "question": "Can I use the generated video commercially?",
+        "answer": "The clip downloads as a watermark-free file you can use in personal and business content — product pages, social campaigns, client work. For anything beyond standard marketing use, check Oddbeam's terms of service, and do not animate photos of real people who have not agreed to appear."
+      },
+      {
+        "question": "How do I make the motion look natural?",
+        "answer": "Write one small motion per clip and keep the camera locked — 'hair drifting in a light breeze' holds up where 'dancing energetically' tears apart. If the result warps, cut the motion in half; if a spoken line falls out of sync, shorten the quoted sentence to one short phrase."
+      }
+    ]
+  },
+  "cta": {
+    "id": "cta",
+    "title": "One Photo, One Clip.",
+    "description": "Upload a photo, describe the motion, and export a watermark-free video — 5-second 768P clips from 100 credits.",
+    "buttons": [
+      {
+        "title": "Animate My Photo",
+        "url": "/create",
+        "target": "_self",
+        "icon": "Wand"
+      }
+    ],
+    "className": "landing-cta-band"
+  },
+  "ai-photo-to-video-related-links": {
+    "id": "ai-photo-to-video-related-links",
+    "title": "Explore More",
+    "description": "The model behind this page, the workbench it lives in, and the other photo-driven pages from this run.",
+    "items": [
+      {
+        "title": "MiniMax H3",
+        "description": "Native-audio video generation with text, first/last frames and multimodal references up to 2K — the model powering this page.",
+        "url": "/minimax-h3"
+      },
+      {
+        "title": "AI Video Generator",
+        "description": "One workbench for every video model on Oddbeam — compare, switch and generate in a single place.",
+        "url": "/ai-video-generator"
+      },
+      {
+        "title": "AI Santa Video",
+        "description": "Turn a portrait into a talking or dancing Santa clip on the same MiniMax H3 engine.",
+        "url": "/ai-santa-video"
+      },
+      {
+        "title": "Seedance 2.5",
+        "description": "Multi-shot camera work and 30-second runs at up to 1080p — the switch-to model for longer edits.",
+        "url": "/seedance-2-5"
+      },
+      {
+        "title": "Pricing",
+        "description": "Starter, Pro and Unlimited plans — credits, rates and what each tier unlocks for video generation.",
+        "url": "/pricing"
+      }
+    ]
+  }
+}

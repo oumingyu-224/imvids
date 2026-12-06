@@ -2,14 +2,14 @@ import { getTranslations, setRequestLocale } from 'next-intl/server';
 
 import { envConfigs } from '@/config';
 import { buildPricingAggregateOffer } from '@/config/constants/pricing';
-import { christmasCardPageConfig } from '@/config/landing-pages';
+import { aiChristmasCardPageConfig } from '@/config/landing-pages';
 import { getMetadata } from '@/shared/lib/seo';
 import { JsonLd } from '@/shared/blocks/common/json-ld';
 
 import { LandingPageRenderer } from '../landing-page-renderer';
 
 export const generateMetadata = getMetadata({
-  metadataKey: 'ai.christmas-card.metadata',
+  metadataKey: 'ai.ai-christmas-card.metadata',
   canonicalUrl: '/ai-christmas-card',
 });
 
@@ -26,7 +26,7 @@ export default async function AiChristmasCardPage({
   const { prompt: promptKey } = await searchParams;
   setRequestLocale(locale);
 
-  const t = await getTranslations({ locale, namespace: 'ai.christmas-card' });
+  const t = await getTranslations({ locale, namespace: 'ai.ai-christmas-card' });
   const faqItems = (t.raw('faq.items') || []) as Array<{
     question?: string;
     answer?: string;
@@ -67,7 +67,7 @@ export default async function AiChristmasCardPage({
       ) : null}
       <LandingPageRenderer
         locale={locale}
-        config={christmasCardPageConfig}
+        config={aiChristmasCardPageConfig}
         promptKey={promptKey}
       />
     </>

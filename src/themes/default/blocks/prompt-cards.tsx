@@ -16,7 +16,7 @@ import { Section } from '@/shared/types/blocks/landing';
 // - ratio / resolution / workTab —— 工作台预设参数（workTab: 'image' 直进图生图 tab）
 // - columns: 3（默认）| 4 —— 卡片栅格列数
 // - stackButtons: true 时按钮竖排（4 列窄卡用），默认横排
-// santa / christmas-card 两个页面组件是对本组件的薄壳，行为与原私有实现一致
+// ai-santa-video / ai-christmas-card 两个页面的薄壳组件已删，本组件为唯一实现，行为与原私有实现一致
 type PromptCardItem = {
   title?: string;
   description?: string;

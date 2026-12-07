@@ -14,7 +14,7 @@ export const generateMetadata = getMetadata({
   canonicalUrl: '/models',
 });
 
-/** 工作台模型 id → 模型详情页 slug（仅已建页的 13 个模型） */
+/** 工作台模型 id → 模型详情页 slug（仅已建页的 14 个模型） */
 const MODEL_ID_TO_SLUG: Record<string, string> = {
   'seedance-2-5': 'seedance-2-5',
   'seedance-2-0': 'seedance-2-0',
@@ -22,6 +22,7 @@ const MODEL_ID_TO_SLUG: Record<string, string> = {
   'veo-3-1-premium': 'veo-3-1',
   'kling-2-5': 'kling-2-5',
   'wan-3-0': 'wan-3-0',
+  'gemini-omni': 'gemini-omni',
   'gpt-images-2-5-flare': 'gpt-images-2-5',
   'nano-banana-pro': 'nano-banana-pro',
   'nano-banana-2': 'nano-banana-2',

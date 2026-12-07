@@ -73,3 +73,6 @@ chatgptimage2-diff-files/
 
 # WorkBuddy workspace data
 .workbuddy/
+
+# codebuddy hooks (local only, do not commit)
+.codebuddy/

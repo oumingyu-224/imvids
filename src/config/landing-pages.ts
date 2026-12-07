@@ -135,6 +135,7 @@ export const MODEL_PAGES: Array<{
   { slug: 'veo-3-1', name: 'Veo 3.1', category: 'video', series: 'veo' },
   { slug: 'kling-2-5', name: 'Kling 2.5', category: 'video', series: 'kling' },
   { slug: 'wan-3-0', name: 'Wan 3.0', category: 'video', series: 'wan' },
+  { slug: 'gemini-omni', name: 'Gemini Omni', category: 'video', series: 'gemini-omni' },
   // —— 图片模型 ——
   { slug: 'gpt-images-2-5', name: 'GPT Images 2.5', category: 'image', series: 'gpt-images' },
   { slug: 'nano-banana-pro', name: 'Nano Banana Pro', category: 'image', series: 'nano-banana' },
@@ -173,6 +174,7 @@ export const minimaxH3ModelPageConfig = modelPageConfig('minimax-h3', 'video', '
 export const veo31ModelPageConfig = modelPageConfig('veo-3-1', 'video', 'veo-3-1-premium');
 export const kling25ModelPageConfig = modelPageConfig('kling-2-5', 'video', 'kling-2-5');
 export const wan30ModelPageConfig = modelPageConfig('wan-3-0', 'video', 'wan-3-0');
+export const geminiOmniModelPageConfig = modelPageConfig('gemini-omni', 'video', 'gemini-omni');
 
 // —— 图片模型页 ——
 export const gptImages25ModelPageConfig = modelPageConfig('gpt-images-2-5', 'image', 'gpt-images-2-5-flare');

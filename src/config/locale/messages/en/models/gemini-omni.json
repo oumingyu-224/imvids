@@ -1,0 +1,189 @@
+{
+  "metadata": {
+    "title": "Gemini Omni — Series-Consistent AI Video | Oddbeam",
+    "description": "Generate Gemini Omni videos with reusable Character and Audio IDs — keep the same cast across episodes, edit clips by instruction, 4-10s up to 4K."
+  },
+  "generator": {
+    "title": "Gemini Omni Video Generator"
+  },
+  "hero": {
+    "id": "hero",
+    "title": "Gemini Omni Video Generator",
+    "description": "One cast, every episode. Gemini Omni is the multimodal video model built for series work: register a Character ID and an Audio ID once, then reuse them in every following clip so faces, outfits, and voices stay consistent — and when footage already exists, edit it by describing the change. 4 to 10 seconds per clip, up to 4K, from 55 credits.",
+    "trust_items": [
+      "Text, image, video, audio & character refs",
+      "Reusable Character ID & Audio ID",
+      "4-10s · up to 4K · from 55 credits"
+    ],
+    "buttons": [
+      {
+        "title": "Generate with Gemini Omni",
+        "icon": "Zap",
+        "url": "/create",
+        "target": "_self",
+        "variant": "default"
+      }
+    ],
+    "show_avatars": false,
+    "show_award": false,
+    "background_image": {
+      "src": "",
+      "alt": "hero"
+    }
+  },
+  "usage": {
+    "block": "features-step",
+    "id": "usage",
+    "title": "From Cast Register to Next Episode",
+    "description": "The recurring-character workflow on Gemini Omni:",
+    "image": {
+      "src": "/imgs/features/1.png",
+      "alt": "usage"
+    },
+    "image_position": "left",
+    "text_align": "center",
+    "items": [
+      {
+        "title": "Register the Cast Once",
+        "description": "Create a Character ID from a portrait — add a body image and the outfit stays consistent too. Register an Audio ID for the voice. Creation is free for paid users.",
+        "image": {
+          "src": "/imgs/features/5.png",
+          "alt": "usage"
+        }
+      },
+      {
+        "title": "Reuse Them Every Run",
+        "description": "Pass up to 3 character IDs and 3 audio IDs alongside the prompt. Each new clip keeps the same face and voice without re-describing them — that is the whole point of the register.",
+        "image": {
+          "src": "/imgs/features/6.png",
+          "alt": "usage"
+        }
+      },
+      {
+        "title": "Mix in Evidence",
+        "description": "Add up to 7 reference images, or one source clip whose motion and camera language get carried over. Prompts run up to 20,000 characters, so direction, scene, and consistency rules live in one brief.",
+        "image": {
+          "src": "/imgs/features/7.png",
+          "alt": "usage"
+        }
+      },
+      {
+        "title": "Render or Re-edit",
+        "description": "Output 4, 6, 8 or 10 seconds at 720p (default), 1080p or 4K in 16:9 or 9:16. Already have footage? Upload it and describe the edit — environment, object, action, or style — one change at a time.",
+        "image": {
+          "src": "/imgs/features/8.png",
+          "alt": "usage"
+        }
+      }
+    ]
+  },
+  "features": {
+    "id": "features",
+    "title": "Why Series Work Goes to Gemini Omni",
+    "description": "The capabilities that keep a recurring cast looking and sounding like itself:",
+    "items": [
+      {
+        "title": "The cast stays the cast",
+        "description": "Character IDs and Audio IDs are reusable references, not one-shot attachments — register a face and voice once, and clip ten keeps them without re-prompting identity details every run.",
+        "icon": "RiTeamLine"
+      },
+      {
+        "title": "Footage edited by instruction",
+        "description": "Upload an existing clip and describe what should change: the environment, an object, the action, the camera angle, or the style. The scene stays coherent while the described edit lands — a redo loop, not a reshoot.",
+        "icon": "RiScissorsCutLine"
+      },
+      {
+        "title": "720p to 4K, your pick per episode",
+        "description": "Four durations (4/6/8/10s) and three resolution tiers — 720p as the default, 1080p and 4K when the deliverable needs it — in both 16:9 and 9:16, so one series feeds long-form and vertical feeds alike.",
+        "icon": "Ri4KLine"
+      },
+      {
+        "title": "One context, every input",
+        "description": "Text, images, video, audio, and character references enter a single creative context the model reasons over at once — which is what makes 'same character, new scene, match this take's energy' one instruction instead of three tools.",
+        "icon": "RiAppsLine"
+      }
+    ]
+  },
+  "testimonials": {
+    "id": "testimonials",
+    "title": "For Shows That Keep Coming Back",
+    "description": "Teams whose output is judged by whether episode twelve looks like episode one.",
+    "items": [
+      {
+        "name": "Animated Series Showrunner",
+        "role": "Indie Studio",
+        "quote": "We registered the two leads once and have run eleven episodes off those IDs. The recast notes I used to write — 'hairline slightly off, voice tone drifted' — stopped appearing around episode four.",
+        "image": {
+          "src": "/imgs/avatars/1.png",
+          "alt": "Animated Series Showrunner"
+        }
+      },
+      {
+        "name": "Brand Social Lead",
+        "role": "Consumer Brand",
+        "quote": "Our mascot renders in 9:16 for Reels and the same character file renders 16:9 for the site. One register, both placements, and the face never quietly changes between campaigns.",
+        "image": {
+          "src": "/imgs/avatars/2.png",
+          "alt": "Brand Social Lead"
+        }
+      },
+      {
+        "name": "Localization Producer",
+        "role": "Content Agency",
+        "quote": "Editing existing footage by instruction is the sleeper feature — we swap a background or retime an action on client clips at 55 credits a pass instead of booking the shoot again.",
+        "image": {
+          "src": "/imgs/avatars/3.png",
+          "alt": "Localization Producer"
+        }
+      }
+    ]
+  },
+  "faq": {
+    "id": "faq",
+    "title": "FAQ",
+    "items": [
+      {
+        "question": "How much does Gemini Omni cost per video?",
+        "answer": "On Oddbeam, Gemini Omni costs 55/75/90/110 credits for 4/6/8/10-second clips at 720p or 1080p, and 125/145/165/180 at 4K. Pro plan subscribers pay 44 per run at the 55-credit tier, Unlimited monthly 27, and yearly Unlimited 22. The Starter plan's 2,500 monthly credits cover about 45 standard clips."
+      },
+      {
+        "question": "What is Gemini Omni?",
+        "answer": "Gemini Omni is a multimodal video generation model: text, images, video clips, audio, and character references enter one creative context, and it reasons over all of them in a single generation. Its signature system is reusable Character IDs and Audio IDs — registered once, reused across every following clip."
+      },
+      {
+        "question": "What is the difference between Gemini Omni and Gemini Omni Flash 1.1?",
+        "answer": "Both start at 55 credits on Oddbeam. Flash 1.1 is the lighter, faster variant: it adds a 360p tier for cheap runs and first/last-frame control. Gemini Omni is the full model: it goes to 4K, carries the reusable Character and Audio ID system for series consistency, and handles instruction-based editing of existing footage."
+      },
+      {
+        "question": "How many references can Gemini Omni take at once?",
+        "answer": "References share a 7-slot budget: each image counts 1, the single source video counts 2, and each character ID counts 1. That means up to 7 images, or 1 video plus 5 more slots, plus up to 3 audio IDs on top. Unused slots are simply left empty."
+      },
+      {
+        "question": "Can Gemini Omni edit my existing footage?",
+        "answer": "Yes. Upload a clip (up to 10 seconds of usable range), describe the change — environment, object, action, camera angle, or style — and the model re-renders it with the scene kept coherent. Refine one change at a time instead of rewriting the whole prompt after each result."
+      },
+      {
+        "question": "What resolutions and durations does Gemini Omni output?",
+        "answer": "720p is the default, with 1080p and 4K available; aspect ratios are 16:9 and 9:16. Durations are 4, 6, 8, or 10 seconds per clip — when a source video is supplied, the model picks the duration based on the input."
+      },
+      {
+        "question": "Will the same character look identical across clips?",
+        "answer": "That is the core of the Character ID system: register the character once from a portrait (add a body image to lock the outfit), and every clip that references the ID keeps the same face and clothing. Pair it with an Audio ID and the voice matches too. Both are free to create for paid users."
+      }
+    ]
+  },
+  "cta": {
+    "id": "cta",
+    "title": "Same Cast. Same Voice. Every Episode.",
+    "description": "Register your character and audio IDs once, then keep the series going — 4-10s clips at up to 4K, from 55 credits on Gemini Omni.",
+    "buttons": [
+      {
+        "title": "Generate with Gemini Omni",
+        "url": "/create",
+        "target": "_self",
+        "icon": "Wand"
+      }
+    ],
+    "className": "landing-cta-band"
+  }
+}

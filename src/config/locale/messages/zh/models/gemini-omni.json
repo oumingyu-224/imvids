@@ -1,0 +1,189 @@
+{
+  "metadata": {
+    "title": "Gemini Omni — 角色登记一次 · 系列向 AI 视频 | Oddbeam",
+    "description": "在 Oddbeam 上用 Gemini Omni 生成视频：Character ID 与 Audio ID 登记一次、每集复用，口令式编辑已有片段。4-10 秒，最高 4K，55 积分起。"
+  },
+  "generator": {
+    "title": "Gemini Omni 视频生成器"
+  },
+  "hero": {
+    "id": "hero",
+    "title": "Gemini Omni 视频生成器",
+    "description": "同一批角色，连拍下一集。Gemini Omni 是为系列内容设计的多模态视频模型：Character ID 和 Audio ID 只登记一次，之后每条新片段都复用同一套档案——脸、服装、声音不漂移。已有片段也不用重拍，把要改的地方说出来就行。每条 4 到 10 秒，最高 4K，55 积分起。",
+    "trust_items": [
+      "文、图、视频、音频、角色全参考",
+      "Character ID / Audio ID 可复用",
+      "4-10s · 最高 4K · 55 积分起"
+    ],
+    "buttons": [
+      {
+        "title": "用 Gemini Omni 生成",
+        "icon": "Zap",
+        "url": "/create",
+        "target": "_self",
+        "variant": "default"
+      }
+    ],
+    "show_avatars": false,
+    "show_award": false,
+    "background_image": {
+      "src": "",
+      "alt": "hero"
+    }
+  },
+  "usage": {
+    "block": "features-step",
+    "id": "usage",
+    "title": "从角色档案到下一集",
+    "description": "Gemini Omni 的连更工作流：",
+    "image": {
+      "src": "/imgs/features/1.png",
+      "alt": "usage"
+    },
+    "image_position": "left",
+    "text_align": "center",
+    "items": [
+      {
+        "title": "登记一次角色档案",
+        "description": "用一张人像创建 Character ID——再补一张全身照，服装也一起锁住。声音建 Audio ID。付费用户创建均免费。",
+        "image": {
+          "src": "/imgs/features/5.png",
+          "alt": "usage"
+        }
+      },
+      {
+        "title": "之后每条都复用",
+        "description": "生成时带上最多 3 个角色 ID 和 3 个音频 ID。新片段自动沿用同一张脸和同一个声音，不用每条重新描述长相——这就是档案存在的意义。",
+        "image": {
+          "src": "/imgs/features/6.png",
+          "alt": "usage"
+        }
+      },
+      {
+        "title": "混入参考素材",
+        "description": "最多加 7 张参考图，或 1 段源视频——它的动作和镜头语言会被沿用。提示词上限 20,000 字符，导演意图、场景、一致性要求写进同一段brief。",
+        "image": {
+          "src": "/imgs/features/7.png",
+          "alt": "usage"
+        }
+      },
+      {
+        "title": "出片或改片",
+        "description": "输出 4、6、8、10 秒，720P（默认）、1080P 或 4K，16:9 或 9:16。素材已经有了？传上去说要改什么——换环境、换物体、改动作、换风格，一次改一处。",
+        "image": {
+          "src": "/imgs/features/8.png",
+          "alt": "usage"
+        }
+      }
+    ]
+  },
+  "features": {
+    "id": "features",
+    "title": "系列内容为什么交给 Gemini Omni",
+    "description": "让常驻角色每集都像它自己的几项能力：",
+    "items": [
+      {
+        "title": "角色档案不漂移",
+        "description": "Character ID 和 Audio ID 是可复用参考，不是一次性附件——脸和声音登记一次，第十条片段照样沿用，不用每条提示词里重写一遍长相细节。",
+        "icon": "RiTeamLine"
+      },
+      {
+        "title": "片段用口令改",
+        "description": "传已有片段，说要改哪里：环境、物体、动作、机位、风格。模型在保持场景连贯的前提下落地这次修改——是改稿循环，不是重新拍摄。",
+        "icon": "RiScissorsCutLine"
+      },
+      {
+        "title": "720P 到 4K，每集自选",
+        "description": "四种时长（4/6/8/10 秒）加三档分辨率——默认 720P，交付需要时上 1080P 和 4K——横竖屏 16:9 与 9:16 都有，一条系列同时供长视频和竖屏信息流。",
+        "icon": "Ri4KLine"
+      },
+      {
+        "title": "所有输入一个上下文",
+        "description": "文本、图片、视频、音频、角色参考进同一个创作上下文，模型一起推理——「同一个角色、新场景、参考这条的氛围」才成为一句指令，而不是三个工具接力。",
+        "icon": "RiAppsLine"
+      }
+    ]
+  },
+  "testimonials": {
+    "id": "testimonials",
+    "title": "给要连着更的节目",
+    "description": "产出按「第十二集像不像第一集」验收的团队。",
+    "items": [
+      {
+        "name": "动画系列主创",
+        "role": "独立工作室",
+        "quote": "两位主角登记了一次，之后十一集全靠这套 ID 跑。以前每集都要写的重铸备注——「发型差一点、声线飘了」——第四集之后就没再出现过。",
+        "image": {
+          "src": "/imgs/avatars/1.png",
+          "alt": "动画系列主创"
+        }
+      },
+      {
+        "name": "品牌社媒负责人",
+        "role": "消费品牌",
+        "quote": "吉祥物在 Reels 出 9:16，官网素材出 16:9，用的是同一份角色档案。一次登记两个投放位，campaign 之间脸不会悄悄走样。",
+        "image": {
+          "src": "/imgs/avatars/2.png",
+          "alt": "品牌社媒负责人"
+        }
+      },
+      {
+        "name": "本地化制片",
+        "role": "内容代理",
+        "quote": "口令式改片是被低估的那条——客户素材换背景、调动作，55 积分一遍过，不用再约一次拍摄。",
+        "image": {
+          "src": "/imgs/avatars/3.png",
+          "alt": "本地化制片"
+        }
+      }
+    ]
+  },
+  "faq": {
+    "id": "faq",
+    "title": "FAQ",
+    "items": [
+      {
+        "question": "Gemini Omni 生成一条视频要多少积分？",
+        "answer": "Oddbeam 上 Gemini Omni 的 720P/1080P 档，4/6/8/10 秒分别是 55/75/90/110 积分，4K 档是 125/145/165/180。Pro 套餐在 55 积分档每条实付 44，Unlimited 月付 27，年付 Unlimited 降到 22。Starter 套餐每月 2500 积分（$29.99），标准档大约够 45 条。"
+      },
+      {
+        "question": "Gemini Omni 是什么？",
+        "answer": "Gemini Omni 是一个多模态视频生成模型：文本、图片、视频、音频、角色参考进同一个创作上下文，一次生成里对所有输入一起推理。它的招牌是可复用的 Character ID 和 Audio ID 系统——登记一次，之后每条片段都复用。"
+      },
+      {
+        "question": "Gemini Omni 和 Gemini Omni Flash 1.1 有什么区别？",
+        "answer": "两者在 Oddbeam 都从 55 积分起。Flash 1.1 是轻快版：多了 360P 低价档和首尾帧控制。Gemini Omni 是完整版：能上 4K，带可复用的 Character/Audio ID 系统做系列一致性，还支持对已有片段的口令式编辑。"
+      },
+      {
+        "question": "Gemini Omni 一次能吃几个参考？",
+        "answer": "参考共享 7 个槽位：每张图占 1，唯一的源视频占 2，每个角色 ID 占 1——最多 7 张图，或 1 段视频加 5 个槽位；音频 ID 另计，最多 3 个。用不满的槽位空着就行。"
+      },
+      {
+        "question": "Gemini Omni 能改我已有的视频吗？",
+        "answer": "能。上传片段（有效区间最长 10 秒），描述要改的内容——环境、物体、动作、机位或风格——模型在保持场景连贯的前提下重渲染。每轮只改一处，比每次生成后重写整段提示词效果好。"
+      },
+      {
+        "question": "Gemini Omni 输出什么分辨率和时长？",
+        "answer": "默认 720P，可选 1080P 和 4K；画幅 16:9 与 9:16。时长 4、6、8、10 秒——传了源视频时，时长由模型根据输入决定。"
+      },
+      {
+        "question": "同一个角色在不同片段里能长得一模一样吗？",
+        "answer": "这正是 Character ID 系统的核心：用一张人像登记角色（补一张全身照把服装也锁定），之后每条引用该 ID 的片段都沿用同一张脸和同一身衣服。配上 Audio ID，声音也对上。付费用户创建均免费。"
+      }
+    ]
+  },
+  "cta": {
+    "id": "cta",
+    "title": "同一批角色。同一个声音。每一集。",
+    "description": "角色和声音登记一次，然后一直连更下去——4-10 秒片段、最高 4K，Gemini Omni 55 积分起。",
+    "buttons": [
+      {
+        "title": "用 Gemini Omni 生成",
+        "url": "/create",
+        "target": "_self",
+        "icon": "Wand"
+      }
+    ],
+    "className": "landing-cta-band"
+  }
+}

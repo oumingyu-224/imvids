@@ -91,6 +91,12 @@
               "group": "Video Models"
             },
             {
+              "title": "Gemini Omni",
+              "url": "/gemini-omni",
+              "target": "_self",
+              "group": "Video Models"
+            },
+            {
               "title": "GPT Images 2.5",
               "url": "/gpt-images-2-5",
               "target": "_self",
@@ -686,6 +692,11 @@
             {
               "title": "Wan 3.0",
               "url": "/wan-3-0",
+              "target": "_self"
+            },
+            {
+              "title": "Gemini Omni",
+              "url": "/gemini-omni",
               "target": "_self"
             },
             {

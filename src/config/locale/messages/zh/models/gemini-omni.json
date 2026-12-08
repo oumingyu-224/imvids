@@ -4,7 +4,16 @@
     "description": "在 Oddbeam 上用 Gemini Omni 生成视频：Character ID 与 Audio ID 登记一次、每集复用，口令式编辑已有片段。4-10 秒，最高 4K，55 积分起。"
   },
   "generator": {
-    "title": "Gemini Omni 视频生成器"
+    "title": "Gemini Omni 视频生成器",
+    "placeholder": "描述你的想法..."
+  },
+  "gemini-omni-default-prompt": {
+    "id": "gemini-omni-default-prompt",
+    "items": [
+      {
+        "prompt": "已登记的角色在温馨书店里热情地和观众打招呼——脸和声音保持与之前登记的 Character ID、Audio ID 一致，正面中景，柔和暖光。"
+      }
+    ]
   },
   "hero": {
     "id": "hero",

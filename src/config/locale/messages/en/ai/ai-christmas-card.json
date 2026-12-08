@@ -70,8 +70,7 @@
       },
       {
         "title": "Download Without a Watermark, Then Send It",
-        "description": "The finished card downloads as a watermark-free file, ready to print on card stock, attach to an email or post as-is. Add your greeting where text renders crisply — in the printed layout, the email body or the social caption — because image models render lettering unreliably, so the artwork stays text-free on purpose. Copy one of these ready-made greetings: \"Wishing you a Christmas full of warmth and wonder.\" / \"May your days be merry, bright and full of love.\" / \"Here's to a cozy Christmas and a happy New Year.\" / \"Sending you peace, joy and good cheer this holiday season.\" / \"Merry Christmas — may your home be full of laughter.\"",
-        "image": {
+        "description": "The finished card downloads as a watermark-free file, ready to print on card stock, attach to an email or post as-is. Add your greeting where text renders crisply — in the printed layout, the email body or the social caption — because image models render lettering unreliably, so the artwork stays text-free on purpose. Copy one of these ready-made greetings: \"Wishing you a Christmas full of warmth and wonder.\" / \"May your days be merry, bright and full of love.\" / \"Here's to a cozy Christmas and a happy New Year.\" / \"Sending you peace, joy and good cheer this holiday season.\" / \"Merry Christmas — may your home be full of laughter.\" Want a greeting that moves? Send an [ai santa video](/ai-santa-video) instead.",        "image": {
           "src": "/imgs/features/8.png",
           "alt": "usage"
         }

@@ -220,7 +220,7 @@
       },
       {
         "title": "Write a Prompt or Upload an Image",
-        "description": "Describe the scene, action, camera, and style in words, or upload a reference image to run image-to-video with start/end frame control.",
+        "description": "Describe the scene, action, camera, and style in words, or upload a reference image to run image-to-video with start/end frame control. A ready-made example of image-to-video in action: [ai santa video](/ai-santa-video).",
         "image": {
           "src": "/imgs/features/6.png",
           "alt": "usage"

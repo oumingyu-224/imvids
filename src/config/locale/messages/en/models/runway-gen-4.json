@@ -4,7 +4,16 @@
     "description": "One reference image keeps characters and objects consistent across every scene. Generate 5 or 10s 720p clips on Oddbeam — from 100 credits, free on Unlimited."
   },
   "generator": {
-    "title": "Runway Gen 4 Video Generator"
+    "title": "Runway Gen 4 Video Generator",
+    "placeholder": "Describe your idea..."
+  },
+  "runway-gen-4-default-prompt": {
+    "id": "runway-gen-4-default-prompt",
+    "items": [
+      {
+        "prompt": "Keep the woman in the reference photo exactly as she looks — same face, same outfit — as she walks through a sunlit city street at golden hour, camera tracking smoothly from the side, cinematic lighting."
+      }
+    ]
   },
   "hero": {
     "id": "hero",
@@ -157,7 +166,7 @@
       },
       {
         "question": "How does Runway Gen 4 compare to Veo 3.1 and Kling 2.5?",
-        "answer": "Runway Gen 4 is the consistency pick: one reference image holds a character across scenes, with 5 aspect ratios and 5 or 10-second 720p clips, no native audio. Veo 3.1 is the delivery pick: native audio, up to 4K, first/last-frame control, 8 seconds. Kling 2.5 is the motion pick: the strongest movement and physics, 5 or 10 seconds, last-frame support, no audio. All three run on the same Oddbeam credit pool."
+        "answer": "Runway Gen 4 is the consistency pick: one reference image holds a character across scenes, with 5 aspect ratios and 5 or 10-second 720p clips, no native audio. [Veo 3.1](/veo-3-1) is the delivery pick: native audio, up to 4K, first/last-frame control, 8 seconds. [Kling 2.5](/kling-2-5) is the motion pick: the strongest movement and physics, 5 or 10 seconds, last-frame support, no audio. All three run on the same Oddbeam credit pool."
       },
       {
         "question": "Does Runway Gen 4 generate audio?",

@@ -3,6 +3,7 @@
 import { Download, ImagePlus, Sparkles, SquarePen } from 'lucide-react';
 
 import { SmartIcon } from '@/shared/blocks/common';
+import { RichText } from '@/shared/blocks/common/rich-text';
 import { ScrollAnimation } from '@/shared/components/ui/scroll-animation';
 import { cn } from '@/shared/lib/utils';
 import { Section } from '@/shared/types/blocks/landing';
@@ -34,7 +35,7 @@ export function FeaturesStep({
                 {section.title}
               </h2>
               <p className="text-muted-foreground mx-auto mt-4 max-w-2xl text-sm leading-6 md:text-[15px] md:leading-7">
-                {section.description}
+                <RichText text={section.description} />
               </p>
             </div>
           </ScrollAnimation>
@@ -64,7 +65,7 @@ export function FeaturesStep({
                       {item.title}
                     </h3>
                     <p className="text-muted-foreground mt-3 text-[13px] leading-6 text-balance md:text-sm">
-                      {item.description}
+                      <RichText text={item.description} />
                     </p>
                   </div>
                 </div>

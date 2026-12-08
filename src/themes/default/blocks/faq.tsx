@@ -10,6 +10,7 @@ import {
 } from '@/shared/components/ui/accordion';
 import { ScrollAnimation } from '@/shared/components/ui/scroll-animation';
 import { cn } from '@/shared/lib/utils';
+import { RichText } from '@/shared/blocks/common/rich-text';
 import { Section } from '@/shared/types/blocks/landing';
 
 export function FAQ({
@@ -67,7 +68,7 @@ export function FAQ({
                         className={cn(open === value ? '' : 'hidden')}
                       >
                         <p className="landing-body text-base">
-                          {item.answer || item.description || ''}
+                          <RichText text={item.answer || item.description || ''} />
                         </p>
                       </AccordionContent>
                     </AccordionItem>

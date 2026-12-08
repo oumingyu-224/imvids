@@ -220,7 +220,7 @@
       },
       {
         "title": "写提示词或上传图片",
-        "description": "用文字描述场景、动作、镜头与风格；也可以上传参考图，走图生视频或首尾帧控制流程。",
+        "description": "用文字描述场景、动作、镜头与风格；也可以上传参考图，走图生视频或首尾帧控制流程。图生视频的现成示例：[ai santa video](/ai-santa-video)。",
         "image": {
           "src": "/imgs/features/6.png",
           "alt": "usage"

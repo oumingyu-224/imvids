@@ -192,12 +192,15 @@ export const kling25ModelPageConfig = modelPageConfig('kling-2-5', 'video', 'kli
 ]);
 export const wan30ModelPageConfig = modelPageConfig('wan-3-0', 'video', 'wan-3-0');
 export const geminiOmniModelPageConfig = modelPageConfig('gemini-omni', 'video', 'gemini-omni');
+// 模型页输入框默认提示词：指向页面 json 的私有区块（260308 定，照玩法页机制，不留全站默认）
+geminiOmniModelPageConfig.defaultPromptKey = 'gemini-omni-default-prompt';
 export const runwayGen4ModelPageConfig = modelPageConfig('runway-gen-4', 'video', 'runway-gen-4', [
   'veo-3-1',
   'kling-2-5',
   'gemini-omni',
   'seedance-2-5',
 ]);
+runwayGen4ModelPageConfig.defaultPromptKey = 'runway-gen-4-default-prompt';
 
 // —— 图片模型页 ——
 export const gptImages25ModelPageConfig = modelPageConfig('gpt-images-2-5', 'image', 'gpt-images-2-5-flare');

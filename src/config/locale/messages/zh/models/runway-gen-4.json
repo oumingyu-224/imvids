@@ -4,7 +4,16 @@
     "description": "在 Oddbeam 上用 Runway Gen 4 生成视频：一张参考图锁定角色与物体，跨场景、跨光照不漂移。5 或 10 秒 720p，100 积分起，Unlimited 免费。"
   },
   "generator": {
-    "title": "Runway Gen 4 视频生成器"
+    "title": "Runway Gen 4 视频生成器",
+    "placeholder": "描述你的想法..."
+  },
+  "runway-gen-4-default-prompt": {
+    "id": "runway-gen-4-default-prompt",
+    "items": [
+      {
+        "prompt": "保持参考照片中的女子完全一致——同一张脸、同一身穿着——她在黄金时刻的阳光街道上行走，镜头从侧面平稳跟随，电影感光线。"
+      }
+    ]
   },
   "hero": {
     "id": "hero",
@@ -157,7 +166,7 @@
       },
       {
         "question": "Runway Gen 4、Veo 3.1、Kling 2.5 怎么选？",
-        "answer": "要一致性选 Runway Gen 4：一张参考图锁定角色跨场景不漂移，5 种画幅，5 或 10 秒 720p，无原生音频。要成片级交付选 Veo 3.1：原生音频、最高 4K、首尾帧控制、单条 8 秒。要动作选 Kling 2.5：运动与物理最强，5 或 10 秒，支持尾帧，无音频。三者共用 Oddbeam 同一积分池。"
+        "answer": "要一致性选 Runway Gen 4：一张参考图锁定角色跨场景不漂移，5 种画幅，5 或 10 秒 720p，无原生音频。要成片级交付选 [Veo 3.1](/veo-3-1)：原生音频、最高 4K、首尾帧控制、单条 8 秒。要动作选 [Kling 2.5](/kling-2-5)：运动与物理最强，5 或 10 秒，支持尾帧，无音频。三者共用 Oddbeam 同一积分池。"
       },
       {
         "question": "Runway Gen 4 能生成声音吗？",

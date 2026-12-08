@@ -4,7 +4,16 @@
     "description": "Generate Gemini Omni videos with reusable Character and Audio IDs — keep the same cast across episodes, edit clips by instruction, 4-10s up to 4K."
   },
   "generator": {
-    "title": "Gemini Omni Video Generator"
+    "title": "Gemini Omni Video Generator",
+    "placeholder": "Describe your idea..."
+  },
+  "gemini-omni-default-prompt": {
+    "id": "gemini-omni-default-prompt",
+    "items": [
+      {
+        "prompt": "The registered character greets the viewer warmly in a cozy bookshop — keep her face and voice consistent with the character ID and audio ID registered earlier, front-facing medium shot, soft warm lighting."
+      }
+    ]
   },
   "hero": {
     "id": "hero",

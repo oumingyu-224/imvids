@@ -97,6 +97,12 @@
               "group": "Video Models"
             },
             {
+              "title": "Runway Gen 4",
+              "url": "/runway-gen-4",
+              "target": "_self",
+              "group": "Video Models"
+            },
+            {
               "title": "GPT Images 2.5",
               "url": "/gpt-images-2-5",
               "target": "_self",
@@ -697,6 +703,11 @@
             {
               "title": "Gemini Omni",
               "url": "/gemini-omni",
+              "target": "_self"
+            },
+            {
+              "title": "Runway Gen 4",
+              "url": "/runway-gen-4",
               "target": "_self"
             },
             {

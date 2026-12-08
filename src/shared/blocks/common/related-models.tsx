@@ -11,11 +11,14 @@ import { cn } from '@/shared/lib/utils';
 export function RelatedModels({
   currentSlug,
   title,
+  relatedSlugs,
   videoLabel = 'AI Video Generator',
   imageLabel = 'AI Image Generator',
 }: {
   currentSlug: string;
   title?: string;
+  /** 页面级覆盖：优先按此列表展示（slug 需在 MODEL_PAGES 内，自动排除本页），不足自动补齐 */
+  relatedSlugs?: string[];
   /** 功能页锚文本（含完整名称），由 i18n 注入 */
   videoLabel?: string;
   imageLabel?: string;
@@ -35,7 +38,17 @@ export function RelatedModels({
       m.slug !== currentSlug &&
       m.series !== current.series
   );
-  const related = [...seriesOthers, ...categoryOthers].slice(0, 4);
+  const autoRelated = [...seriesOthers, ...categoryOthers].slice(0, 4);
+
+  // 页面级覆盖：override 里声明的排前面，其余按自动逻辑补到 4 个
+  const overrides = (relatedSlugs ?? [])
+    .filter((slug) => slug !== currentSlug)
+    .map((slug) => MODEL_PAGES.find((m) => m.slug === slug))
+    .filter((m): m is NonNullable<typeof m> => Boolean(m));
+  const related = [
+    ...overrides,
+    ...autoRelated.filter((m) => !overrides.some((o) => o.slug === m.slug)),
+  ].slice(0, 4);
 
   if (!related.length) {
     return null;

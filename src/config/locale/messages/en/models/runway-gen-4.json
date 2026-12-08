@@ -1,0 +1,190 @@
+{
+  "metadata": {
+    "title": "Runway Gen 4 — Consistent Characters AI Video | Oddbeam",
+    "description": "One reference image keeps characters and objects consistent across every scene. Generate 5 or 10s 720p clips on Oddbeam — from 100 credits, free on Unlimited."
+  },
+  "generator": {
+    "title": "Runway Gen 4 Video Generator"
+  },
+  "hero": {
+    "id": "hero",
+    "title": "Runway Gen 4 Video Generator",
+    "description": "One reference image, one consistent world. Runway Gen 4 is built for world consistency: hand it a single reference of your character or object and it stays recognizable across new scenes, new lighting, and new camera angles — no fine-tuning, no re-training. Describe the shot, render a 5 or 10 second 720p clip, then shoot the next angle of the same scene. From 100 credits a run on Oddbeam, free on Unlimited.",
+    "trust_items": [
+      "Single-reference character consistency",
+      "5 or 10s · 720p · 24fps",
+      "5 aspect ratios · from 100 credits"
+    ],
+    "buttons": [
+      {
+        "title": "Generate with Runway Gen 4",
+        "icon": "Zap",
+        "url": "/create",
+        "target": "_self",
+        "variant": "default"
+      }
+    ],
+    "show_avatars": false,
+    "show_award": false,
+    "background_image": {
+      "src": "",
+      "alt": "hero"
+    }
+  },
+  "usage": {
+    "block": "features-step",
+    "id": "usage",
+    "title": "From One Reference to Every Angle",
+    "description": "The coverage workflow on Runway Gen 4:",
+    "image": {
+      "src": "/imgs/features/1.png",
+      "alt": "usage"
+    },
+    "image_position": "left",
+    "text_align": "center",
+    "items": [
+      {
+        "title": "Upload the Reference",
+        "description": "Start with one image of your character, product, or object — a real photo or an AI render both work. Gen 4 carries its look into every following shot; lighting, location, and camera can change, the subject does not.",
+        "image": {
+          "src": "/imgs/features/5.png",
+          "alt": "usage"
+        }
+      },
+      {
+        "title": "Describe the Shot",
+        "description": "Say what the camera sees: composition, motion, mood. Prompts run up to 1,000 characters, and wording that names the action and the camera movement produces the steadiest results — the reference already fixes the look, so spend the words on what moves.",
+        "image": {
+          "src": "/imgs/features/6.png",
+          "alt": "usage"
+        }
+      },
+      {
+        "title": "Generate the Clip",
+        "description": "Pick a ratio from 16:9, 4:3, 1:1, 3:4, or 9:16 and render a 5 or 10 second clip at 720p, 24fps. A wide 16:9 take and a vertical 9:16 take can come from the same reference.",
+        "image": {
+          "src": "/imgs/features/7.png",
+          "alt": "usage"
+        }
+      },
+      {
+        "title": "Shoot the Next Angle",
+        "description": "Re-use the same reference with a new composition — close-up, wide, over the shoulder — and the world stays coherent while the viewpoint changes. Cut the angles together and you have a scene, not a lucky single shot.",
+        "image": {
+          "src": "/imgs/features/8.png",
+          "alt": "usage"
+        }
+      }
+    ]
+  },
+  "features": {
+    "id": "features",
+    "title": "Why Multi-Shot Work Goes to Runway Gen 4",
+    "description": "The capabilities that keep one subject looking like itself across a whole scene:",
+    "items": [
+      {
+        "title": "One reference, same character everywhere",
+        "description": "A single reference image holds the character through any lighting condition, location, or treatment — the consistency problem that used to break AI video is solved at the model level, with no fine-tuning and no re-training.",
+        "icon": "RiUserLine"
+      },
+      {
+        "title": "Objects that hold their look",
+        "description": "Place any object or subject in any location or condition you need: the same packaging renders on a store shelf, in a hand, and on a beach without redrawing itself — the core of consistent AI product photography.",
+        "icon": "RiImageLine"
+      },
+      {
+        "title": "Every angle of one scene",
+        "description": "Provide reference images of your subjects, describe the composition of each shot, and Gen 4 fills in the coverage — multiple viewpoints of the same world, ready to cut together like a real shoot.",
+        "icon": "RiCameraLine"
+      },
+      {
+        "title": "Motion that obeys physics",
+        "description": "Gen 4 simulates real-world physics — weight, momentum, collisions read as believable — and its output sits seamlessly beside live-action, animated, and VFX footage in the same edit.",
+        "icon": "RiMagicLine"
+      },
+      {
+        "title": "Five ratios, one world",
+        "description": "16:9, 4:3, 1:1, 3:4, and 9:16 are all available on Oddbeam, so the same reference feeds the cinema screen, the product page, and the vertical feed without the subject quietly changing identity.",
+        "icon": "RiCropLine"
+      }
+    ]
+  },
+  "testimonials": {
+    "id": "testimonials",
+    "title": "For Shoots That Need More Than One Take",
+    "description": "Teams whose deliverable is a coherent scene, not a single clip.",
+    "items": [
+      {
+        "name": "E-commerce Creative Lead",
+        "role": "DTC Brand",
+        "quote": "One product photo became the whole campaign — shelf, hand-held, tabletop, outdoor. The packaging never drifted between shots, and we stopped reshooting the same setup for every placement.",
+        "image": {
+          "src": "/imgs/avatars/1.png",
+          "alt": "E-commerce Creative Lead"
+        }
+      },
+      {
+        "name": "Short Film Director",
+        "role": "Indie Production",
+        "quote": "I block a scene like a real shoot now: same reference, four compositions, cut them in order. Coverage was the one thing AI video could never give me — Gen 4 hands it over.",
+        "image": {
+          "src": "/imgs/avatars/2.png",
+          "alt": "Short Film Director"
+        }
+      },
+      {
+        "name": "Ad Post Producer",
+        "role": "Creative Agency",
+        "quote": "The physics read true enough to sit next to live action in a client spot. One lead character, six scenes, three lighting setups — still the same face in the final cut.",
+        "image": {
+          "src": "/imgs/avatars/3.png",
+          "alt": "Ad Post Producer"
+        }
+      }
+    ]
+  },
+  "faq": {
+    "id": "faq",
+    "title": "FAQ",
+    "items": [
+      {
+        "question": "How much does Runway Gen 4 cost per video on Oddbeam?",
+        "answer": "Runway Gen 4 costs 100 credits per run at the standard rate on Oddbeam. The Starter plan at $29.99 per month includes 2,500 credits — about 25 Gen 4 clips — and yearly plans currently run a flash sale that brings each run down to 10 credits. Unlimited plan subscribers generate Runway Gen 4 for free."
+      },
+      {
+        "question": "What is Runway Gen 4?",
+        "answer": "Runway Gen 4 is a video generation model released by Runway in April 2025, built around world consistency. One reference image of a character, object, or scene is enough to keep the subject visually consistent across new lighting, locations, and camera angles — no fine-tuning or additional training required."
+      },
+      {
+        "question": "How does Runway Gen 4 compare to Veo 3.1 and Kling 2.5?",
+        "answer": "Runway Gen 4 is the consistency pick: one reference image holds a character across scenes, with 5 aspect ratios and 5 or 10-second 720p clips, no native audio. Veo 3.1 is the delivery pick: native audio, up to 4K, first/last-frame control, 8 seconds. Kling 2.5 is the motion pick: the strongest movement and physics, 5 or 10 seconds, last-frame support, no audio. All three run on the same Oddbeam credit pool."
+      },
+      {
+        "question": "Does Runway Gen 4 generate audio?",
+        "answer": "No. Runway Gen 4 outputs silent video — clips export without a soundtrack or dialogue. For sound, cut the exported clip into your editor and add dialogue, effects, or music in post; if you need audio generated with the video, use Veo 3.1 on Oddbeam instead."
+      },
+      {
+        "question": "What makes a good reference image for Gen 4?",
+        "answer": "One clear subject fills the frame, whether it is a photographed person or an AI-generated render — the model carries the reference's look into every shot. Keep the prompt for motion and camera work rather than re-describing the subject's identity; the reference already owns that."
+      },
+      {
+        "question": "What durations, ratios, and resolution does Runway Gen 4 output?",
+        "answer": "Clips run 5 or 10 seconds at 720p-class resolution (1280x720 in 16:9) and 24fps. Oddbeam exposes five aspect ratios for Gen 4: 16:9, 4:3, 1:1, 3:4, and 9:16, so horizontal, square, and vertical deliverables all come from the same reference."
+      }
+    ]
+  },
+  "cta": {
+    "id": "cta",
+    "title": "One Reference. Every Angle. One World.",
+    "description": "Upload a single reference and shoot the whole scene — 5 or 10s 720p clips in five ratios, from 100 credits on Runway Gen 4, free on Unlimited.",
+    "buttons": [
+      {
+        "title": "Generate with Runway Gen 4",
+        "url": "/create",
+        "target": "_self",
+        "icon": "Wand"
+      }
+    ],
+    "className": "landing-cta-band"
+  }
+}

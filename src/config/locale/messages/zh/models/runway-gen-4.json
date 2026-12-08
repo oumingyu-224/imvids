@@ -1,0 +1,190 @@
+{
+  "metadata": {
+    "title": "Runway Gen 4 — 一张参考图 · 角色一致 AI 视频 | Oddbeam",
+    "description": "在 Oddbeam 上用 Runway Gen 4 生成视频：一张参考图锁定角色与物体，跨场景、跨光照不漂移。5 或 10 秒 720p，100 积分起，Unlimited 免费。"
+  },
+  "generator": {
+    "title": "Runway Gen 4 视频生成器"
+  },
+  "hero": {
+    "id": "hero",
+    "title": "Runway Gen 4 视频生成器",
+    "description": "一张参考图，一个连贯的世界。Runway Gen 4 是为「世界一致性」设计的视频模型：给一张角色或物体的参考图，换场景、换光照、换机位，主体始终是同一个——不需要微调，不需要重训。描述镜头、渲染 5 或 10 秒的 720p 片段，然后用同一张参考图补下一个机位。100 积分起，Unlimited 免费。",
+    "trust_items": [
+      "单张参考图锁定角色一致",
+      "5 或 10 秒 · 720p · 24fps",
+      "5 种画幅 · 100 积分起"
+    ],
+    "buttons": [
+      {
+        "title": "用 Runway Gen 4 生成",
+        "icon": "Zap",
+        "url": "/create",
+        "target": "_self",
+        "variant": "default"
+      }
+    ],
+    "show_avatars": false,
+    "show_award": false,
+    "background_image": {
+      "src": "",
+      "alt": "hero"
+    }
+  },
+  "usage": {
+    "block": "features-step",
+    "id": "usage",
+    "title": "从一张参考图到一套机位",
+    "description": "Runway Gen 4 的多角度覆盖工作流：",
+    "image": {
+      "src": "/imgs/features/1.png",
+      "alt": "usage"
+    },
+    "image_position": "left",
+    "text_align": "center",
+    "items": [
+      {
+        "title": "上传参考图",
+        "description": "从一张图开始：角色、产品、物体都行，实拍照片和 AI 生成的图都可以。Gen 4 会把参考图的样貌带进之后的每一条镜头——光照、场景、机位随便换，主体不换。",
+        "image": {
+          "src": "/imgs/features/5.png",
+          "alt": "usage"
+        }
+      },
+      {
+        "title": "描述这个镜头",
+        "description": "写清楚镜头看到什么：构图、动作、氛围。提示词最长 1,000 字符，把笔墨花在动作和运镜上效果最稳——主体长什么样参考图已经定了，不用反复描述。",
+        "image": {
+          "src": "/imgs/features/6.png",
+          "alt": "usage"
+        }
+      },
+      {
+        "title": "生成片段",
+        "description": "从 16:9、4:3、1:1、3:4、9:16 里选一个画幅，渲染 5 或 10 秒的 720p 片段（24fps）。横版 16:9 和竖版 9:16 可以出自同一张参考图。",
+        "image": {
+          "src": "/imgs/features/7.png",
+          "alt": "usage"
+        }
+      },
+      {
+        "title": "补下一个机位",
+        "description": "同一张参考图换一个构图再来一条——特写、全景、过肩——视角在变，世界不变。把几个机位剪在一起，得到的是一个场景，不是一条碰运气的单镜头。",
+        "image": {
+          "src": "/imgs/features/8.png",
+          "alt": "usage"
+        }
+      }
+    ]
+  },
+  "features": {
+    "id": "features",
+    "title": "为什么多镜头的活交给 Runway Gen 4",
+    "description": "让同一个主体在整场戏里保持自己的能力：",
+    "items": [
+      {
+        "title": "一张参考图，处处同一个角色",
+        "description": "单张参考图就能把角色扛过任何光照、场景和色调——曾经最容易让 AI 视频穿帮的一致性问题，在模型层面直接解决，不用微调、不用重训。",
+        "icon": "RiUserLine"
+      },
+      {
+        "title": "物体不换样",
+        "description": "同一个物体放进任何场景、任何环境：同一款包装能出现在货架、手里、海滩上，而不会自我重画——这是 AI 产品摄影一致性的核心。",
+        "icon": "RiImageLine"
+      },
+      {
+        "title": "一个场景的每个角度",
+        "description": "给主体参考图、描述每个镜头的构图，Gen 4 把覆盖镜头补齐——同一个世界的多个视角，像真实拍摄一样剪到一起。",
+        "icon": "RiCameraLine"
+      },
+      {
+        "title": "动作服从物理",
+        "description": "Gen 4 模拟真实世界的物理——重量、惯性、碰撞都读得通——输出可以直接和实拍、动画、VFX 素材剪在同一条片子里。",
+        "icon": "RiMagicLine"
+      },
+      {
+        "title": "五种画幅，同一个世界",
+        "description": "Oddbeam 上提供 16:9、4:3、1:1、3:4、9:16 五种画幅——同一张参考图喂给大屏、产品页和竖屏信息流，主体不会悄悄变脸。",
+        "icon": "RiCropLine"
+      }
+    ]
+  },
+  "testimonials": {
+    "id": "testimonials",
+    "title": "给不止拍一条的团队",
+    "description": "交付的是一整场连贯的戏，而不是一条片段。",
+    "items": [
+      {
+        "name": "电商创意负责人",
+        "role": "DTC 品牌",
+        "quote": "一张产品照片撑起了整个 campaign——货架、手持、桌面、户外。包装在不同镜头里没漂过，我们再也不用为每个投放位重拍同一场了。",
+        "image": {
+          "src": "/imgs/avatars/1.png",
+          "alt": "电商创意负责人"
+        }
+      },
+      {
+        "name": "短片导演",
+        "role": "独立制作",
+        "quote": "现在我按真实拍摄的方式排一场戏：同一张参考图、四个构图、按顺序剪。覆盖镜头是 AI 视频一直给不了的东西——Gen 4 直接交出来了。",
+        "image": {
+          "src": "/imgs/avatars/2.png",
+          "alt": "短片导演"
+        }
+      },
+      {
+        "name": "广告后期制片",
+        "role": "创意机构",
+        "quote": "物理表现真实到能和实拍放在同一个客户片子里。一个主角、六个场景、三种光照——成片里还是同一张脸。",
+        "image": {
+          "src": "/imgs/avatars/3.png",
+          "alt": "广告后期制片"
+        }
+      }
+    ]
+  },
+  "faq": {
+    "id": "faq",
+    "title": "FAQ",
+    "items": [
+      {
+        "question": "在 Oddbeam 上生成一条 Runway Gen 4 视频要多少钱？",
+        "answer": "Oddbeam 上 Runway Gen 4 标准价 100 积分一条。Starter 套餐每月 $29.99 含 2,500 积分，够生成约 25 条 Gen 4；年付套餐当前秒杀价每条只需 10 积分；Unlimited 套餐免费生成。"
+      },
+      {
+        "question": "Runway Gen 4 是什么？",
+        "answer": "Runway Gen 4 是 Runway 于 2025 年 4 月发布的视频生成模型，核心是「世界一致性」：一张角色、物体或场景的参考图，就足以让主体在新光照、新场景、新机位下保持视觉一致——不需要微调或额外训练。"
+      },
+      {
+        "question": "Runway Gen 4、Veo 3.1、Kling 2.5 怎么选？",
+        "answer": "要一致性选 Runway Gen 4：一张参考图锁定角色跨场景不漂移，5 种画幅，5 或 10 秒 720p，无原生音频。要成片级交付选 Veo 3.1：原生音频、最高 4K、首尾帧控制、单条 8 秒。要动作选 Kling 2.5：运动与物理最强，5 或 10 秒，支持尾帧，无音频。三者共用 Oddbeam 同一积分池。"
+      },
+      {
+        "question": "Runway Gen 4 能生成声音吗？",
+        "answer": "不能。Gen 4 输出无声视频——导出的片段不带配乐和对白。需要声音时，把导出片段剪进剪辑软件，在后期加对白、音效或音乐；如果需要视频自带声音，改用 Oddbeam 上的 Veo 3.1。"
+      },
+      {
+        "question": "什么样的参考图效果好？",
+        "answer": "一个清晰的主体占满画面即可，实拍照片和 AI 生成图都行——模型会把参考图的样貌带进每一条镜头。提示词留给动作和运镜，不要反复描述主体的长相；长相已经归参考图管了。"
+      },
+      {
+        "question": "Runway Gen 4 的时长、画幅和分辨率是多少？",
+        "answer": "单条 5 或 10 秒，720p 级分辨率（16:9 下为 1280x720），24fps。Oddbeam 为 Gen 4 开放五种画幅：16:9、4:3、1:1、3:4、9:16——横版、方图、竖屏交付都出自同一张参考图。"
+      }
+    ]
+  },
+  "cta": {
+    "id": "cta",
+    "title": "一张参考图。每个机位。同一个世界。",
+    "description": "上传一张参考图，拍完整场戏——5 或 10 秒 720p、五种画幅，Runway Gen 4 100 积分起，Unlimited 免费。",
+    "buttons": [
+      {
+        "title": "用 Runway Gen 4 生成",
+        "url": "/create",
+        "target": "_self",
+        "icon": "Wand"
+      }
+    ],
+    "className": "landing-cta-band"
+  }
+}

@@ -69,6 +69,7 @@ export const localeMessagesPaths = [
   'models/kling-2-5',
   'models/wan-3-0',
   'models/gemini-omni',
+  'models/runway-gen-4',
   'models/gpt-images-2-5',
   'models/nano-banana-pro',
   'models/seedream-4-0',

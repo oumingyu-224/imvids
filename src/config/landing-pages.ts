@@ -21,6 +21,8 @@ export interface LandingPageConfig {
   defaultResolution?: string;
   /** 玩法页默认参数：输入框初始提示词来源——页面 i18n 中某区块 key（取其 items[0].prompt） */
   defaultPromptKey?: string;
+  /** 站点级入口：related-models 区块的模型页链接覆盖（按 MODEL_PAGES slug 顺序展示，不足自动补） */
+  relatedSlugs?: string[];
   /** Metadata config for getMetadata */
   metadata?: {
     metadataKey: string;
@@ -136,6 +138,7 @@ export const MODEL_PAGES: Array<{
   { slug: 'kling-2-5', name: 'Kling 2.5', category: 'video', series: 'kling' },
   { slug: 'wan-3-0', name: 'Wan 3.0', category: 'video', series: 'wan' },
   { slug: 'gemini-omni', name: 'Gemini Omni', category: 'video', series: 'gemini-omni' },
+  { slug: 'runway-gen-4', name: 'Runway Gen 4', category: 'video', series: 'runway' },
   // —— 图片模型 ——
   { slug: 'gpt-images-2-5', name: 'GPT Images 2.5', category: 'image', series: 'gpt-images' },
   { slug: 'nano-banana-pro', name: 'Nano Banana Pro', category: 'image', series: 'nano-banana' },
@@ -147,11 +150,13 @@ export const MODEL_PAGES: Array<{
   { slug: 'grok-imagine-image', name: 'Grok Imagine Image', category: 'image', series: 'grok' },
 ];
 
-/** 模型页配置工厂：一个模型一页，结构同 ai-video-generator（LandingPageRenderer） */
+/** 模型页配置工厂：一个模型一页，结构同 ai-video-generator（LandingPageRenderer）
+ *  relatedSlugs：related-models 区块展示的模型页（排期「三页互链」用，缺省走自动逻辑） */
 function modelPageConfig(
   slug: string,
   mode: LandingGeneratorType,
-  modelId: string
+  modelId: string,
+  relatedSlugs?: string[]
 ): LandingPageConfig {
   return {
     namespace: `models.${slug}`,
@@ -160,6 +165,7 @@ function modelPageConfig(
     defaultMode: mode,
     workbenchGenerator: mode,
     defaultModel: modelId,
+    relatedSlugs,
     metadata: {
       metadataKey: `models.${slug}.metadata`,
       canonicalUrl: `/${slug}`,
@@ -171,10 +177,27 @@ function modelPageConfig(
 export const seedance25ModelPageConfig = modelPageConfig('seedance-2-5', 'video', 'seedance-2-5');
 export const seedance20ModelPageConfig = modelPageConfig('seedance-2-0', 'video', 'seedance-2-0');
 export const minimaxH3ModelPageConfig = modelPageConfig('minimax-h3', 'video', 'minimax-h3');
-export const veo31ModelPageConfig = modelPageConfig('veo-3-1', 'video', 'veo-3-1-premium');
-export const kling25ModelPageConfig = modelPageConfig('kling-2-5', 'video', 'kling-2-5');
+// veo / kling / runway 三页互链（排期 12-08）：related-models 各自带 runway-gen-4
+export const veo31ModelPageConfig = modelPageConfig('veo-3-1', 'video', 'veo-3-1-premium', [
+  'seedance-2-5',
+  'minimax-h3',
+  'kling-2-5',
+  'runway-gen-4',
+]);
+export const kling25ModelPageConfig = modelPageConfig('kling-2-5', 'video', 'kling-2-5', [
+  'seedance-2-5',
+  'minimax-h3',
+  'veo-3-1',
+  'runway-gen-4',
+]);
 export const wan30ModelPageConfig = modelPageConfig('wan-3-0', 'video', 'wan-3-0');
 export const geminiOmniModelPageConfig = modelPageConfig('gemini-omni', 'video', 'gemini-omni');
+export const runwayGen4ModelPageConfig = modelPageConfig('runway-gen-4', 'video', 'runway-gen-4', [
+  'veo-3-1',
+  'kling-2-5',
+  'gemini-omni',
+  'seedance-2-5',
+]);
 
 // —— 图片模型页 ——
 export const gptImages25ModelPageConfig = modelPageConfig('gpt-images-2-5', 'image', 'gpt-images-2-5-flare');

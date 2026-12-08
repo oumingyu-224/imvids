@@ -23,6 +23,7 @@ const MODEL_ID_TO_SLUG: Record<string, string> = {
   'kling-2-5': 'kling-2-5',
   'wan-3-0': 'wan-3-0',
   'gemini-omni': 'gemini-omni',
+  'runway-gen-4': 'runway-gen-4',
   'gpt-images-2-5-flare': 'gpt-images-2-5',
   'nano-banana-pro': 'nano-banana-pro',
   'nano-banana-2': 'nano-banana-2',

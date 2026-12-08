@@ -179,6 +179,7 @@ export async function LandingPageRenderer({
               <RelatedModels
                 key="related-models"
                 currentSlug={currentSlug}
+                relatedSlugs={config.relatedSlugs}
                 title={landingT.raw('related_models_title') || undefined}
                 videoLabel={landingT.raw('related_func_video') || undefined}
                 imageLabel={landingT.raw('related_func_image') || undefined}

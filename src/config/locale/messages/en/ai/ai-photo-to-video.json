@@ -11,7 +11,7 @@
   "hero": {
     "id": "hero",
     "title": "AI Photo to Video Generator",
-    "description": "Upload one photo and tell it how to move — that is the whole workflow. This generator runs on MiniMax H3, so the motion is generated, not a filter: hair lifts, lights flicker, people speak with lip-synced audio straight from the model. Write the motion into the prompt (or click one of the four preset cards below), pick 9:16 for TikTok and Reels or 16:9 for the web, set the length anywhere from 4 to 15 seconds, and export a watermark-free clip. A standard 5-second 768P clip runs 100 credits, and the counter shows the exact cost before you generate.",
+    "description": "Upload one photo and tell it how to move — turning an image to video is the whole workflow. This generator runs on MiniMax H3, so the motion is generated, not a filter: hair lifts, lights flicker, people speak with lip-synced audio straight from the model. Write the motion into the prompt (or click one of the four preset cards below), pick 9:16 for TikTok and Reels or 16:9 for the web, set the length anywhere from 4 to 15 seconds, and export a watermark-free clip. A standard 5-second 768P clip runs 100 credits, and the counter shows the exact cost before you generate.",
     "trust_items": [
       "Your photo, generated motion",
       "Native audio with lip-synced speech",
@@ -116,7 +116,7 @@
     "items": [
       {
         "title": "The prompt decides the motion",
-        "description": "One motion, one camera behavior, one sound — written in plain words. The model generates the movement from your description instead of applying a canned effect, so the same photo can become a breeze clip, a spoken greeting or a product turn just by changing the prompt.",
+        "description": "One motion, one camera behavior, one sound — written in plain words. AI image to video here is prompt-driven, not a canned effect: the model generates the movement from your description, so the same photo can become a breeze clip, a spoken greeting or a product turn just by changing the prompt.",
         "icon": "RiEditBoxLine"
       },
       {
@@ -181,7 +181,7 @@
     "items": [
       {
         "question": "How much does it cost to turn a photo into a video?",
-        "answer": "On Oddbeam, MiniMax H3 charges per second: 20 credits per second in 768P and 30 per second in 2K, so a standard 5-second 768P clip costs 100 credits. The Starter plan at $29.99 per month includes 2,500 credits — enough for about 25 five-second 768P clips."
+        "answer": "Image to video pricing on Oddbeam is per second: MiniMax H3 charges 20 credits per second in 768P and 30 per second in 2K, so a standard 5-second 768P clip costs 100 credits. The Starter plan at $29.99 per month includes 2,500 credits — enough for about 25 five-second 768P clips."
       },
       {
         "question": "What photos work best?",

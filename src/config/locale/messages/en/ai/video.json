@@ -202,7 +202,7 @@
     "block": "features-step",
     "id": "usage",
     "title": "How to Create AI Videos with Oddbeam",
-    "description": "Four steps from idea to final cut:",
+    "description": "Four steps from idea to final cut in the Oddbeam AI video maker:",
     "image": {
       "src": "/imgs/features/1.png",
       "alt": "usage"
@@ -396,7 +396,7 @@
       },
       {
         "question": "How do I get started?",
-        "answer": "Sign up to receive free credits, then start generating in the video workspace with a prompt or an uploaded image. Credits are pay-as-you-go — no subscription required."
+        "answer": "Sign up to receive free credits, then start generating in the AI video maker workspace with a prompt or an uploaded image. Credits are pay-as-you-go — no subscription required."
       }
     ]
   },

@@ -75,6 +75,7 @@ export const localeMessagesPaths = [
   'models/seedream-4-0',
   'models/flux-kontext-max',
   'models/nano-banana-2',
+  'models/nano-banana-3',
   'models/seedream-5-lite',
   'models/seedream-5-5',
   'models/grok-imagine-image',

@@ -1,0 +1,198 @@
+{
+  "metadata": {
+    "title": "Nano Banana 3 — Transparent Backgrounds & Layer Edits | Oddbeam",
+    "description": "Nano Banana 3 renders transparent PNGs up to 8K, splits flat art into clean layers, and holds subjects steady across edits. 40 credits, free on Unlimited."
+  },
+  "generator": {
+    "title": "Nano Banana 3 Image Generator",
+    "placeholder": "Describe your idea..."
+  },
+  "nano-banana-3-default-prompt": {
+    "items": [
+      {
+        "prompt": "A die-cut sticker of a smiling orange cat holding a coffee cup, transparent background, bold clean outlines, vibrant flat colors"
+      }
+    ]
+  },
+  "hero": {
+    "id": "hero",
+    "title": "Nano Banana 3 Image Generator",
+    "description": "Cutouts, stickers, and layered posters used to demand a separate background-removal pass. Google Nano Banana 3 renders true alpha-channel transparency straight out of the model, splits a flat image into background and foreground layers, and holds your subject steady across rounds of edits — up to 8K, with up to 14 reference images. 40 credits per image.",
+    "trust_items": [
+      "True alpha transparency, straight from the model",
+      "Up to 8K · 14 reference images",
+      "3–6 layer decomposition in one pass"
+    ],
+    "buttons": [
+      {
+        "title": "Generate with Nano Banana 3",
+        "icon": "Zap",
+        "url": "/create",
+        "target": "_self",
+        "variant": "default"
+      }
+    ],
+    "show_avatars": false,
+    "show_award": false,
+    "background_image": {
+      "src": "",
+      "alt": "hero"
+    }
+  },
+  "usage": {
+    "block": "features-step",
+    "id": "usage",
+    "title": "From Prompt to Production-Ready Asset",
+    "description": "Nano Banana 3 is built for assets that ship, not just previews — the workflow:",
+    "image": {
+      "src": "/imgs/features/1.png",
+      "alt": "usage"
+    },
+    "image_position": "left",
+    "text_align": "center",
+    "items": [
+      {
+        "title": "Describe the Asset",
+        "description": "Write what you need in plain language — a die-cut sticker, a product cutout, a layered poster. One prompt returns one finished image; no masks, no manual selection.",
+        "image": {
+          "src": "/imgs/features/5.png",
+          "alt": "usage"
+        }
+      },
+      {
+        "title": "Set the Background to Transparent",
+        "description": "Ask for a transparent background and the output is a PNG with a real alpha channel — drop it on any surface, in any editor, with no cutout pass. Keep it auto for normal JPEG-ready renders.",
+        "image": {
+          "src": "/imgs/features/6.png",
+          "alt": "usage"
+        }
+      },
+      {
+        "title": "Feed Up to 14 References",
+        "description": "Attach as many as 14 reference images to lock a product, a character, or a house style — the model keeps each one recognizable through generation and edits.",
+        "image": {
+          "src": "/imgs/features/7.png",
+          "alt": "usage"
+        }
+      },
+      {
+        "title": "Split, Scale, Ship",
+        "description": "Decompose the approved frame into a clean background plus one transparent layer per element, or push the resolution up to 8K for print and wide-format delivery.",
+        "image": {
+          "src": "/imgs/features/8.png",
+          "alt": "usage"
+        }
+      }
+    ]
+  },
+  "features": {
+    "id": "features",
+    "title": "What Nano Banana 3 Does That Others Don't",
+    "description": "The capabilities that make it the production-asset engine on Oddbeam:",
+    "items": [
+      {
+        "title": "Transparent PNGs with a real alpha channel",
+        "description": "Set the background to transparent and the model returns an RGBA PNG — icons, stickers, and product cutouts land ready to composite, no background-removal tool in the loop.",
+        "icon": "RiScissorsCutLine"
+      },
+      {
+        "title": "One image in, clean layers out",
+        "description": "Layer decomposition turns a flat design into a background plus one transparent PNG per element, each back in its original position — parallax scenes, editable posters, and localized variants stop being rebuild-from-scratch jobs.",
+        "icon": "RiLayoutMasonryLine"
+      },
+      {
+        "title": "Against Nano Banana 2.1",
+        "description": "[Nano Banana 2](/nano-banana-2) tops out at 4K with four reference images; Nano Banana 3 adds 8K output, native alpha transparency, 3–6 layer decomposition, and up to 14 references. One honest note: 2.1 still has users preferring it for photorealistic portraits — Reddit threads on the first page of results say exactly that.",
+        "icon": "RiScales3Line"
+      },
+      {
+        "title": "Subjects that survive the edit rounds",
+        "description": "Edit one thing per round and the rest holds — the character, the product geometry, and the approved composition carry through, so iteration converges instead of drifting.",
+        "icon": "RiChatCheckLine"
+      },
+      {
+        "title": "Where it fits with Nano Banana Pro",
+        "description": "Pro is the search-grounded accuracy tier for factually critical visuals; Nano Banana 3 is the layering and transparency tier. Both live alongside every other image model in the [AI Image Generator](/ai-image-generator), one credit pool.",
+        "icon": "RiProhibited2Line"
+      }
+    ]
+  },
+  "testimonials": {
+    "id": "testimonials",
+    "title": "For Teams That Ship Assets, Not Previews",
+    "description": "Creators whose output has to composite, print, or localize.",
+    "items": [
+      {
+        "name": "Sticker Shop Designer",
+        "role": "Independent Creator",
+        "quote": "Transparent background straight out of the generator — no more cutout pass on every single sticker. At 40 credits a design, my catalog doubled in a week.",
+        "image": {
+          "src": "/imgs/avatars/1.png",
+          "alt": "Sticker Shop Designer"
+        }
+      },
+      {
+        "name": "Ecommerce Visual Lead",
+        "role": "Marketplace Seller",
+        "quote": "Product cutouts used to cost us a designer-hour each. Nano Banana 3 gives us RGBA PNGs on the first render, and 14 reference slots keep every SKU on-brand.",
+        "image": {
+          "src": "/imgs/avatars/2.png",
+          "alt": "Ecommerce Visual Lead"
+        }
+      },
+      {
+        "name": "Campaign Art Director",
+        "role": "Brand Agency",
+        "quote": "Layer decomposition is the feature — one master poster splits into background and elements, and each market version is a text swap, not a rebuild. Unlimited makes the iteration free.",
+        "image": {
+          "src": "/imgs/avatars/3.png",
+          "alt": "Campaign Art Director"
+        }
+      }
+    ]
+  },
+  "faq": {
+    "id": "faq",
+    "title": "FAQ",
+    "items": [
+      {
+        "question": "What is Nano Banana 3?",
+        "answer": "Nano Banana 3 is Google's image generation and editing model released in December 2026, available on Oddbeam from 40 credits per image. It generates or edits images from text and up to 14 reference images, outputs 1K to 8K, and adds native transparent backgrounds and 3–6 layer decomposition. On the page it appears as the Gemini Nano Banana 3 engine behind the generator."
+      },
+      {
+        "question": "Can I use Nano Banana 3 for free?",
+        "answer": "Unlimited plan subscribers generate Nano Banana 3 for free, and yearly Unlimited plans get the same free tier. The Starter plan at $29.99 per month includes 2,500 credits — about 62 Nano Banana 3 images at the standard 40-credit rate."
+      },
+      {
+        "question": "How is Nano Banana 3 different from Nano Banana 2 and 2.1?",
+        "answer": "Nano Banana 3 adds 8K output, true alpha-channel transparency, 3–6 layer decomposition, and 14 reference images; Nano Banana 2.1 tops out at 4K with four references. For photorealistic portraits some users still prefer 2.1 — public Reddit feedback says exactly that — so pick 3 for assets, layers, and resolution, 2.1 when portrait realism is the whole job."
+      },
+      {
+        "question": "Nano Banana 3 or Nano Banana Pro — which should I pick?",
+        "answer": "Pick Nano Banana Pro when factual accuracy is the priority — it grounds generation in Google Search for product-correct, real-world visuals. Pick Nano Banana 3 when you need transparent backgrounds, layer files, up to 8K, or up to 14 reference images, at 40 credits per image on the same shared credit pool."
+      },
+      {
+        "question": "Does Nano Banana 3 support transparent backgrounds?",
+        "answer": "Yes — set the background to transparent and the output is a PNG with a real alpha channel, not a fake checkerboard export. On Oddbeam the studio writes the alpha straight through, so stickers, icons, and cutouts land ready to composite."
+      },
+      {
+        "question": "How do I export images from Nano Banana 3?",
+        "answer": "Generate in the studio, then download the result from the output panel. Transparent renders come back as PNG with the alpha channel preserved; other outputs are usually JPEG — the actual file type travels with the download, so open the file rather than trusting the extension."
+      }
+    ]
+  },
+  "cta": {
+    "id": "cta",
+    "title": "Generate It Transparent. Ship It Layered.",
+    "description": "Describe the asset once — alpha transparency, layers, and up to 8K come back in the same render, 40 credits per image.",
+    "buttons": [
+      {
+        "title": "Generate with Nano Banana 3",
+        "url": "/create",
+        "target": "_self",
+        "icon": "Wand"
+      }
+    ],
+    "className": "landing-cta-band"
+  }
+}

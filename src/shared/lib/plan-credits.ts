@@ -24,6 +24,7 @@ const MODEL_NAME_MAP: Record<string, string> = {
   'nano-banana': 'Nano Banana',
   'nano-banana-pro': 'Nano Banana Pro',
   'nano-banana-2': 'Nano Banana 2',
+  'nano-banana-3': 'Nano Banana 3',
   'qwen-image-edit': 'Qwen Image Edit',
   'grok-imagine-image': 'Grok Imagine Image',
   'gpt-4o-image': 'GPT-4o Image',

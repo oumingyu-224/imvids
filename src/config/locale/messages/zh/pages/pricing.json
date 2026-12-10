@@ -1259,6 +1259,27 @@
           }
         },
         {
+          "name": "Nano Banana 3",
+          "category": "image",
+          "description": "展示价格为 1K。支持 1K / 2K / 4K / 8K，均包含在 Unlimited 中，并参与年费限时特惠；2K / 4K / 8K 价格更高，需要付费套餐。",
+          "credits": {
+            "starter-monthly": 40,
+            "standard-monthly": 40,
+            "premium-monthly": "free",
+            "starter-yearly": {
+              "original": 40,
+              "value": 4
+            },
+            "standard-yearly": {
+              "original": 40,
+              "value": 4
+            },
+            "premium-yearly": "free",
+            "starter": 40,
+            "standard": 40
+          }
+        },
+        {
           "name": "Veo 3",
           "category": "video",
           "description": "限时一折：100 → 10 积分。8 秒视频，支持原生音频生成。",

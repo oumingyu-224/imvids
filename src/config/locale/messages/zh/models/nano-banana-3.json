@@ -1,0 +1,198 @@
+{
+  "metadata": {
+    "title": "Nano Banana 3 — 透明背景与图层编辑 | Oddbeam",
+    "description": "Nano Banana 3 直接生成带透明通道的 PNG，最高 8K，可把平面图拆成图层，多轮编辑不跑偏。40 积分一张，Unlimited 免费。"
+  },
+  "generator": {
+    "title": "Nano Banana 3 Image Generator",
+    "placeholder": "描述你的想法..."
+  },
+  "nano-banana-3-default-prompt": {
+    "items": [
+      {
+        "prompt": "一张橙色猫咪抱咖啡杯的异形贴纸，透明背景，粗描边，鲜艳扁平配色"
+      }
+    ]
+  },
+  "hero": {
+    "id": "hero",
+    "title": "Nano Banana 3 Image Generator",
+    "description": "抠图、贴纸、分层海报，过去都要额外过一遍抠图工具。Google Nano Banana 3 直接在模型里输出带真实 alpha 通道的透明 PNG，能把一张平面图拆成背景加前景图层，而且多轮改稿主角不跑偏——最高 8K，参考图最多 14 张。40 积分一张。",
+    "trust_items": [
+      "模型原生输出真实透明通道",
+      "最高 8K · 14 张参考图",
+      "一次生成即可拆出 3–6 层"
+    ],
+    "buttons": [
+      {
+        "title": "用 Nano Banana 3 生成",
+        "icon": "Zap",
+        "url": "/create",
+        "target": "_self",
+        "variant": "default"
+      }
+    ],
+    "show_avatars": false,
+    "show_award": false,
+    "background_image": {
+      "src": "",
+      "alt": "hero"
+    }
+  },
+  "usage": {
+    "block": "features-step",
+    "id": "usage",
+    "title": "从一句话到能交付的素材",
+    "description": "Nano Banana 3 为「能直接用」的素材而生，工作流如下：",
+    "image": {
+      "src": "/imgs/features/1.png",
+      "alt": "usage"
+    },
+    "image_position": "left",
+    "text_align": "center",
+    "items": [
+      {
+        "title": "描述你要的素材",
+        "description": "用日常语言说清楚——一张异形贴纸、一张商品抠图、一张分层海报。一次提示返回一张成品图，不用蒙版，不用手动选区。",
+        "image": {
+          "src": "/imgs/features/5.png",
+          "alt": "usage"
+        }
+      },
+      {
+        "title": "把背景设为透明",
+        "description": "要求透明背景，输出就是带真实 alpha 通道的 PNG——放到任何底图、任何编辑器里都能直接用，省掉抠图工序。不指定时按常规模式渲染。",
+        "image": {
+          "src": "/imgs/features/6.png",
+          "alt": "usage"
+        }
+      },
+      {
+        "title": "喂最多 14 张参考图",
+        "description": "挂上最多 14 张参考图锁定商品、角色或品牌风格——生成和改稿过程中，每一张参考都保持可辨识。",
+        "image": {
+          "src": "/imgs/features/7.png",
+          "alt": "usage"
+        }
+      },
+      {
+        "title": "拆层、放大、交付",
+        "description": "把定稿画面拆成干净背景加每个元素一张透明图层，或把分辨率推到 8K，直接用于印刷和大幅面交付。",
+        "image": {
+          "src": "/imgs/features/8.png",
+          "alt": "usage"
+        }
+      }
+    ]
+  },
+  "features": {
+    "id": "features",
+    "title": "Nano Banana 3 能做、别的模型做不到的事",
+    "description": "它成为 Oddbeam 生产级素材引擎的几个能力：",
+    "items": [
+      {
+        "title": "真实 alpha 通道的透明 PNG",
+        "description": "把背景设为透明，模型直接返回 RGBA PNG——图标、贴纸、商品抠图到手即可合成，不需要再进一遍抠图工具。",
+        "icon": "RiScissorsCutLine"
+      },
+      {
+        "title": "一张平面图进去，干净图层出来",
+        "description": "图层分解能把平面设计拆成背景加每个元素一张透明 PNG，各自回到原位——视差场景、可编辑海报、多语言版本不再是重头再做的活。",
+        "icon": "RiLayoutMasonryLine"
+      },
+      {
+        "title": "对比 Nano Banana 2.1",
+        "description": "[Nano Banana 2](/nano-banana-2) 上限 4K、参考图四张；Nano Banana 3 增加了 8K 输出、原生透明通道、3–6 层图层分解和最多 14 张参考图。一句实话：写实人像上仍有用户更偏爱 2.1——第一页两个 Reddit 帖说的正是这个。",
+        "icon": "RiScales3Line"
+      },
+      {
+        "title": "改多少轮，主角都不跑",
+        "description": "每轮只改一件事，其余照旧——角色、商品几何、已确认的构图一路保持，迭代是收敛的，不是越改越偏。",
+        "icon": "RiChatCheckLine"
+      },
+      {
+        "title": "和 Nano Banana Pro 的分工",
+        "description": "Pro 是搜素接地的事实准确档，适合对真实性要求高的画面；Nano Banana 3 是图层和透明背景档。两者和全部图片模型一起在 [AI Image Generator](/ai-image-generator) 里，共用一个积分池。",
+        "icon": "RiProhibited2Line"
+      }
+    ]
+  },
+  "testimonials": {
+    "id": "testimonials",
+    "title": "为交付素材的团队而生",
+    "description": "产出必须能合成、能印刷、能本地化的创作者。",
+    "items": [
+      {
+        "name": "贴纸店设计师",
+        "role": "独立创作者",
+        "quote": "生成出来就是透明底，每张贴纸都省一遍抠图。40 积分一张设计，一周上新翻倍。",
+        "image": {
+          "src": "/imgs/avatars/1.png",
+          "alt": "贴纸店设计师"
+        }
+      },
+      {
+        "name": "电商视觉负责人",
+        "role": "平台卖家",
+        "quote": "以前一张商品抠图要耗设计师一小时。Nano Banana 3 第一稿就是 RGBA PNG，14 个参考图槽位让每个 SKU 都在品牌线上。",
+        "image": {
+          "src": "/imgs/avatars/2.png",
+          "alt": "电商视觉负责人"
+        }
+      },
+      {
+        "name": "广告美术总监",
+        "role": "品牌代理公司",
+        "quote": "图层分解是关键——一张主海报拆成背景加元素，各市场版本只改文字，不用重做。Unlimited 让迭代不花积分。",
+        "image": {
+          "src": "/imgs/avatars/3.png",
+          "alt": "广告美术总监"
+        }
+      }
+    ]
+  },
+  "faq": {
+    "id": "faq",
+    "title": "常见问题",
+    "items": [
+      {
+        "question": "Nano Banana 3 是什么？",
+        "answer": "Nano Banana 3 是 Google 于 2026 年 12 月发布的图像生成与编辑模型，Oddbeam 上 40 积分一张起。它根据文字和最多 14 张参考图生成或编辑图像，输出 1K 到 8K，新增原生透明背景和 3–6 层图层分解。页面生成器背后的引擎就是 Gemini Nano Banana 3。"
+      },
+      {
+        "question": "Nano Banana 3 能免费用吗？",
+        "answer": "Unlimited 套餐订阅者免积分使用 Nano Banana 3，年付 Unlimited 同样免费。Starter 套餐每月 $29.99 含 2,500 积分——按标准 40 积分一张约可生成 62 张。"
+      },
+      {
+        "question": "Nano Banana 3 和 Nano Banana 2 / 2.1 有什么区别？",
+        "answer": "Nano Banana 3 新增 8K 输出、真实 alpha 通道透明背景、3–6 层图层分解和 14 张参考图；2.1 上限 4K、参考图四张。写实人像上部分用户仍更认可 2.1——公开的 Reddit 反馈说的正是这一点——所以做素材、拆图层、要高分辨率选 3，人像写实是全部目标时选 2.1。"
+      },
+      {
+        "question": "Nano Banana 3 和 Nano Banana Pro 该怎么选？",
+        "answer": "事实准确性优先选 Nano Banana Pro——它用 Google 搜索接地，适合商品正确、真实世界画面。需要透明背景、图层文件、最高 8K 或最多 14 张参考图就选 Nano Banana 3，同一积分池，标准 40 积分一张。"
+      },
+      {
+        "question": "Nano Banana 3 支持透明背景吗？",
+        "answer": "支持——把背景设为透明，输出就是带真实 alpha 通道的 PNG，不是假棋盘格导出。Oddbeam 工作台原样保留 alpha 通道，贴纸、图标、抠图到手即可合成。"
+      },
+      {
+        "question": "Nano Banana 3 生成的图怎么导出？",
+        "answer": "在工作台生成后，从结果面板直接下载。透明渲染返回带 alpha 通道的 PNG，其余输出通常是 JPEG——实际文件类型随文件本身携带，打开文件确认，不要只看扩展名。"
+      }
+    ]
+  },
+  "cta": {
+    "id": "cta",
+    "title": "生成即透明，交付即分层。",
+    "description": "描述一次素材需求——透明通道、图层、最高 8K 同一次渲染返回，40 积分一张。",
+    "buttons": [
+      {
+        "title": "用 Nano Banana 3 生成",
+        "url": "/create",
+        "target": "_self",
+        "icon": "Wand"
+      }
+    ],
+    "className": "landing-cta-band"
+  }
+}

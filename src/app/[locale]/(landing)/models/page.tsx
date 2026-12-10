@@ -27,6 +27,7 @@ const MODEL_ID_TO_SLUG: Record<string, string> = {
   'gpt-images-2-5-flare': 'gpt-images-2-5',
   'nano-banana-pro': 'nano-banana-pro',
   'nano-banana-2': 'nano-banana-2',
+  'nano-banana-3': 'nano-banana-3',
   'seedream-4': 'seedream-4-0',
   'seedream-5-lite': 'seedream-5-lite',
   'seedream-5-5': 'seedream-5-5',

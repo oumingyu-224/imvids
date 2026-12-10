@@ -1,6 +1,7 @@
 'use client';
 
 import { SmartIcon } from '@/shared/blocks/common/smart-icon';
+import { RichText } from '@/shared/blocks/common/rich-text';
 import { ScrollAnimation } from '@/shared/components/ui/scroll-animation';
 import { cn } from '@/shared/lib/utils';
 import { Section } from '@/shared/types/blocks/landing';
@@ -29,7 +30,7 @@ export function Features({
               {section.title}
             </h2>
             <p className="text-muted-foreground mx-auto max-w-2xl text-sm leading-6 md:text-[15px] md:leading-7">
-              {section.description}
+              <RichText text={section.description} />
             </p>
           </div>
         </ScrollAnimation>
@@ -50,7 +51,7 @@ export function Features({
                       {item.title}
                     </h3>
                     <p className="text-muted-foreground text-[13px] leading-6 md:text-sm">
-                      {item.description}
+                      <RichText text={item.description} />
                     </p>
                   </div>
                 </div>

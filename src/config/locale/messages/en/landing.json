@@ -133,6 +133,12 @@
               "group": "Image Models"
             },
             {
+              "title": "Nano Banana 3",
+              "url": "/nano-banana-3",
+              "target": "_self",
+              "group": "Image Models"
+            },
+            {
               "title": "Seedream 5.0 Lite",
               "url": "/seedream-5-lite",
               "target": "_self",
@@ -668,7 +674,7 @@
           ]
         },
         {
-          "title": "Models",
+          "title": "Video Models",
           "children": [
             {
               "title": "Seedance 2.5",
@@ -711,6 +717,16 @@
               "target": "_self"
             },
             {
+              "title": "View all models →",
+              "url": "/models",
+              "target": "_self"
+            }
+          ]
+        },
+        {
+          "title": "Image Models",
+          "children": [
+            {
               "title": "GPT Images 2.5",
               "url": "/gpt-images-2-5",
               "target": "_self"
@@ -736,6 +752,11 @@
               "target": "_self"
             },
             {
+              "title": "Nano Banana 3",
+              "url": "/nano-banana-3",
+              "target": "_self"
+            },
+            {
               "title": "Seedream 5.0 Lite",
               "url": "/seedream-5-lite",
               "target": "_self"
@@ -748,11 +769,6 @@
             {
               "title": "Grok Imagine Image",
               "url": "/grok-imagine-image",
-              "target": "_self"
-            },
-            {
-              "title": "View all models →",
-              "url": "/models",
               "target": "_self"
             }
           ]

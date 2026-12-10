@@ -101,6 +101,11 @@
         "title": "100+ 语言的文字与翻译",
         "description": "图内文字渲染准确，并支持 100+ 语言本地化——一张母版海报直接变成多语言 campaign，不用设计团队逐版重新打字。",
         "icon": "RiTranslateLine"
+      },
+      {
+        "title": "需要图层时，交给 Nano Banana 3",
+        "description": "真实透明通道、图层分解、8K 输出和最多 14 张参考图在下一代——[Nano Banana 3](/nano-banana-3) 接管这部分需求，同一积分池，40 积分一张。",
+        "icon": "RiExchangeLine"
       }
     ]
   },

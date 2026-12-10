@@ -41,6 +41,7 @@
     "seedream-5-5": "Pixel-locked multi-turn editing, up to 10 reference images, transparent PNG output",
     "nano-banana-pro": "Search-grounded, 14 reference images, 5 consistent characters, HD output",
     "nano-banana-2": "Multi-turn local editing without drift, accepts text and image input",
+    "nano-banana-3": "Transparent PNG output, 3–6 layer decomposition, up to 8K, 14 reference images",
     "nano-banana": "Accepts text and image input",
     "flux-kontext-pro": "Context-aware local editing, accepts text and image input",
     "flux-kontext-max": "Context-aware local editing, 8x faster tier",

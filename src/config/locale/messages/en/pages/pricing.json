@@ -1227,6 +1227,27 @@
           }
         },
         {
+          "name": "Nano Banana 3",
+          "category": "image",
+          "description": "Shown as 1K. Supports 1K / 2K / 4K / 8K, all included in Unlimited and eligible for the yearly flash sale; 2K / 4K / 8K cost more credits and require a paid plan.",
+          "credits": {
+            "starter-monthly": 40,
+            "standard-monthly": 40,
+            "premium-monthly": "free",
+            "starter-yearly": {
+              "original": 40,
+              "value": 4
+            },
+            "standard-yearly": {
+              "original": 40,
+              "value": 4
+            },
+            "premium-yearly": "free",
+            "starter": 40,
+            "standard": 40
+          }
+        },
+        {
           "name": "Veo 3",
           "category": "video",
           "description": "Flash sale: 100 → 10 credits. 8s videos with native audio generation.",

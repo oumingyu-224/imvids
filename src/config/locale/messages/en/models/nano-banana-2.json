@@ -101,6 +101,11 @@
         "title": "Text and translation in 100+ languages",
         "description": "In-image text renders accurately and can be localized across more than 100 languages — one poster master becomes a multilingual campaign without a design team retyping every version.",
         "icon": "RiTranslateLine"
+      },
+      {
+        "title": "When you need layers, hand off to Nano Banana 3",
+        "description": "True alpha transparency, layer decomposition, 8K output, and up to 14 reference images live in the next generation — [Nano Banana 3](/nano-banana-3) covers that side of the family, 40 credits per image on the same credit pool.",
+        "icon": "RiExchangeLine"
       }
     ]
   },

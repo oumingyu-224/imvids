@@ -143,6 +143,7 @@ export const MODEL_PAGES: Array<{
   { slug: 'gpt-images-2-5', name: 'GPT Images 2.5', category: 'image', series: 'gpt-images' },
   { slug: 'nano-banana-pro', name: 'Nano Banana Pro', category: 'image', series: 'nano-banana' },
   { slug: 'nano-banana-2', name: 'Nano Banana 2', category: 'image', series: 'nano-banana' },
+  { slug: 'nano-banana-3', name: 'Nano Banana 3', category: 'image', series: 'nano-banana' },
   { slug: 'seedream-4-0', name: 'Seedream 4.0', category: 'image', series: 'seedream' },
   { slug: 'seedream-5-lite', name: 'Seedream 5.0 Lite', category: 'image', series: 'seedream' },
   { slug: 'seedream-5-5', name: 'Seedream 5.5', category: 'image', series: 'seedream' },
@@ -208,6 +209,10 @@ export const nanoBananaProModelPageConfig = modelPageConfig('nano-banana-pro', '
 export const seedream40ModelPageConfig = modelPageConfig('seedream-4-0', 'image', 'seedream-4');
 export const fluxKontextMaxModelPageConfig = modelPageConfig('flux-kontext-max', 'image', 'flux-kontext-max');
 export const nanoBanana2ModelPageConfig = modelPageConfig('nano-banana-2', 'image', 'nano-banana-2');
+export const nanoBanana3ModelPageConfig = modelPageConfig('nano-banana-3', 'image', 'nano-banana-3');
+// Nano Banana 3 页输入框默认值留空（用户定版 2026-12-10）：defaultPromptKey 指向空 prompt 区块，
+// renderer 取到空字符串后初始值为空，placeholder 由 json generator.placeholder 提供
+nanoBanana3ModelPageConfig.defaultPromptKey = 'nano-banana-3-default-prompt';
 export const seedream5LiteModelPageConfig = modelPageConfig('seedream-5-lite', 'image', 'seedream-5-lite');
 export const seedream55ModelPageConfig = modelPageConfig('seedream-5-5', 'image', 'seedream-5-5');
 export const grokImagineImageModelPageConfig = modelPageConfig('grok-imagine-image', 'image', 'grok-imagine-image');

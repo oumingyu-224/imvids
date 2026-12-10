@@ -58,7 +58,7 @@ export function Footer({ footer }: { footer: FooterType }) {
               </div>
             </div>
 
-            <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+            <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-5">
               {navItems.map((item, idx) => (
                 <div key={idx}>
                   <div className="landing-strong mb-4 text-xs font-semibold tracking-[0.08em] uppercase">

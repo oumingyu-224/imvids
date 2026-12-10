@@ -1,6 +1,6 @@
 'use client';
 
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
   CloudUpload,
   Coins,
@@ -475,6 +475,8 @@ export function VideoGenerator({
     setGenerationStartTime(null);
     setTaskStatus(null);
   }, []);
+  // 同一任务只弹一次结果 toast：并发轮询请求各自拿到 SUCCESS 时防止重复弹窗
+  const toastShownTaskIdsRef = useRef<Set<string>>(new Set());
 
   const pollTaskStatus = useCallback(
     async (id: string) => {
@@ -537,7 +539,10 @@ export function VideoGenerator({
 
         if (currentStatus === AITaskStatus.SUCCESS) {
           if (videoUrls.length === 0) {
-            toast.error('The provider returned no videos. Please retry.');
+            if (!toastShownTaskIdsRef.current.has(task.id)) {
+              toastShownTaskIdsRef.current.add(task.id);
+              toast.error('The provider returned no videos. Please retry.');
+            }
           } else {
             setGeneratedVideos(
               videoUrls.map((url, index) => ({
@@ -548,7 +553,10 @@ export function VideoGenerator({
                 prompt: task.prompt ?? undefined,
               }))
             );
-            toast.success('Video generated successfully');
+            if (!toastShownTaskIdsRef.current.has(task.id)) {
+              toastShownTaskIdsRef.current.add(task.id);
+              toast.success('Video generated successfully');
+            }
           }
 
           setProgress(100);
@@ -557,9 +565,12 @@ export function VideoGenerator({
         }
 
         if (currentStatus === AITaskStatus.FAILED) {
-          const errorMessage =
-            parsedResult?.errorMessage || 'Generate video failed';
-          toast.error(errorMessage);
+          if (!toastShownTaskIdsRef.current.has(task.id)) {
+            toastShownTaskIdsRef.current.add(task.id);
+            const errorMessage =
+              parsedResult?.errorMessage || 'Generate video failed';
+            toast.error(errorMessage);
+          }
           resetTaskState();
 
           fetchUserCredits();

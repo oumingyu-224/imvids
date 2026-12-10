@@ -112,7 +112,7 @@
       },
       {
         "title": "和 Nano Banana Pro 的分工",
-        "description": "Pro 是搜素接地的事实准确档，适合对真实性要求高的画面；Nano Banana 3 是图层和透明背景档。两者和全部图片模型一起在 [AI Image Generator](/ai-image-generator) 里，共用一个积分池。",
+        "description": "[Nano Banana Pro](/nano-banana-pro) 是搜索接地的事实准确档，适合对真实性要求高的画面；Nano Banana 3 是图层和透明背景档。两者和全部图片模型一起在 [AI Image Generator](/ai-image-generator) 里，共用一个积分池。",
         "icon": "RiProhibited2Line"
       }
     ]

@@ -341,13 +341,13 @@
         "prompt": "From the athlete photo in the top panel, generate close-up detail shots of the green and gold football boot — embroidered logo, sole studs, laces — plus two full-body action frames of the same athlete sprinting and heading a ball, keep the dark green and gold palette and the motion-blur energy consistent across all shots"
       },
       {
-        "title": "YouTube 缩略图·醒目标题字",
-        "description": "图片 · Nano Banana Pro",
+        "title": "透明背景异形贴纸",
+        "description": "图片 · Nano Banana 3",
         "image": {
-          "src": "/imgs/showcases/10.jpeg",
-          "alt": "YouTube 缩略图·醒目标题字 (图片 · Nano Banana Pro)"
+          "src": "https://r2.oddbeam.com/uploads/kie/image/3a25bc35-73ad-4de7-976d-17db57dcccf3.png",
+          "alt": "透明背景异形贴纸 (图片 · Nano Banana 3)"
         },
-        "prompt": "A high-energy YouTube thumbnail: two excited creators point at a monitor showing a model review slide with banana example images, bold yellow and red display text top-left and bottom-right, emoji accents, studio background with cameras and softbox lights, crisp legible typography, high contrast"
+        "prompt": "一张橙色猫咪抱咖啡杯的异形贴纸，透明背景，粗描边，鲜艳扁平配色"
       }
     ]
   },

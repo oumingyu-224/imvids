@@ -317,6 +317,8 @@ export function ImageGenerator({
   );
   const [isMounted, setIsMounted] = useState(false);
   const savedTaskIdsRef = useRef<Set<string>>(new Set());
+  // 同一任务只弹一次结果 toast：并发轮询请求各自拿到 SUCCESS 时防止重复弹窗
+  const toastShownTaskIdsRef = useRef<Set<string>>(new Set());
   const [isLoadingCredits, setIsLoadingCredits] = useState(false);
   const [availableProviders, setAvailableProviders] = useState<string[]>([]);
   const [isLoadingProviders, setIsLoadingProviders] = useState(true);
@@ -785,7 +787,10 @@ export function ImageGenerator({
 
         if (currentStatus === AITaskStatus.SUCCESS) {
           if (imageUrls.length === 0) {
-            toast.error(t('errors.provider_returned_no_images'));
+            if (!toastShownTaskIdsRef.current.has(task.id)) {
+              toastShownTaskIdsRef.current.add(task.id);
+              toast.error(t('errors.provider_returned_no_images'));
+            }
           } else {
             const images = imageUrls.map((url, index) => ({
               id: `${task.id}-${index}`,
@@ -807,7 +812,10 @@ export function ImageGenerator({
                 task.prompt ?? prompt
               );
             }
-            toast.success(t('success.generated_successfully'));
+            if (!toastShownTaskIdsRef.current.has(task.id)) {
+              toastShownTaskIdsRef.current.add(task.id);
+              toast.success(t('success.generated_successfully'));
+            }
           }
 
           setProgress(100);
@@ -816,9 +824,12 @@ export function ImageGenerator({
         }
 
         if (currentStatus === AITaskStatus.FAILED) {
-          const errorMessage =
-            parsedResult?.errorMessage || 'Generate image failed';
-          toast.error(errorMessage);
+          if (!toastShownTaskIdsRef.current.has(task.id)) {
+            toastShownTaskIdsRef.current.add(task.id);
+            const errorMessage =
+              parsedResult?.errorMessage || 'Generate image failed';
+            toast.error(errorMessage);
+          }
           resetTaskState();
 
           fetchUserCredits();

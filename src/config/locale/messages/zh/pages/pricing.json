@@ -696,7 +696,7 @@
           "name": "Seedance 2.5",
           "category": "video",
           "badge": "NEW",
-          "description": "显示 480p 4 秒价格。按秒计费，年费用户享受最高六折优惠。所有套餐均需消耗积分。",
+          "description": "显示 480p 5 秒价格。按秒计费，年费用户享受最高六折优惠。所有套餐均需消耗积分。",
           "credits": {
             "starter-monthly": 160,
             "standard-monthly": {
@@ -847,7 +847,7 @@
         {
           "name": "Gemini Omni Flash 1.1",
           "category": "video",
-          "description": "展示720p、4 秒价格:55积分。4/6/8/10秒标准价在360p/720p/1080p 下为55/75/90/110积分，在4K下为125/145/165/180积分。视频参考模式在360p/720p/1080p下为145积分，4K为215积分。所有套餐均需消耗SOTA积分，折扣后均为整数积分。",
+          "description": "展示360p、5秒价格:55积分。4/6/8/10秒标准价在360p下为44/66/88/110积分，在720p下为88/132/176/220积分，在1080p下为176/264/352/440积分，在4K下为352/528/704/880积分。视频参考模式在360p/720p/1080p下为145积分，4K为215积分。所有套餐均需消耗SOTA积分，折扣后均为整数积分。",
           "credits": {
             "starter-monthly": 55,
             "standard-monthly": {
@@ -877,7 +877,7 @@
         {
           "name": "Gemini Omni",
           "category": "video",
-          "description": "展示720p/1080p、4秒价格:55积分。4/6/8/10秒标准价在720p/1080p下为55/75/90/110积分，在4K下为125/145/165/180积分。视频参考模式在720p/1080p下为145积分，4K为215积分。付费用户创建Audio和Character 免费。所有套餐均需消耗 SOTA积分，折扣后均为整数积分",
+          "description": "展示720p、5秒价格:55积分。4/6/8/10秒标准价在720p下为44/66/88/110积分，在1080p下为88/132/176/220积分，在4K下为176/264/352/440积分。视频参考模式在720p/1080p下为145积分，4K为215积分。付费用户创建Audio和Character 免费。所有套餐均需消耗 SOTA积分，折扣后均为整数积分",
           "credits": {
             "starter-monthly": 55,
             "standard-monthly": {
@@ -908,7 +908,7 @@
           "name": "Wan 3.0",
           "category": "video",
           "badge": "SOTA",
-          "description": "显示 480p 5 秒价格。基础费率：480p 每秒 8 积分、720p 每秒 14 积分、1080p 每秒 27 积分。参考视频模式按输入与输出总时长计费。所有套餐均需消耗积分。",
+          "description": "显示 480p 5 秒价格。基础费率：480p 每秒 8 积分、720p 每秒 16 积分、1080p 每秒 32 积分。参考视频模式按输入与输出总时长计费。所有套餐均需消耗积分。",
           "credits": {
             "starter-monthly": 40,
             "standard-monthly": {
@@ -967,10 +967,100 @@
           }
         },
         {
+          "name": "Grok Imagine Video",
+          "category": "video",
+          "description": "显示 480p 5 秒价格。基础费率：480p 每秒 8 积分、720p 每秒 16 积分、1080p 每秒 32 积分。",
+          "credits": {
+            "starter-monthly": 40,
+            "standard-monthly": {
+              "original": 40,
+              "value": 32
+            },
+            "premium-monthly": {
+              "original": 40,
+              "value": 20
+            },
+            "starter-yearly": {
+              "original": 40,
+              "value": 32
+            },
+            "standard-yearly": {
+              "original": 40,
+              "value": 28
+            },
+            "premium-yearly": {
+              "original": 40,
+              "value": 16
+            },
+            "starter": 40,
+            "standard": 40
+          }
+        },
+        {
+          "name": "HappyWan",
+          "category": "video",
+          "description": "显示 480p 5 秒价格。基础费率：480p 每秒 20 积分、720p 每秒 40 积分、1080p 每秒 80 积分。",
+          "credits": {
+            "starter-monthly": 100,
+            "standard-monthly": {
+              "original": 100,
+              "value": 80
+            },
+            "premium-monthly": {
+              "original": 100,
+              "value": 50
+            },
+            "starter-yearly": {
+              "original": 100,
+              "value": 80
+            },
+            "standard-yearly": {
+              "original": 100,
+              "value": 70
+            },
+            "premium-yearly": {
+              "original": 100,
+              "value": 40
+            },
+            "starter": 100,
+            "standard": 100
+          }
+        },
+        {
+          "name": "HappyWan Prime",
+          "category": "video",
+          "description": "显示 480p 5 秒价格。基础费率：480p 每秒 25 积分、720p 每秒 50 积分、1080p 每秒 100 积分。",
+          "credits": {
+            "starter-monthly": 125,
+            "standard-monthly": {
+              "original": 125,
+              "value": 100
+            },
+            "premium-monthly": {
+              "original": 125,
+              "value": 63
+            },
+            "starter-yearly": {
+              "original": 125,
+              "value": 100
+            },
+            "standard-yearly": {
+              "original": 125,
+              "value": 88
+            },
+            "premium-yearly": {
+              "original": 125,
+              "value": 50
+            },
+            "starter": 125,
+            "standard": 125
+          }
+        },
+        {
           "name": "MiniMax H3",
           "category": "video",
           "badge": "SOTA",
-          "description": "显示 768P 5 秒价格。基础费率为 768P 每秒 20 积分、2K 每秒 30 积分。所有付费套餐均需消耗积分；月 Pro 八折、月 Unlimited 五折，年费最高享 60% 折扣。前 5 张参考图片免费，之后每张额外收取 5 积分且不参与折扣。",
+          "description": "显示 768P 5 秒价格。基础费率为 768P 每秒 20 积分、2K 每秒 40 积分。所有付费套餐均需消耗积分；月 Pro 八折、月 Unlimited 五折，年费最高享 60% 折扣。前 5 张参考图片免费，之后每张额外收取 5 积分且不参与折扣。",
           "credits": {
             "starter-monthly": 100,
             "standard-monthly": {
@@ -1030,7 +1120,7 @@
         {
           "name": "LTX 2.5 Fast",
           "category": "video",
-          "description": "显示 720p 5 秒价格。基础费率为 720p 每秒 8 积分、1080p 每秒 16 积分、2K 每秒 24 积分、4K 每秒 48 积分。LTX 4K 在所有套餐（包括 Unlimited）均需消耗 SOTA 积分。",
+          "description": "显示 480p 5 秒价格。基础费率为 480p 每秒 8 积分、720p 每秒 16 积分、1080p 每秒 32 积分。",
           "credits": {
             "starter-monthly": 40,
             "standard-monthly": 40,
@@ -1114,7 +1204,7 @@
         {
           "name": "PixVerse V6",
           "category": "video",
-          "description": "显示 720p 5 秒价格。Unlimited 用户：360p 不超过 14 秒、540p 不超过 12 秒、720p 不超过 10 秒、1080p 不超过 8 秒包含在无限使用内；超出后需消耗 SOTA 积分。",
+          "description": "显示 360p 5 秒价格。Unlimited 用户：360p 不超过 14 秒、540p 不超过 12 秒、720p 不超过 10 秒、1080p 不超过 8 秒包含在无限使用内；超出后需消耗 SOTA 积分。",
           "credits": {
             "starter-monthly": 70,
             "standard-monthly": 70,

@@ -46,6 +46,8 @@ const MODEL_NAME_MAP: Record<string, string> = {
   'veo-3-1-basic': 'Veo 3.1 Basic',
   'veo-3-premium': 'Veo 3 Premium',
   'veo-3-basic': 'Veo 3 Basic',
+  'happywan-prime': 'HappyWan Prime',
+  'happywan': 'HappyWan',
   'wan-3-0-prime': 'Wan 3.0 Prime',
   'wan-3-0': 'Wan 3.0',
   'wan-2-5': 'Wan 2.5',
@@ -187,28 +189,14 @@ export function calcSeedream55RawCredits(
   return sizeCredits + refCount * SEEDREAM_5_5_REF_IMAGE_CREDITS;
 }
 
-/** 视频分辨率档位序（每升一档积分 ×2）；基准为各模型 resolutionOptions 的第一档 */
-const RESOLUTION_ORDER = [
-  '360p',
-  '480p',
-  '480P',
-  '540p',
-  '720p',
-  '768P',
-  '1080p',
-  '1080P',
-  '2K',
-  '4k',
-  '4K',
-];
-
-/** 分辨率相对基准档的倍率（2^档差） */
+/** 分辨率相对基准档的倍率：在模型自身档位列表内算序位，每升一档 ×2（21 号规则第二节） */
 export function getResolutionMultiplier(
   resolution: string,
-  baseResolution: string
+  baseResolution: string,
+  resolutionOptions: string[]
 ): number {
-  const idx = RESOLUTION_ORDER.indexOf(resolution);
-  const baseIdx = RESOLUTION_ORDER.indexOf(baseResolution);
+  const idx = resolutionOptions.indexOf(resolution);
+  const baseIdx = resolutionOptions.indexOf(baseResolution);
   if (idx < 0 || baseIdx < 0) return 1;
   return Math.pow(2, idx - baseIdx);
 }

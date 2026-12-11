@@ -80,12 +80,14 @@ export function calcVideoCostCredits(
   const showResolution = !!config?.params?.resolutionField;
   const showDuration = !!config?.params?.durationField;
 
-  const baseResolution =
-    config?.params?.resolutionOptions?.[0] ?? VIDEO_RESOLUTION_OPTIONS[0];
+  const resolutionOptions =
+    config?.params?.resolutionOptions ?? VIDEO_RESOLUTION_OPTIONS;
+  const baseResolution = resolutionOptions[0];
   const resMultiplier = showResolution
     ? getResolutionMultiplier(
         String(options?.[config!.params!.resolutionField!] ?? ''),
-        baseResolution
+        baseResolution,
+        resolutionOptions
       )
     : 1;
 

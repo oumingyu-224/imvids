@@ -22,6 +22,7 @@ const MODEL_ID_TO_SLUG: Record<string, string> = {
   'veo-3-1-premium': 'veo-3-1',
   'kling-2-5': 'kling-2-5',
   'wan-3-0': 'wan-3-0',
+  'happywan': 'happywan',
   'gemini-omni': 'gemini-omni',
   'runway-gen-4': 'runway-gen-4',
   'gpt-images-2-5-flare': 'gpt-images-2-5',

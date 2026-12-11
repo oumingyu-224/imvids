@@ -374,7 +374,11 @@ export function VideoGenerator({
     const baseCredits = getBaseCredits(model) ?? 40;
     const baseResolution = availableResolutionOptions[0] ?? '480p';
     const resMultiplier = showResolution
-      ? getResolutionMultiplier(videoResolution, baseResolution)
+      ? getResolutionMultiplier(
+          videoResolution,
+          baseResolution,
+          availableResolutionOptions
+        )
       : 1;
     const seconds = showDuration ? Math.ceil(videoDuration) : 5;
     const raw = (baseCredits / 5) * seconds * resMultiplier;

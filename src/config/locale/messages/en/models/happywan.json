@@ -1,0 +1,203 @@
+{
+  "metadata": {
+    "title": "HappyWan — 45-Second AI Video with Native Audio | Oddbeam",
+    "description": "Generate HappyWan videos up to 45 seconds in one take with native dialogue, music and SFX — reference images hold the cast, 480P-1080P, from 100 credits."
+  },
+  "generator": {
+    "title": "HappyWan Video Generator",
+    "placeholder": "Describe your idea..."
+  },
+  "happywan-default-prompt": {
+    "id": "happywan-default-prompt",
+    "items": [
+      {
+        "prompt": "A 45-second one-take scene: a young chef closes up her noodle shop at night — wiping the counter, chatting with the last customer, stepping out into the rain and looking back at the lit sign. Dialogue in Mandarin, rain and sizzle ambience, warm practical lights, handheld feel, 1080P."
+      }
+    ]
+  },
+  "hero": {
+    "id": "hero",
+    "title": "HappyWan Video Generator",
+    "description": "Forty-five seconds, one take, sound included. HappyWan is Alibaba's all-in-one video model built by the Wan and HappyHorse teams: a single generation runs 2 to 45 seconds with dialogue, music and sound effects rendered alongside the picture — no stitching, no dubbing pass. Anchor the cast with reference images, direct multi-shot scenes by timestamp, and pick 480P, 720P or 1080P from 100 credits.",
+    "trust_items": [
+      "2-45s in one generation · 24fps",
+      "Native dialogue, music & SFX",
+      "480P/720P/1080P · from 100 credits"
+    ],
+    "buttons": [
+      {
+        "title": "Generate with HappyWan",
+        "icon": "Zap",
+        "url": "/create",
+        "target": "_self",
+        "variant": "default"
+      }
+    ],
+    "show_avatars": false,
+    "show_award": false,
+    "background_image": {
+      "src": "",
+      "alt": "hero"
+    }
+  },
+  "usage": {
+    "block": "features-step",
+    "id": "usage",
+    "title": "From Script Beat to Finished Scene",
+    "description": "The one-take workflow on HappyWan:",
+    "image": {
+      "src": "/imgs/features/1.png",
+      "alt": "usage"
+    },
+    "image_position": "left",
+    "text_align": "center",
+    "items": [
+      {
+        "title": "Write the Timeline, Not Just a Prompt",
+        "description": "Sketch the scene as timestamped beats — [00:00-00:15] the argument, [00:15-00:30] the chase — and assign one camera move per shot. Prompts run up to 25,000 characters, so a full shot list fits in one brief.",
+        "image": {
+          "src": "/imgs/features/5.png",
+          "alt": "usage"
+        }
+      },
+      {
+        "title": "Anchor the Cast with References",
+        "description": "Upload reference images for faces, outfits, props and locations — bind each one in the prompt as @Image1, @Image2 — and the model keeps them consistent across every beat of the 45 seconds.",
+        "image": {
+          "src": "/imgs/features/6.png",
+          "alt": "usage"
+        }
+      },
+      {
+        "title": "Pick Length and Resolution",
+        "description": "Set duration from 2 to 45 seconds — or leave it to the model's smart duration — then choose 480P, 720P or 1080P in 16:9, 4:3, 1:1, 3:4 or 9:16. Sound renders with the picture by default.",
+        "image": {
+          "src": "/imgs/features/7.png",
+          "alt": "usage"
+        }
+      },
+      {
+        "title": "Generate the Whole Scene Once",
+        "description": "One run returns the finished clip with dialogue, music and sound effects already on the track — 24fps, ready to post. When a scene needs its own voice lines, write them into the timeline and the model performs them.",
+        "image": {
+          "src": "/imgs/features/8.png",
+          "alt": "usage"
+        }
+      }
+    ]
+  },
+  "features": {
+    "id": "features",
+    "title": "Why Long Scenes Go to HappyWan",
+    "description": "What a single 45-second pass buys you over stitched short clips:",
+    "items": [
+      {
+        "title": "45 seconds beats stitched clips",
+        "description": "One generation runs the whole timeline instead of chaining 5-second cuts — subjects, sets and color grading stay locked from first frame to last, because the model plans the entire 2-45 seconds in a single pass. See how [Wan 3.0](/wan-3-0) handles 30-second takes for comparison.",
+        "icon": "RiTimerLine"
+      },
+      {
+        "title": "Sound is generated, not added",
+        "description": "Dialogue with lip-sync, background music and grounded sound effects render together with the picture — dozens of languages and regional accents supported. Audio on or off is the same price, so silent drafts cost nothing extra.",
+        "icon": "RiVolumeUpLine"
+      },
+      {
+        "title": "Multi-shot scenes on a timeline",
+        "description": "One take or a cut sequence — direct it by shot number or timestamp, and references bind per shot with @Image tags. A 45-second piece arrives as an edit, not footage to assemble.",
+        "icon": "RiFilmLine"
+      },
+      {
+        "title": "References hold the world together",
+        "description": "The model takes up to 70 references in one request — 50 images, 10 videos and 10 audio clips upstream; reference images upload right in the Oddbeam editor. Faces, products and locations stay themselves across all 45 seconds.",
+        "icon": "RiTeamLine"
+      },
+      {
+        "title": "Priced per second, your resolution",
+        "description": "480P runs 20 credits per second, 720P 40, 1080P 80 — a 5-second 480P clip is 100 credits, the same clip at 1080P is 400. Pick the tier the deliverable needs, scene by scene.",
+        "icon": "Ri4KLine"
+      }
+    ]
+  },
+  "testimonials": {
+    "id": "testimonials",
+    "title": "For Scenes That Need the Whole Take",
+    "description": "Teams whose deliverable is a finished scene, not footage to assemble.",
+    "items": [
+      {
+        "name": "Short Film Director",
+        "role": "Indie Studio",
+        "quote": "The 45-second closing scene used to be four renders stitched in the edit with a separate score pass. On HappyWan it came back as one clip — dialogue, rain ambience and music already on it — at 900 credits for the 1080P take.",
+        "image": {
+          "src": "/imgs/avatars/1.png",
+          "alt": "Short Film Director"
+        }
+      },
+      {
+        "name": "Ad Producer",
+        "role": "Agency Production",
+        "quote": "Reference images locked the bottle, the bar set and the presenter's outfit across a 30-second spot. The client's revision notes stopped mentioning 'the label looks different in shot three'.",
+        "image": {
+          "src": "/imgs/avatars/2.png",
+          "alt": "Ad Producer"
+        }
+      },
+      {
+        "name": "Social Content Lead",
+        "role": "Media Brand",
+        "quote": "We draft at 480P — 20 credits a second, so a 10-second sketch is 200 — and only re-render the keeper takes at 1080P. The dialogue tracks come out usable, which never happened with silent renders.",
+        "image": {
+          "src": "/imgs/avatars/3.png",
+          "alt": "Social Content Lead"
+        }
+      }
+    ]
+  },
+  "faq": {
+    "id": "faq",
+    "title": "FAQ",
+    "items": [
+      {
+        "question": "How much does HappyWan cost per video?",
+        "answer": "HappyWan is billed per second: 480P costs 20 credits per second, 720P 40 and 1080P 80 — so a 5-second 480P clip is 100 credits and a 45-second one is 900. Unlimited plan subscribers pay 50 for the 100-credit tier monthly and 40 yearly. The Starter plan's 2,500 monthly credits cover about 25 five-second 480P clips."
+      },
+      {
+        "question": "What is HappyWan?",
+        "answer": "HappyWan is Alibaba's all-in-one AI video model, launched December 8, 2026 and built jointly by the Wan and HappyHorse teams. It generates 2 to 45 seconds of video in a single pass with native audio — dialogue, music and sound effects — at up to 1080P, accepting up to 70 multimodal references."
+      },
+      {
+        "question": "What is the difference between HappyWan and HappyWan Prime?",
+        "answer": "Same creative engine, different speed and price. Both generate up to 45 seconds at 480P-1080P with native audio and 70-reference input. HappyWan Prime runs on faster inference at a higher rate — 125 credits per 5-second 480P clip versus 100 on the standard tier."
+      },
+      {
+        "question": "How long can HappyWan videos be?",
+        "answer": "Each generation runs 2 to 45 seconds, chosen per second or left to the model's smart duration, at 24fps. One 45-second pass is a complete scene — the length most models reach only by stitching several shorter clips together."
+      },
+      {
+        "question": "Does HappyWan generate audio with the video?",
+        "answer": "Yes — dialogue with lip-sync, multi-part background music and grounded sound effects render natively with the picture, in dozens of languages and regional accents. Audio is on by default and costs the same whether you keep it or mute it."
+      },
+      {
+        "question": "How many references can HappyWan take?",
+        "answer": "Up to 70 per request upstream: 50 images, 10 videos and 10 audio clips, each bound in the prompt as @Image1, @Video1 or @Audio1. On Oddbeam you upload reference images directly in the editor; prompts run up to 25,000 characters so the binding and direction live in one brief."
+      },
+      {
+        "question": "What is the difference between HappyWan and Wan 3.0?",
+        "answer": "HappyWan is the newer joint model from the Wan and HappyHorse teams: it extends the single take from 30 to 45 seconds and adds native multi-language audio with lip-sync. [Wan 3.0](/wan-3-0) remains the pick for document-to-video work — and note HappyWan does not auto-rewrite prompts, a convenience Wan 3.0 does offer."
+      }
+    ]
+  },
+  "cta": {
+    "id": "cta",
+    "title": "One Take. 45 Seconds. Sound On.",
+    "description": "Direct the whole scene in one brief — reference images hold the cast, native audio rides the picture, from 100 credits on HappyWan.",
+    "buttons": [
+      {
+        "title": "Generate with HappyWan",
+        "url": "/create",
+        "target": "_self",
+        "icon": "Wand"
+      }
+    ],
+    "className": "landing-cta-band"
+  }
+}

@@ -137,6 +137,7 @@ export const MODEL_PAGES: Array<{
   { slug: 'veo-3-1', name: 'Veo 3.1', category: 'video', series: 'veo' },
   { slug: 'kling-2-5', name: 'Kling 2.5', category: 'video', series: 'kling' },
   { slug: 'wan-3-0', name: 'Wan 3.0', category: 'video', series: 'wan' },
+  { slug: 'happywan', name: 'HappyWan', category: 'video', series: 'happywan' },
   { slug: 'gemini-omni', name: 'Gemini Omni', category: 'video', series: 'gemini-omni' },
   { slug: 'runway-gen-4', name: 'Runway Gen 4', category: 'video', series: 'runway' },
   // —— 图片模型 ——
@@ -192,6 +193,9 @@ export const kling25ModelPageConfig = modelPageConfig('kling-2-5', 'video', 'kli
   'runway-gen-4',
 ]);
 export const wan30ModelPageConfig = modelPageConfig('wan-3-0', 'video', 'wan-3-0');
+export const happywanModelPageConfig = modelPageConfig('happywan', 'video', 'happywan');
+// 模型页输入框默认提示词：指向页面 json 的私有区块（260308 定，照玩法页机制，不留全站默认）
+happywanModelPageConfig.defaultPromptKey = 'happywan-default-prompt';
 export const geminiOmniModelPageConfig = modelPageConfig('gemini-omni', 'video', 'gemini-omni');
 // 模型页输入框默认提示词：指向页面 json 的私有区块（260308 定，照玩法页机制，不留全站默认）
 geminiOmniModelPageConfig.defaultPromptKey = 'gemini-omni-default-prompt';

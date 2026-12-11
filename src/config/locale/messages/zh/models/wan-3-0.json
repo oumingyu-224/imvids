@@ -106,6 +106,11 @@
         "title": "30 秒故事的最低单价",
         "description": "每条 40 积分——Unlimited 20、年付 16——音频逐条开关。在 30 秒档模型里，Wan 3.0 是你敢拿来放开试的那一个。",
         "icon": "RiPriceTagLine"
+      },
+      {
+        "title": "30 秒不够用了？",
+        "description": "场景需要更长的镜头，或要角色开口说话，[HappyWan](/happywan) 用同一套参考驱动流程跑到 45 秒，原生音频随画面一起渲染。",
+        "icon": "RiArrowRightLine"
       }
     ]
   },

@@ -106,6 +106,11 @@
         "title": "The lowest rate per 30-second story",
         "description": "40 credits per clip — 20 on Unlimited, 16 yearly — with audio on or off per generation. Among 30-second-class models, Wan 3.0 is the one you can afford to explore with.",
         "icon": "RiPriceTagLine"
+      },
+      {
+        "title": "Outgrowing 30 seconds?",
+        "description": "When a scene needs a longer take or dialogue on the track, [HappyWan](/happywan) runs the same reference-driven workflow up to 45 seconds with native audio rendered in.",
+        "icon": "RiArrowRightLine"
       }
     ]
   },

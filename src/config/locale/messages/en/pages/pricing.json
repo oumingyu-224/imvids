@@ -664,7 +664,7 @@
           "name": "Seedance 2.5",
           "category": "video",
           "badge": "NEW",
-          "description": "Shows 480p 4s price.",
+          "description": "Shows 480p 5s price.",
           "credits": {
             "starter-monthly": 160,
             "standard-monthly": {
@@ -815,7 +815,7 @@
         {
           "name": "Gemini Omni Flash 1.1",
           "category": "video",
-          "description": "720p 4s shown: 55 credits. Standard prices for 4/6/8/10s are 55/75/90/110 credits at 360p/720p/1080p and 125/145/165/180 at 4K. Video reference costs 145 credits at 360p/720p/1080p or 215 at 4K. SOTA credits are required on every plan; discounted totals are whole credits.",
+          "description": "360p 5s shown: 55 credits. Standard prices for 4/6/8/10s are 44/66/88/110 credits at 360p, 88/132/176/220 at 720p, 176/264/352/440 at 1080p and 352/528/704/880 at 4K. Video reference costs 145 credits at 360p/720p/1080p or 215 at 4K. SOTA credits are required on every plan; discounted totals are whole credits.",
           "credits": {
             "starter-monthly": 55,
             "standard-monthly": {
@@ -845,7 +845,7 @@
         {
           "name": "Gemini Omni",
           "category": "video",
-          "description": "720p/1080p 4s shown: 55 credits. Standard prices for 4/6/8/10s are 55/75/90/110 credits at 720p/1080p and 125/145/165/180 at 4K. Video reference costs 145 credits at 720p/1080p or 215 at 4K. Audio and Character creation are free for paid users. SOTA credits are required on every plan; discounted totals are whole credits.",
+          "description": "720p 5s shown: 55 credits. Standard prices for 4/6/8/10s are 44/66/88/110 credits at 720p, 88/132/176/220 at 1080p and 176/264/352/440 at 4K. Video reference costs 145 credits at 720p/1080p or 215 at 4K. Audio and Character creation are free for paid users. SOTA credits are required on every plan; discounted totals are whole credits.",
           "credits": {
             "starter-monthly": 55,
             "standard-monthly": {
@@ -876,7 +876,7 @@
           "name": "Wan 3.0",
           "category": "video",
           "badge": "SOTA",
-          "description": "Shows 480p 5s price. Base rate: 480p 8 credits/s, 720p 14 credits/s, 1080p 27 credits/s. Reference-video mode bills input + output duration.",
+          "description": "Shows 480p 5s price. Base rate: 480p 8 credits/s, 720p 16 credits/s, 1080p 32 credits/s. Reference-video mode bills input + output duration.",
           "credits": {
             "starter-monthly": 40,
             "standard-monthly": {
@@ -935,10 +935,100 @@
           }
         },
         {
+          "name": "Grok Imagine Video",
+          "category": "video",
+          "description": "Shows 480p 5s price. Base rate: 480p 8 credits/s, 720p 16 credits/s, 1080p 32 credits/s.",
+          "credits": {
+            "starter-monthly": 40,
+            "standard-monthly": {
+              "original": 40,
+              "value": 32
+            },
+            "premium-monthly": {
+              "original": 40,
+              "value": 20
+            },
+            "starter-yearly": {
+              "original": 40,
+              "value": 32
+            },
+            "standard-yearly": {
+              "original": 40,
+              "value": 28
+            },
+            "premium-yearly": {
+              "original": 40,
+              "value": 16
+            },
+            "starter": 40,
+            "standard": 40
+          }
+        },
+        {
+          "name": "HappyWan",
+          "category": "video",
+          "description": "Shows 480p 5s price. Base rate: 480p 20 credits/s, 720p 40 credits/s, 1080p 80 credits/s.",
+          "credits": {
+            "starter-monthly": 100,
+            "standard-monthly": {
+              "original": 100,
+              "value": 80
+            },
+            "premium-monthly": {
+              "original": 100,
+              "value": 50
+            },
+            "starter-yearly": {
+              "original": 100,
+              "value": 80
+            },
+            "standard-yearly": {
+              "original": 100,
+              "value": 70
+            },
+            "premium-yearly": {
+              "original": 100,
+              "value": 40
+            },
+            "starter": 100,
+            "standard": 100
+          }
+        },
+        {
+          "name": "HappyWan Prime",
+          "category": "video",
+          "description": "Shows 480p 5s price. Base rate: 480p 25 credits/s, 720p 50 credits/s, 1080p 100 credits/s.",
+          "credits": {
+            "starter-monthly": 125,
+            "standard-monthly": {
+              "original": 125,
+              "value": 100
+            },
+            "premium-monthly": {
+              "original": 125,
+              "value": 63
+            },
+            "starter-yearly": {
+              "original": 125,
+              "value": 100
+            },
+            "standard-yearly": {
+              "original": 125,
+              "value": 88
+            },
+            "premium-yearly": {
+              "original": 125,
+              "value": 50
+            },
+            "starter": 125,
+            "standard": 125
+          }
+        },
+        {
           "name": "MiniMax H3",
           "category": "video",
           "badge": "SOTA",
-          "description": "Shows 768P 5s price. Base rate: 768P 20 credits/s, 2K 30 credits/s. Credits required on all paid plans; monthly Pro 20% off, monthly Unlimited 50% off, up to 60% off on yearly. First 5 reference images free, then 5 credits each (no plan discounts).",
+          "description": "Shows 768P 5s price. Base rate: 768P 20 credits/s, 2K 40 credits/s. Credits required on all paid plans; monthly Pro 20% off, monthly Unlimited 50% off, up to 60% off on yearly. First 5 reference images free, then 5 credits each (no plan discounts).",
           "credits": {
             "starter-monthly": 100,
             "standard-monthly": {
@@ -998,7 +1088,7 @@
         {
           "name": "LTX 2.5 Fast",
           "category": "video",
-          "description": "Shows 720p 5s price. Base rate: 720p 8 credits/s, 1080p 16 credits/s, 2K 24 credits/s, 4K 48 credits/s. LTX 4K requires SOTA credits on all plans including Unlimited.",
+          "description": "Shows 480p 5s price. Base rate: 480p 8 credits/s, 720p 16 credits/s, 1080p 32 credits/s.",
           "credits": {
             "starter-monthly": 40,
             "standard-monthly": 40,
@@ -1082,7 +1172,7 @@
         {
           "name": "PixVerse V6",
           "category": "video",
-          "description": "Shows 720p 5s price. Unlimited users: 360p up to 14s, 540p up to 12s, 720p up to 10s, 1080p up to 8s included in unlimited usage; beyond that SOTA credits apply.",
+          "description": "Shows 360p 5s price. Unlimited users: 360p up to 14s, 540p up to 12s, 720p up to 10s, 1080p up to 8s included in unlimited usage; beyond that SOTA credits apply.",
           "credits": {
             "starter-monthly": 70,
             "standard-monthly": 70,

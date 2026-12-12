@@ -343,7 +343,7 @@
       },
       {
         "title": "图中文字与透明背景",
-        "description": "GPT Images 2.5 支持可靠的图中文字渲染与透明底输出，海报、贴纸、Logo 辅助图直接可用。",
+        "description": "GPT Images 2.5 支持可靠的图中文字渲染与透明底输出，海报、贴纸、Logo 辅助图直接可用。 现成用例：Oddbeam 上的 [AI Christmas Card](/ai-christmas-card)。",
         "icon": "Layers"
       },
       {

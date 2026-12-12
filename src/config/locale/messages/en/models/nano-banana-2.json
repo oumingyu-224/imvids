@@ -84,7 +84,7 @@
     "items": [
       {
         "title": "Ten rounds later, still on model",
-        "description": "Teams editing in Figma and Weavy report it stays responsive to direction after many rounds of edits — the failure mode where every pass degrades the image is exactly what this model was built against.",
+        "description": "Teams editing in Figma and Weavy report it stays responsive to direction after many rounds of edits — the failure mode where every pass degrades the image is exactly what this model was built against. One ready-made use: the [AI Christmas Card](/ai-christmas-card) workflow on Oddbeam.",
         "icon": "RiChatCheckLine"
       },
       {

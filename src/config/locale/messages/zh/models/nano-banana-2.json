@@ -84,7 +84,7 @@
     "items": [
       {
         "title": "改到第十轮，还在模型上",
-        "description": "在 Figma 和 Weavy 里使用它的团队反馈：多轮修改之后模型依然「听指挥」——每一轮都让画面变差的通病，正是这个模型要对抗的东西。",
+        "description": "在 Figma 和 Weavy 里使用它的团队反馈：多轮修改之后模型依然「听指挥」——每一轮都让画面变差的通病，正是这个模型要对抗的东西。 现成用例：Oddbeam 上的 [AI Christmas Card](/ai-christmas-card)。",
         "icon": "RiChatCheckLine"
       },
       {

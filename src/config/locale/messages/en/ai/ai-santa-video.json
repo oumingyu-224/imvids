@@ -83,7 +83,7 @@
     "id": "ai-santa-video-prompt-cards",
     "block": "prompt-cards",
     "title": "One Click to Try a Ready-Made Prompt",
-    "description": "The same three prompts from step two, now one click each — Try Now drops the prompt straight into the generator below, Copy Prompt puts it on your clipboard.",
+    "description": "The same three prompts from step two, now one click each — Try It drops the prompt straight into the generator below, Copy Prompt puts it on your clipboard.",
     "items": [
       {
         "title": "Spoken Greeting",
@@ -174,7 +174,7 @@
     "items": [
       {
         "question": "How much does a Santa video cost to generate?",
-        "answer": "On Oddbeam, generation is charged in credits: MiniMax H3 costs 20 credits per second at 768P and 30 credits per second at 2K, so a standard 5-second 768P clip costs 100 credits. The Starter plan at $29.99 per month includes 2,500 credits — enough for about 25 five-second 768P clips."
+        "answer": "On Oddbeam, generation is charged in credits: MiniMax H3 costs 20 credits per second at 768P and 30 credits per second at 2K, so a standard 5-second 768P clip costs 100 credits. The Starter plan at $29.99 per month includes 2,500 credits — enough for about 25 five-second 768P clips. Paid-tier discounts apply: the same clip costs 80 credits on Standard monthly or yearly Starter, 50 on monthly Unlimited, and 40 on yearly Unlimited."
       },
       {
         "question": "Can I use a group family photo?",

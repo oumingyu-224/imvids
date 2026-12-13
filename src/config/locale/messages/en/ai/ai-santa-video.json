@@ -174,7 +174,7 @@
     "items": [
       {
         "question": "How much does a Santa video cost to generate?",
-        "answer": "On Oddbeam, generation is charged in credits: MiniMax H3 costs 20 credits per second at 768P and 30 credits per second at 2K, so a standard 5-second 768P clip costs 100 credits. The Starter plan at $29.99 per month includes 2,500 credits — enough for about 25 five-second 768P clips. Paid-tier discounts apply: the same clip costs 80 credits on Standard monthly or yearly Starter, 50 on monthly Unlimited, and 40 on yearly Unlimited."
+        "answer": "On Oddbeam, generation is charged in credits: MiniMax H3 costs 20 credits per second at 768P and 30 credits per second at 2K, so a standard 5-second 768P clip costs 100 credits. The Starter plan at $29.99 per month includes 2,500 credits — enough for about 25 five-second 768P clips. Paid-tier discounts apply: the same clip costs 80 credits on yearly Starter and 50 on monthly Unlimited."
       },
       {
         "question": "Can I use a group family photo?",
@@ -221,6 +221,11 @@
         "title": "MiniMax H3",
         "description": "Native-audio video generation with text, first/last frames and multimodal references up to 2K — the model powering this page.",
         "url": "/minimax-h3"
+      },
+      {
+        "title": "AI Christmas Card",
+        "description": "Turn the same family photo into a print-ready Christmas card on Nano Banana 2 — 40 credits a card, free on Unlimited.",
+        "url": "/ai-christmas-card"
       },
       {
         "title": "AI Video Generator",

@@ -174,7 +174,7 @@
     "items": [
       {
         "question": "生成一条圣诞视频要多少积分？",
-        "answer": "Oddbeam 按积分扣费：MiniMax H3 768P 每秒 20 积分、2K 每秒 30 积分，标准的 5 秒 768P 短片就是 100 积分。Starter 套餐每月 $29.99、含 2,500 积分——大约够 25 条 5 秒 768P 短片。付费档有折扣：同一条 5 秒 768P，Standard 月付或 Starter 年付 80 积分，Unlimited 月付 50 积分，Unlimited 年付 40 积分。"
+        "answer": "Oddbeam 按积分扣费：MiniMax H3 768P 每秒 20 积分、2K 每秒 30 积分，标准的 5 秒 768P 短片就是 100 积分。Starter 套餐每月 $29.99、含 2,500 积分——大约够 25 条 5 秒 768P 短片。付费档有折扣：同一条 5 秒 768P，Starter 年付 80 积分，Unlimited 月付 50 积分。"
       },
       {
         "question": "可以用多人全家福吗？",
@@ -221,6 +221,11 @@
         "title": "MiniMax H3",
         "description": "原生音频视频生成，支持文本、首尾帧与多模态参考，最高 2K——正是驱动本页的模型。",
         "url": "/zh/minimax-h3"
+      },
+      {
+        "title": "AI 圣诞贺卡",
+        "description": "用同一张全家福，在 Nano Banana 2 上生成可直接打印的圣诞贺卡——一张 40 积分，Unlimited 免费。",
+        "url": "/ai-christmas-card"
       },
       {
         "title": "AI 视频生成器",

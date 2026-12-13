@@ -845,7 +845,7 @@
     "promo": {
       "badge": "Christmas exclusive",
       "title": "Merry Christmas!",
-      "title_accent": "Up to 70% off yearly plans.",
+      "title_accent": "Up to 72% off yearly plans.",
       "copy": "Yearly is the smarter buy — plans from $8.3/mo, holiday pricing for a limited time."
     },
     "sr_only_title": "Pricing plans",
@@ -858,7 +858,7 @@
       {
         "name": "yearly",
         "title": "Annual billing",
-        "label": "save 50%",
+        "label": "save up to 72%",
         "description": "Cancel anytime • Unused credits roll over"
       },
       {
@@ -1195,7 +1195,7 @@
         "credits_videos": "1,000 videos",
         "valid_days": 365,
         "group": "yearly",
-        "discount_text": "· 70% off",
+        "discount_text": "· 72% off",
         "per_video_price": "$0.10"
       },
       {
@@ -1353,7 +1353,7 @@
         "credits_videos": "3,200 videos",
         "valid_days": 365,
         "group": "yearly",
-        "discount_text": "· 70% off",
+        "discount_text": "· 72% off",
         "per_video_price": "$0.09"
       },
       {

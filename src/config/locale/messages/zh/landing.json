@@ -845,7 +845,7 @@
     "promo": {
       "badge": "圣诞专属",
       "title": "圣诞快乐！",
-      "title_accent": "年付最高省 70%。",
+      "title_accent": "年付最高省 72%。",
       "copy": "年付更划算，套餐低至每月 $8.3，圣诞价限时。"
     },
     "sr_only_title": "定价方案",
@@ -858,7 +858,7 @@
       {
         "name": "yearly",
         "title": "按年计费",
-        "label": "节省50%",
+        "label": "最高省 72%",
         "description": "随时可取消 • 未用完的额度自动结转"
       },
       {
@@ -1207,7 +1207,7 @@
         "per_video_price": "$0.10",
         "valid_days": 365,
         "group": "yearly",
-        "discount_text": "· 3 折"
+        "discount_text": "· 2.8 折"
       },
       {
         "title": "无限制",
@@ -1386,7 +1386,7 @@
         "per_video_price": "$0.09",
         "valid_days": 365,
         "group": "yearly",
-        "discount_text": "· 3 折"
+        "discount_text": "· 2.8 折"
       },
       {
         "features": [

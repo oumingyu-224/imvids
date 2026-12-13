@@ -1,0 +1,191 @@
+{
+  "metadata": {
+    "title": "Grok Imagine Video — 5 秒一条、开口带声的短视频引擎 | Oddbeam",
+    "description": "Oddbeam 上的 Grok Imagine Video（xAI）：一条提示词或一张静图，出一条约 5 秒、音画同步的短片。480p 5 秒一条 40 积分——每秒 8 积分起。"
+  },
+  "generator": {
+    "title": "Grok Imagine Video 生成器",
+    "placeholder": "描述你想要的短片，或丢一张静图让它动起来…"
+  },
+  "hero": {
+    "id": "hero",
+    "title": "Grok Imagine Video 生成器",
+    "description": "Grok Imagine Video 是 xAI 的视频模型，主打的就是「快、开口就有声」：一条提示词或一张静图，一次生成约 5 秒、音画同步的短片，从生成到看完到发布不用离开浏览器。Oddbeam 上 480p 5 秒一条 40 积分，720p 和 1080p 每秒 16 和 32 积分，成片从方形到竖版五档比例任选，下载无水印。",
+    "trust_items": [
+      "约 5 秒一条，音画同步",
+      "480p、720p、1080p 一个下拉全有",
+      "从方形到竖版五档比例"
+    ],
+    "buttons": [
+      {
+        "title": "用 Grok Imagine Video 生成",
+        "icon": "Zap",
+        "url": "/create",
+        "target": "_self",
+        "variant": "default"
+      }
+    ],
+    "show_avatars": false,
+    "show_award": false,
+    "background_image": {
+      "src": "",
+      "alt": "hero"
+    }
+  },
+  "usage": {
+    "block": "features-step",
+    "id": "usage",
+    "title": "信息流循环工作流",
+    "description": "短内容拼的是产量，所以工作流围绕「一次一条」来设计：",
+    "image": {
+      "src": "/imgs/features/1.png",
+      "alt": "usage"
+    },
+    "image_position": "left",
+    "text_align": "center",
+    "items": [
+      {
+        "title": "从提示词或一张静图开始",
+        "description": "直接写你想要的画面，或丢入一张或多张静图让它们动起来——两种入口落到同一条约 5 秒、音画同步的短片上，一个想法的启动成本就是一句话。",
+        "image": {
+          "src": "/imgs/features/5.png",
+          "alt": "usage"
+        }
+      },
+      {
+        "title": "按预算选分辨率",
+        "description": "480p 每秒 8 积分、720p 每秒 16、1080p 每秒 32——5 秒一条分别 40、80、160 积分。草稿用 480p 跑，胜出的那条用 1080p 重跑，生成器的积分计数器会在生成前显示本次价格。",
+        "image": {
+          "src": "/imgs/features/6.png",
+          "alt": "usage"
+        }
+      },
+      {
+        "title": "发之前先带上声音看一遍",
+        "description": "音频和画面在同一次生成里一起出来——不需要事后配乐，也没有发信息流前还要静音检查这一步。",
+        "image": {
+          "src": "/imgs/features/7.png",
+          "alt": "usage"
+        }
+      },
+      {
+        "title": "按平台要的比例导出",
+        "description": "选 2:3、3:2、1:1、16:9 或 9:16，下载成品就是这个比例——同一条提示词同时覆盖 Reels、信息流帖和横版嵌入，不用重拍。",
+        "image": {
+          "src": "/imgs/features/8.png",
+          "alt": "usage"
+        }
+      }
+    ]
+  },
+  "features": {
+    "id": "features",
+    "title": "为跑量而生",
+    "description": "Grok Imagine Video 带进 Oddbeam 工作台的能力：",
+    "items": [
+      {
+        "title": "第一条就有声",
+        "description": "音频和画面一次生成同步出炉——对白、环境声、动作声都对得上，短片下载下来就是能直接发的状态。",
+        "icon": "RiVolumeUpLine"
+      },
+      {
+        "title": "一条一循环，短平快",
+        "description": "每次生成落一条约 5 秒的短片——短到一个下午能迭代十条，长到装得下钩子、节奏和收尾。",
+        "icon": "RiFlashlightLine"
+      },
+      {
+        "title": "文字和静图都是入口",
+        "description": "没素材就用文生视频，手里有静图就走图生视频——一个模型把制作循环的两端都接住了。",
+        "icon": "RiImageAddLine"
+      },
+      {
+        "title": "三档分辨率三档价",
+        "description": "480p、720p、1080p 分别按每秒 8、16、32 积分计——草稿和成片可以活在不同的预算里，不用一个档位硬扛。",
+        "icon": "RiSlidersLine"
+      },
+      {
+        "title": "五档比例覆盖信息流",
+        "description": "2:3、3:2、1:1、16:9、9:16 对应 Reels、信息流、封面和横版嵌入——生成前选好比例，下载成品与所选完全一致。",
+        "icon": "RiAspectRatioLine"
+      }
+    ]
+  },
+  "testimonials": {
+    "id": "testimonials",
+    "title": "谁在这里跑量",
+    "description": "天天要发、按条结算的团队。",
+    "items": [
+      {
+        "name": "短视频剪辑师",
+        "role": "社媒工作室",
+        "quote": "现在的工作流就是 480p 跑草稿、胜出的用 1080p 重跑——40 积分试一版节奏，160 积分发出去，而且声音已经在文件里了。",
+        "image": {
+          "src": "/imgs/avatars/1.png",
+          "alt": "短视频剪辑师"
+        }
+      },
+      {
+        "name": "产品营销",
+        "role": "App 品牌",
+        "quote": "产品静图进去，出来就是带声音的 5 秒功能预告片——一周的广告变体，比一支外包剪辑还便宜。",
+        "image": {
+          "src": "/imgs/avatars/2.png",
+          "alt": "产品营销"
+        }
+      },
+      {
+        "name": "社媒运营经理",
+        "role": "零售品牌",
+        "quote": "比例下拉是让我们留下来的原因——同一条提示词导出 9:16 发 Stories、16:9 上官网横幅，两个下载都无水印。",
+        "image": {
+          "src": "/imgs/avatars/3.png",
+          "alt": "社媒运营经理"
+        }
+      }
+    ]
+  },
+  "faq": {
+    "id": "faq",
+    "title": "常见问题",
+    "items": [
+      {
+        "question": "Grok Imagine Video 多少积分一条？",
+        "answer": "Oddbeam 上 5 秒 480P 一条 40 积分，按秒费率为 480P 每秒 8 积分、720P 每秒 16、1080P 每秒 32。Starter 套餐每月 $29.99 含 2,500 积分——大约够 62 条 5 秒 480P 短片；Pro 的 10,000 积分（$89.99）约够 250 条。"
+      },
+      {
+        "question": "一条多长？支持哪些分辨率？",
+        "answer": "每次生成产出一条约 5 秒的短片，工作台提供三档分辨率——480P、720P、1080P。积分费率逐档翻倍：480P 每秒 8 积分、720P 每秒 16、1080P 每秒 32，5 秒一条分别是 40、80、160 积分。"
+      },
+      {
+        "question": "所有套餐都要扣积分吗？",
+        "answer": "是的。Oddbeam 的视频模型每次生成都扣积分，Unlimited 也不例外：5 秒 480P 短片在 Unlimited 月付下 20 积分一条，年付 16 积分。付费档降低的是单条价格，不是把视频变免费。"
+      },
+      {
+        "question": "[Seedance 2.5](/zh/seedance-2-5) 和 [Veo 3.1](/zh/veo-3-1) 怎么选？Grok Imagine Video 在什么场景用？",
+        "answer": "要快出、带声的 5 秒社媒短片、要全站最低的按秒费率，选 Grok Imagine Video；要 30 秒一镜到底的叙事，选 Seedance 2.5；要 4K 和场景串联的成片级交付，选 Veo 3.1。跑量测试交给 Grok，长片成片交给另外两个。"
+      },
+      {
+        "question": "生成的视频可以商用吗？",
+        "answer": "下载无水印，可用于个人和商业内容——广告变体、产品预告、频道发帖。超出常规营销范围的用途请查阅 Oddbeam 服务条款，另外不要使用未经本人同意的真人照片。"
+      },
+      {
+        "question": "Grok Imagine Video 支持哪些输入方式？",
+        "answer": "两种入口：文字提示词走文生视频，或上传静图走图生视频——动一张帧，或喂多张参考图。两条路都输出同一条约 5 秒、音画同步的短片。"
+      }
+    ]
+  },
+  "cta": {
+    "id": "cta",
+    "title": "一句提示词，五秒一条，开口有声。",
+    "description": "480p 跑草稿，1080p 出成片——Grok Imagine Video 把整个信息流循环跑起来，每条 40 积分起。",
+    "buttons": [
+      {
+        "title": "用 Grok Imagine Video 生成",
+        "url": "/create",
+        "target": "_self",
+        "icon": "Wand"
+      }
+    ],
+    "className": "landing-cta-band"
+  }
+}

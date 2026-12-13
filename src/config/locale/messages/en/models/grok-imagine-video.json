@@ -1,0 +1,191 @@
+{
+  "metadata": {
+    "title": "Grok Imagine Video — 5-Second Clips With Sound | Oddbeam",
+    "description": "Grok Imagine Video turns a prompt or a still into a 5-second clip with synced audio. On Oddbeam a 480p 5-second run costs 40 credits — 8 per second at 480p."
+  },
+  "generator": {
+    "title": "Grok Imagine Video Generator",
+    "placeholder": "Describe the clip you want, or drop in a still to animate..."
+  },
+  "hero": {
+    "id": "hero",
+    "title": "Grok Imagine Video Generator",
+    "description": "Grok Imagine Video is xAI's video model, and its whole pitch is speed with sound on: a prompt or a still image becomes an about 5-second clip with synced audio in one run, so the feed loop — generate, watch, post — never leaves the browser. On Oddbeam a 480p 5-second clip costs 40 credits, 720p and 1080p bill at 16 and 32 credits per second, and the clip exports in five ratios from square to vertical, watermark-free.",
+    "trust_items": [
+      "About 5-second clips with synced audio",
+      "480p, 720p and 1080p in one dropdown",
+      "Five ratios from square to vertical"
+    ],
+    "buttons": [
+      {
+        "title": "Generate with Grok Imagine Video",
+        "icon": "Zap",
+        "url": "/create",
+        "target": "_self",
+        "variant": "default"
+      }
+    ],
+    "show_avatars": false,
+    "show_award": false,
+    "background_image": {
+      "src": "",
+      "alt": "hero"
+    }
+  },
+  "usage": {
+    "block": "features-step",
+    "id": "usage",
+    "title": "The Feed-Loop Workflow",
+    "description": "Short-form lives on volume, so the workflow is built around one clip per run:",
+    "image": {
+      "src": "/imgs/features/1.png",
+      "alt": "usage"
+    },
+    "image_position": "left",
+    "text_align": "center",
+    "items": [
+      {
+        "title": "Start From a Prompt or a Still",
+        "description": "Write what you want to see, or drop in one or more stills and animate them — both inputs land on the same 5-second clip with synced audio, so the entry cost of an idea stays one sentence.",
+        "image": {
+          "src": "/imgs/features/5.png",
+          "alt": "usage"
+        }
+      },
+      {
+        "title": "Pick the Resolution the Budget Allows",
+        "description": "480p runs at 8 credits per second, 720p at 16, 1080p at 32 — a 5-second clip costs 40, 80 or 160 credits. Draft at 480p, re-run the winner at 1080p, and the credit counter shows the price before you generate.",
+        "image": {
+          "src": "/imgs/features/6.png",
+          "alt": "usage"
+        }
+      },
+      {
+        "title": "Watch It With Sound Before You Post",
+        "description": "The clip ships with an audio track generated in the same pass as the picture — no silent render to score afterwards, and nothing to mute-check before the feed test.",
+        "image": {
+          "src": "/imgs/features/7.png",
+          "alt": "usage"
+        }
+      },
+      {
+        "title": "Export in the Ratio the Platform Wants",
+        "description": "Pick 2:3, 3:2, 1:1, 16:9 or 9:16 and the download matches it — the same prompt covers a Reel, a feed post and a landscape embed without re-shooting.",
+        "image": {
+          "src": "/imgs/features/8.png",
+          "alt": "usage"
+        }
+      }
+    ]
+  },
+  "features": {
+    "id": "features",
+    "title": "Built for the Volume Game",
+    "description": "What Grok Imagine Video brings to the Oddbeam workbench:",
+    "items": [
+      {
+        "title": "Sound on, from the first run",
+        "description": "Audio is generated together with the picture in one pass — dialogue, ambience and motion come out in sync, so a clip is feed-ready the moment it downloads.",
+        "icon": "RiVolumeUpLine"
+      },
+      {
+        "title": "One clip, one short loop",
+        "description": "Each run lands an about 5-second clip — short enough to iterate ten times in an afternoon, long enough to carry a hook, a beat and a payoff.",
+        "icon": "RiFlashlightLine"
+      },
+      {
+        "title": "Text and stills both count as input",
+        "description": "Prompt-only for ideas you do not have footage for, or image-to-video when you already hold the still — one model covers both ends of the production loop.",
+        "icon": "RiImageAddLine"
+      },
+      {
+        "title": "Three resolutions, three price points",
+        "description": "480p, 720p and 1080p bill at 8, 16 and 32 credits per second, so drafts and finals can live on different budgets instead of one compromise setting.",
+        "icon": "RiSlidersLine"
+      },
+      {
+        "title": "Five ratios cover the feed",
+        "description": "2:3, 3:2, 1:1, 16:9 and 9:16 map onto Reels, feeds, thumbnails and widescreen embeds — pick the ratio before you generate and the download matches it exactly.",
+        "icon": "RiAspectRatioLine"
+      }
+    ]
+  },
+  "testimonials": {
+    "id": "testimonials",
+    "title": "Who Runs the Volume Game Here",
+    "description": "Teams that post daily and bill by the clip.",
+    "items": [
+      {
+        "name": "Short-form Video Editor",
+        "role": "Social Studio",
+        "quote": "Drafting hooks at 480p and re-running the winners at 1080p is the whole workflow now — 40 credits to test a beat, 160 to ship it, and the audio is already in the file.",
+        "image": {
+          "src": "/imgs/avatars/1.png",
+          "alt": "Short-form Video Editor"
+        }
+      },
+      {
+        "name": "Product Marketer",
+        "role": "App Brand",
+        "quote": "Product stills go in and 5-second feature teasers come out with sound — a week of ad variants costs less than one commissioned edit.",
+        "image": {
+          "src": "/imgs/avatars/2.png",
+          "alt": "Product Marketer"
+        }
+      },
+      {
+        "name": "Social Media Manager",
+        "role": "Retail Brand",
+        "quote": "The ratio dropdown is what sold us — one prompt exports 9:16 for Stories and 16:9 for the site banner, and both downloads are watermark-free.",
+        "image": {
+          "src": "/imgs/avatars/3.png",
+          "alt": "Social Media Manager"
+        }
+      }
+    ]
+  },
+  "faq": {
+    "id": "faq",
+    "title": "FAQ",
+    "items": [
+      {
+        "question": "How much does Grok Imagine Video cost?",
+        "answer": "On Oddbeam a 5-second 480p clip costs 40 credits, and the per-second rate is 8 credits at 480p, 16 at 720p and 32 at 1080p. The Starter plan at $29.99 per month includes 2,500 credits — enough for about 62 5-second 480p clips — and Pro's 10,000 credits ($89.99) cover about 250."
+      },
+      {
+        "question": "How long are the clips and what resolutions are supported?",
+        "answer": "Each run produces an about 5-second clip, and the workbench offers three resolutions — 480p, 720p and 1080p. The credit rate doubles with each tier: 8 credits per second at 480p, 16 at 720p and 32 at 1080p, so a 5-second clip runs 40, 80 or 160 credits."
+      },
+      {
+        "question": "Do I still need credits on every plan?",
+        "answer": "Yes. Video models on Oddbeam draw credits on every generation, including Unlimited: a 5-second 480p clip costs 20 credits on monthly Unlimited and 16 on yearly Unlimited. Paid tiers lower the per-clip price rather than making video free."
+      },
+      {
+        "question": "Grok Imagine Video or [Seedance 2.5](/seedance-2-5) or [Veo 3.1](/veo-3-1) — which should I pick?",
+        "answer": "Pick Grok Imagine Video for fast, sound-on 5-second social clips at the lowest per-second rate on the bench. Pick Seedance 2.5 for 30-second one-take storytelling, or Veo 3.1 for 4K, scene-linking deliverables. Volume testing goes to Grok; finished long-form goes to the other two."
+      },
+      {
+        "question": "Can I use the generated clips commercially?",
+        "answer": "Downloads are watermark-free and cleared for personal and business content — ad variants, product teasers, channel posts. For anything beyond standard marketing use, check Oddbeam's terms of service, and do not use photos of real people who have not agreed to appear."
+      },
+      {
+        "question": "What inputs does Grok Imagine Video accept?",
+        "answer": "Two ways in: text-to-video from a written prompt, or image-to-video from stills you upload — animate one frame or feed several references. Both routes output the same about 5-second clip with synced audio."
+      }
+    ]
+  },
+  "cta": {
+    "id": "cta",
+    "title": "One Prompt, Five Seconds, Sound On.",
+    "description": "Draft at 480p, ship at 1080p — Grok Imagine Video runs the whole feed loop from 40 credits a clip.",
+    "buttons": [
+      {
+        "title": "Generate with Grok Imagine Video",
+        "url": "/create",
+        "target": "_self",
+        "icon": "Wand"
+      }
+    ],
+    "className": "landing-cta-band"
+  }
+}

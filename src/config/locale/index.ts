@@ -80,6 +80,7 @@ export const localeMessagesPaths = [
   'models/seedream-5-lite',
   'models/seedream-5-5',
   'models/grok-imagine-image',
+  'models/grok-imagine-video',
   'admin/prompts',
   'admin/showcases',
 ];

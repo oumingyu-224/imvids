@@ -45,6 +45,7 @@ const staticPaths = [
   '/seedream-5-lite',
   '/seedream-5-5',
   '/grok-imagine-image',
+  '/grok-imagine-video',
 ];
 
 // 各页真实内容更新时间（对应实际提交日期，避免全站同一秒刷新 lastmod 信号）
@@ -68,6 +69,7 @@ const pathLastModified: Record<string, string> = {
   '/nano-banana-pro': '2026-10-27',
   '/z-image': '2026-10-24',
   '/grok-imagine-image': '2026-10-28',
+  '/grok-imagine-video': '2026-12-13',
 };
 const modelsLastModified = '2026-10-27';
 const fallbackLastModified = '2026-10-28';
@@ -145,6 +147,7 @@ const MODEL_PAGE_PATHS = new Set([
   '/seedream-5-lite',
   '/seedream-5-5',
   '/nano-banana-pro',
+  '/grok-imagine-video',
 ]);
 
 function isModelPage(path: string): boolean {

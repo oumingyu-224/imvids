@@ -140,6 +140,7 @@ export const MODEL_PAGES: Array<{
   { slug: 'happywan', name: 'HappyWan', category: 'video', series: 'happywan' },
   { slug: 'gemini-omni', name: 'Gemini Omni', category: 'video', series: 'gemini-omni' },
   { slug: 'runway-gen-4', name: 'Runway Gen 4', category: 'video', series: 'runway' },
+  { slug: 'grok-imagine-video', name: 'Grok Imagine Video', category: 'video', series: 'grok' },
   // —— 图片模型 ——
   { slug: 'gpt-images-2-5', name: 'GPT Images 2.5', category: 'image', series: 'gpt-images' },
   { slug: 'nano-banana-pro', name: 'Nano Banana Pro', category: 'image', series: 'nano-banana' },
@@ -220,6 +221,7 @@ nanoBanana3ModelPageConfig.defaultPromptKey = 'nano-banana-3-default-prompt';
 export const seedream5LiteModelPageConfig = modelPageConfig('seedream-5-lite', 'image', 'seedream-5-lite');
 export const seedream55ModelPageConfig = modelPageConfig('seedream-5-5', 'image', 'seedream-5-5');
 export const grokImagineImageModelPageConfig = modelPageConfig('grok-imagine-image', 'image', 'grok-imagine-image');
+export const grokImagineVideoModelPageConfig = modelPageConfig('grok-imagine-video', 'video', 'grok-imagine-video');
 
 // —— 玩法页（08 规范：同一 renderer 同一 json 结构，共享组件零改动）——
 // 不进 MODEL_PAGES 注册表、面包屑走 pages 分支（breadcrumb.pages 条目在 landing.json）；

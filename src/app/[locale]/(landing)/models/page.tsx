@@ -34,6 +34,7 @@ const MODEL_ID_TO_SLUG: Record<string, string> = {
   'seedream-5-5': 'seedream-5-5',
   'flux-kontext-max': 'flux-kontext-max',
   'grok-imagine-image': 'grok-imagine-image',
+  'grok-imagine-video': 'grok-imagine-video',
 };
 
 /** 标点按语言区分：中文全角逗号，其余半角 */

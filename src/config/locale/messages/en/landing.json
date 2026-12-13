@@ -19,7 +19,7 @@
   "header": {
     "id": "header",
     "topbanner": {
-      "text": "Christmas-only: up to 70% off yearly plans — our best prices of the year.",
+      "text": "Christmas-only: up to 72% off yearly plans — our best prices of the year.",
       "buttonText": "View plans →",
       "href": "/pricing",
       "target": "_self"
@@ -105,6 +105,12 @@
             {
               "title": "Runway Gen 4",
               "url": "/runway-gen-4",
+              "target": "_self",
+              "group": "Video Models"
+            },
+            {
+              "title": "Grok Imagine Video",
+              "url": "/grok-imagine-video",
               "target": "_self",
               "group": "Video Models"
             },
@@ -725,6 +731,11 @@
             {
               "title": "Runway Gen 4",
               "url": "/runway-gen-4",
+              "target": "_self"
+            },
+            {
+              "title": "Grok Imagine Video",
+              "url": "/grok-imagine-video",
               "target": "_self"
             },
             {

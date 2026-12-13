@@ -22,7 +22,7 @@
       {
         "name": "yearly",
         "title": "按年计费",
-        "label": "节省50%",
+        "label": "最高省 72%",
         "description": "随时可取消 • 未用完的额度自动结转"
       },
       {
@@ -371,7 +371,7 @@
         "per_video_price": "$0.10",
         "valid_days": 365,
         "group": "yearly",
-        "discount_text": "· 3 折"
+        "discount_text": "· 2.8 折"
       },
       {
         "title": "无限制",
@@ -550,7 +550,7 @@
         "per_video_price": "$0.09",
         "valid_days": 365,
         "group": "yearly",
-        "discount_text": "· 3 折"
+        "discount_text": "· 2.8 折"
       },
       {
         "features": [

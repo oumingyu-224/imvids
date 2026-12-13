@@ -19,7 +19,7 @@
   "header": {
     "id": "header",
     "topbanner": {
-      "text": "🎄 圣诞限定：年付最高省 70%，一年就这一次。",
+      "text": "🎄 圣诞限定：年付最高省 72%，一年就这一次。",
       "buttonText": "查看套餐 →",
       "href": "/pricing",
       "target": "_self"
@@ -105,6 +105,12 @@
             {
               "title": "Runway Gen 4",
               "url": "/runway-gen-4",
+              "target": "_self",
+              "group": "视频生成模型"
+            },
+            {
+              "title": "Grok Imagine Video",
+              "url": "/grok-imagine-video",
               "target": "_self",
               "group": "视频生成模型"
             },
@@ -725,6 +731,11 @@
             {
               "title": "Runway Gen 4",
               "url": "/runway-gen-4",
+              "target": "_self"
+            },
+            {
+              "title": "Grok Imagine Video",
+              "url": "/grok-imagine-video",
               "target": "_self"
             },
             {

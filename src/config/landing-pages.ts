@@ -135,6 +135,7 @@ export const MODEL_PAGES: Array<{
   { slug: 'seedance-2-0', name: 'Seedance 2.0', category: 'video', series: 'seedance' },
   { slug: 'minimax-h3', name: 'MiniMax H3', category: 'video', series: 'minimax' },
   { slug: 'veo-3-1', name: 'Veo 3.1', category: 'video', series: 'veo' },
+  { slug: 'veo-3-1-lite', name: 'Veo 3.1 Lite', category: 'video', series: 'veo' },
   { slug: 'kling-2-5', name: 'Kling 2.5', category: 'video', series: 'kling' },
   { slug: 'wan-3-0', name: 'Wan 3.0', category: 'video', series: 'wan' },
   { slug: 'happywan', name: 'HappyWan', category: 'video', series: 'happywan' },
@@ -192,6 +193,13 @@ export const kling25ModelPageConfig = modelPageConfig('kling-2-5', 'video', 'kli
   'minimax-h3',
   'veo-3-1',
   'runway-gen-4',
+]);
+// 变体页（排期 12-14）：正文链回主模型页 /veo-3-1
+export const veo31LiteModelPageConfig = modelPageConfig('veo-3-1-lite', 'video', 'veo-3-1-lite', [
+  'veo-3-1',
+  'seedance-2-5',
+  'minimax-h3',
+  'grok-imagine-video',
 ]);
 export const wan30ModelPageConfig = modelPageConfig('wan-3-0', 'video', 'wan-3-0');
 export const happywanModelPageConfig = modelPageConfig('happywan', 'video', 'happywan');

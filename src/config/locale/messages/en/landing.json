@@ -115,6 +115,12 @@
               "group": "Video Models"
             },
             {
+              "title": "Veo 3.1 Lite",
+              "url": "/veo-3-1-lite",
+              "target": "_self",
+              "group": "Video Models"
+            },
+            {
               "title": "GPT Images 2.5",
               "url": "/gpt-images-2-5",
               "target": "_self",
@@ -736,6 +742,11 @@
             {
               "title": "Grok Imagine Video",
               "url": "/grok-imagine-video",
+              "target": "_self"
+            },
+            {
+              "title": "Veo 3.1 Lite",
+              "url": "/veo-3-1-lite",
               "target": "_self"
             },
             {

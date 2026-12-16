@@ -20,6 +20,7 @@ const MODEL_ID_TO_SLUG: Record<string, string> = {
   'seedance-2-0': 'seedance-2-0',
   'minimax-h3': 'minimax-h3',
   'veo-3-1-premium': 'veo-3-1',
+  'veo-3-1-lite': 'veo-3-1-lite',
   'kling-2-5': 'kling-2-5',
   'wan-3-0': 'wan-3-0',
   'happywan': 'happywan',

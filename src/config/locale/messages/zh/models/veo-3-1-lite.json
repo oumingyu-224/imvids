@@ -1,0 +1,191 @@
+{
+  "metadata": {
+    "title": "Veo 3.1 Lite — 8 秒 AI 视频，单次 75 积分 | Oddbeam",
+    "description": "Veo 3.1 Lite 把提示词或照片变成 8 秒原生音频视频——Starter 档单次 75 积分，Unlimited 套餐免费不限次，16:9 与 9:16 直接出片。"
+  },
+  "generator": {
+    "title": "Veo 3.1 Lite 视频生成器",
+    "placeholder": "描述你想要的画面，或上传一张照片让它动起来……"
+  },
+  "hero": {
+    "id": "hero",
+    "title": "Veo 3.1 Lite 视频生成器",
+    "description": "Veo 3.1 Lite 是 Google Veo 3.1 系列里的高性价比版本：和旗舰款一样的 8 秒原生音频视频——对白、环境音、音效一次生成——单次 75 积分而不是 200，Unlimited 套餐直接免费。文字或照片进去，带声音的成片出来，16:9 或 9:16，无水印。",
+    "trust_items": [
+      "8 秒视频自带原生音频",
+      "尾帧控制可衔接镜头",
+      "支持多图参考"
+    ],
+    "buttons": [
+      {
+        "title": "用 Veo 3.1 Lite 生成",
+        "icon": "Zap",
+        "url": "/create",
+        "target": "_self",
+        "variant": "default"
+      }
+    ],
+    "show_avatars": false,
+    "show_award": false,
+    "background_image": {
+      "src": "",
+      "alt": "hero"
+    }
+  },
+  "usage": {
+    "block": "features-step",
+    "id": "usage",
+    "title": "批量测试工作流",
+    "description": "Lite 为走量而生——快速试想法，不用盯着积分表心疼：",
+    "image": {
+      "src": "/imgs/features/1.png",
+      "alt": "usage"
+    },
+    "image_position": "left",
+    "text_align": "center",
+    "items": [
+      {
+        "title": "从提示词或一张照片开始",
+        "description": "写下你想看到的画面，或上传一张照片让它动起来——两条路都通向同一种 8 秒视频，音频和画面在同一次生成里一起出来。",
+        "image": {
+          "src": "/imgs/features/5.png",
+          "alt": "usage"
+        }
+      },
+      {
+        "title": "先选比例",
+        "description": "16:9 用于横屏和站内嵌片，9:16 用于 Shorts、Reels 和 Story——生成时就对准投放位置，竖版内容不用从横版母片里裁。",
+        "image": {
+          "src": "/imgs/features/6.png",
+          "alt": "usage"
+        }
+      },
+      {
+        "title": "用尾帧锚住镜头",
+        "description": "指定这一镜必须停在哪里，模型朝它渲染运动过程——正是这个控制把单条 8 秒视频串成更长序列的下一节。",
+        "image": {
+          "src": "/imgs/features/7.png",
+          "alt": "usage"
+        }
+      },
+      {
+        "title": "多跑几版，留下最好的",
+        "description": "单次 75 积分——Unlimited 套餐更是免费——同一条提示词跑三个变体的成本，比旗舰档跑一次还低。留下 landing 的那条，无水印。",
+        "image": {
+          "src": "/imgs/features/8.png",
+          "alt": "usage"
+        }
+      }
+    ]
+  },
+  "features": {
+    "id": "features",
+    "title": "为什么批量任务跑在 Lite 上",
+    "description": "Veo 3.1 Lite 在 Oddbeam 工作台上能做什么：",
+    "items": [
+      {
+        "title": "三分之一的价格，原生音频",
+        "description": "对白、环境音和音效与画面在同一次生成里产出——Veo 3.1 系列的带声输出，单次 75 积分而不是 200。",
+        "icon": "RiVolumeUpLine"
+      },
+      {
+        "title": "Unlimited 套餐免费",
+        "description": "月付和年付 Unlimited 都包含 Veo 3.1 Lite 免费使用——批量循环不用计次；旗舰 Premium 档在所有套餐下照常扣积分。",
+        "icon": "RiFlashlightLine"
+      },
+      {
+        "title": "尾帧控制",
+        "description": "定义结束帧，模型朝它渲染——把 8 秒视频衔接成连续序列的连接件。",
+        "icon": "RiFrameLine"
+      },
+      {
+        "title": "多图参考",
+        "description": "附上参考图钉住人物、产品或风格——Veo 3.1 系列出名的 ingredient 机制，用在 Lite 的预算上。",
+        "icon": "RiImageAddLine"
+      },
+      {
+        "title": "两种比例，直接适配信息流",
+        "description": "16:9 横屏、9:16 竖屏——生成前选好投放位置，下载的文件和它完全一致。",
+        "icon": "RiAspectRatioLine"
+      }
+    ]
+  },
+  "testimonials": {
+    "id": "testimonials",
+    "title": "谁在 Lite 上跑批量",
+    "description": "试十条、发一条的团队。",
+    "items": [
+      {
+        "name": "短视频剪辑师",
+        "role": "社媒工作室",
+        "quote": "以前钩子变体要排队等渲染预算——现在午饭前就能把同一条提示词跑五版，而且每个文件里音频都是现成的。",
+        "image": {
+          "src": "/imgs/avatars/1.png",
+          "alt": "短视频剪辑师"
+        }
+      },
+      {
+        "name": "投放优化师",
+        "role": "App 品牌",
+        "quote": "我们这儿砍创意砍得快，这正是意义所在——单次 75 积分，废掉的创意几乎不花钱，跑赢的那条直接带声出片。",
+        "image": {
+          "src": "/imgs/avatars/2.png",
+          "alt": "投放优化师"
+        }
+      },
+      {
+        "name": "频道创作者",
+        "role": "YouTube 频道",
+        "quote": "我用尾帧控制衔接镜头——一次八秒，参考图保证人物一致——整条序列的成本只是旗舰模型的零头。",
+        "image": {
+          "src": "/imgs/avatars/3.png",
+          "alt": "频道创作者"
+        }
+      }
+    ]
+  },
+  "faq": {
+    "id": "faq",
+    "title": "常见问题",
+    "items": [
+      {
+        "question": "Veo 3.1 Lite 多少钱一条？",
+        "answer": "Oddbeam 上单次生成 75 积分——Starter 档（$29.99/月，含 2,500 积分，约 33 条）和一次性积分包都按这个价。Unlimited 套餐（月付和年付）免费使用，不限次、不扣积分。"
+      },
+      {
+        "question": "视频多长？支持哪些格式？",
+        "answer": "单次生成一条 8 秒视频，16:9 横屏或 9:16 竖屏。画质档位以工作台生成页的可选参数为准——生成前选好比例和画质，下载的文件与之一致，无水印。"
+      },
+      {
+        "question": "Unlimited 套餐还要扣积分吗？",
+        "answer": "这个模型不用。Veo 3.1 Lite 在 Oddbeam 属于基础模型：Starter 和积分包按次扣 75 积分，Unlimited 套餐免费包含。而 Veo 3.1 Premium 这类 SOTA 模型在所有套餐（包括 Unlimited）下都照常扣积分。"
+      },
+      {
+        "question": "[Veo 3.1](/zh/veo-3-1) 和 Veo 3.1 Lite 怎么选？",
+        "answer": "两者都出 8 秒原生音频视频。测试、变体、走量选 Lite——单次 75 积分，Unlimited 下免费。终稿成片选旗舰 [Veo 3.1](/zh/veo-3-1)——单次 200 积分，画质上限更高。用 Lite 起草，用 Premium 渲染定稿。"
+      },
+      {
+        "question": "生成的视频能商用吗？",
+        "answer": "下载无水印，可用于个人和商业内容——广告变体、频道投稿、产品短片。超出常规营销范围的使用请查阅 Oddbeam 服务条款；未经本人同意，不要使用真实人物的照片。"
+      },
+      {
+        "question": "Veo 3.1 Lite 支持哪些输入方式？",
+        "answer": "两条路：文生视频——直接写提示词；图生视频——上传一张照片让它动起来。参考图可以钉住人物、产品或风格，视频的音轨和画面在同一次生成里一起产出。"
+      }
+    ]
+  },
+  "cta": {
+    "id": "cta",
+    "title": "八秒，带声，75 积分。",
+    "description": "按 Lite 的价格起草，留下跑赢的那条——Veo 3.1 Lite 单次 75 积分起，Unlimited 套餐免费。",
+    "buttons": [
+      {
+        "title": "用 Veo 3.1 Lite 生成",
+        "url": "/create",
+        "target": "_self",
+        "icon": "Wand"
+      }
+    ],
+    "className": "landing-cta-band"
+  }
+}

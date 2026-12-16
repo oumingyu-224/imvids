@@ -66,6 +66,7 @@ export const localeMessagesPaths = [
   'models/seedance-2-0',
   'models/minimax-h3',
   'models/veo-3-1',
+  'models/veo-3-1-lite',
   'models/kling-2-5',
   'models/wan-3-0',
   'models/happywan',

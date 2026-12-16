@@ -1,0 +1,191 @@
+{
+  "metadata": {
+    "title": "Veo 3.1 Lite — 8s AI Video, 75 Credits a Run | Oddbeam",
+    "description": "Veo 3.1 Lite turns a prompt or a photo into an 8-second clip with native audio on Oddbeam — 75 credits a run on Starter, included free on Unlimited."
+  },
+  "generator": {
+    "title": "Veo 3.1 Lite Generator",
+    "placeholder": "Describe the clip you want, or drop in a photo to animate..."
+  },
+  "hero": {
+    "id": "hero",
+    "title": "Veo 3.1 Lite Generator",
+    "description": "Veo 3.1 Lite is Google's cost-effective member of the Veo 3.1 line, and its pitch is simple: the same 8-second clips with native audio as its flagship sibling, at 75 credits a run instead of 200 — and included free on Unlimited. Text or a photo goes in, a clip with dialogue, ambience and effects generated in one pass comes out, in 16:9 or 9:16, watermark-free.",
+    "trust_items": [
+      "8-second clips with native audio",
+      "End-frame control for chaining shots",
+      "Multi-image references"
+    ],
+    "buttons": [
+      {
+        "title": "Generate with Veo 3.1 Lite",
+        "icon": "Zap",
+        "url": "/create",
+        "target": "_self",
+        "variant": "default"
+      }
+    ],
+    "show_avatars": false,
+    "show_award": false,
+    "background_image": {
+      "src": "",
+      "alt": "hero"
+    }
+  },
+  "usage": {
+    "block": "features-step",
+    "id": "usage",
+    "title": "The Batch Workflow",
+    "description": "Lite is built for volume — testing ideas fast without watching the credit meter:",
+    "image": {
+      "src": "/imgs/features/1.png",
+      "alt": "usage"
+    },
+    "image_position": "left",
+    "text_align": "center",
+    "items": [
+      {
+        "title": "Start From a Prompt or a Photo",
+        "description": "Write what you want to see, or drop in a still and animate it — both routes land on the same 8-second clip with audio generated in the same pass as the picture.",
+        "image": {
+          "src": "/imgs/features/5.png",
+          "alt": "usage"
+        }
+      },
+      {
+        "title": "Pick the Ratio First",
+        "description": "16:9 for landscape and embeds, 9:16 for Shorts, Reels and Stories — the generation matches the placement, so a vertical cut never needs re-rendering from a horizontal master.",
+        "image": {
+          "src": "/imgs/features/6.png",
+          "alt": "usage"
+        }
+      },
+      {
+        "title": "Anchor the Shot with an End Frame",
+        "description": "Specify where the clip must finish and the model renders the motion toward it — the control that turns one 8-second run into the next segment of a longer sequence.",
+        "image": {
+          "src": "/imgs/features/7.png",
+          "alt": "usage"
+        }
+      },
+      {
+        "title": "Iterate, Then Keep the Winner",
+        "description": "At 75 credits a run — free on Unlimited — running three variants of the same prompt costs less than one generation on the flagship tier. Keep the clip that lands, watermark-free.",
+        "image": {
+          "src": "/imgs/features/8.png",
+          "alt": "usage"
+        }
+      }
+    ]
+  },
+  "features": {
+    "id": "features",
+    "title": "Why Batches Run on Lite",
+    "description": "What Veo 3.1 Lite brings to the Oddbeam workbench:",
+    "items": [
+      {
+        "title": "Native audio at a third of the price",
+        "description": "Dialogue, ambience and effects are generated in the same pass as the picture — the sound-on output of the Veo 3.1 line, at 75 credits a run instead of 200.",
+        "icon": "RiVolumeUpLine"
+      },
+      {
+        "title": "Free on Unlimited",
+        "description": "Veo 3.1 Lite is included in Unlimited usage on both monthly and yearly plans — run the volume loop without a per-clip meter, while the flagship Premium tier still bills credits.",
+        "icon": "RiFlashlightLine"
+      },
+      {
+        "title": "End-frame control",
+        "description": "Define the closing frame and the model renders toward it — the connective tissue that chains 8-second clips into a continuous sequence.",
+        "icon": "RiFrameLine"
+      },
+      {
+        "title": "Multi-image references",
+        "description": "Attach reference stills to pin a character, product or style across the run — the same ingredient mechanism the Veo 3.1 line is known for, on the Lite budget.",
+        "icon": "RiImageAddLine"
+      },
+      {
+        "title": "Two ratios, feed-ready",
+        "description": "16:9 for landscape and embeds, 9:16 for Shorts, Reels and Stories — pick the placement before you generate and the download matches it exactly.",
+        "icon": "RiAspectRatioLine"
+      }
+    ]
+  },
+  "testimonials": {
+    "id": "testimonials",
+    "title": "Who Runs Volume on Lite",
+    "description": "Teams that test ten ideas to ship one.",
+    "items": [
+      {
+        "name": "Short-form Video Editor",
+        "role": "Social Studio",
+        "quote": "Hook variants used to wait for the render budget — now I run five takes of the same prompt on Lite before lunch, and the audio is already in every file.",
+        "image": {
+          "src": "/imgs/avatars/1.png",
+          "alt": "Short-form Video Editor"
+        }
+      },
+      {
+        "name": "Performance Marketer",
+        "role": "App Brand",
+        "quote": "Ad concepts get killed fast here, and that is the point — 75 credits a run means the losing ideas cost almost nothing, and the winning cut ships sound-on.",
+        "image": {
+          "src": "/imgs/avatars/2.png",
+          "alt": "Performance Marketer"
+        }
+      },
+      {
+        "name": "Content Creator",
+        "role": "YouTube Channel",
+        "quote": "I chain shots with the end-frame control — eight seconds at a time, characters consistent from the references — and the whole sequence costs a fraction of the flagship model.",
+        "image": {
+          "src": "/imgs/avatars/3.png",
+          "alt": "Content Creator"
+        }
+      }
+    ]
+  },
+  "faq": {
+    "id": "faq",
+    "title": "FAQ",
+    "items": [
+      {
+        "question": "How much does Veo 3.1 Lite cost?",
+        "answer": "On Oddbeam a run costs 75 credits — on the Starter plan ($29.99 per month, 2,500 credits, about 33 runs) and on one-time credit packs. On Unlimited, both monthly and yearly, Veo 3.1 Lite is included free with no per-run charge."
+      },
+      {
+        "question": "How long are the clips and what formats are supported?",
+        "answer": "Each run renders an 8-second clip, in 16:9 landscape or 9:16 vertical. Available quality settings follow the options in the workbench generator — pick the ratio and quality before you generate and the download matches it, watermark-free."
+      },
+      {
+        "question": "Do I still need credits on Unlimited?",
+        "answer": "Not for this model. Veo 3.1 Lite is a base model on Oddbeam: Starter and credit packs pay 75 credits per run, while Unlimited plans include it free. SOTA models such as Veo 3.1 Premium still draw credits on every plan, including Unlimited."
+      },
+      {
+        "question": "Veo 3.1 Lite or [Veo 3.1](/veo-3-1) — which should I pick?",
+        "answer": "Both render 8-second clips with native audio. Pick Lite at 75 credits a run for testing, variants and volume — it is even free on Unlimited. Pick the flagship [Veo 3.1](/veo-3-1) at 200 credits for the finishing pass, when the brief calls for its top-tier quality ceiling. Draft on Lite, render the keeper on Premium."
+      },
+      {
+        "question": "Can I use the generated clips commercially?",
+        "answer": "Downloads are watermark-free and cleared for personal and business content — ad variants, channel posts, product teasers. For anything beyond standard marketing use, check Oddbeam's terms of service, and do not use photos of real people who have not agreed to appear."
+      },
+      {
+        "question": "What inputs does Veo 3.1 Lite accept?",
+        "answer": "Two routes: text-to-video from a written prompt, or image-to-video from a photo you upload — animate the still directly. Reference images can pin a character, product or style, and the clip ships with its audio track generated in the same pass."
+      }
+    ]
+  },
+  "cta": {
+    "id": "cta",
+    "title": "Eight Seconds, Sound On, 75 Credits.",
+    "description": "Draft at Lite prices, keep the winner — Veo 3.1 Lite runs the volume loop from 75 credits a run, free on Unlimited.",
+    "buttons": [
+      {
+        "title": "Generate with Veo 3.1 Lite",
+        "url": "/create",
+        "target": "_self",
+        "icon": "Wand"
+      }
+    ],
+    "className": "landing-cta-band"
+  }
+}
